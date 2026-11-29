@@ -1,0 +1,1624 @@
+[
+ {
+  "id": "upsc",
+  "name": "UPSC",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://upsc.gov.in/recruitment/recruitment-advertisement",
+   "https://upsc.gov.in/whats-new",
+   "https://upsc.gov.in/examinations/active-examinations"
+  ],
+  "domains": [
+   "upsc.gov.in",
+   "upsconline.nic.in",
+   "upsconline.gov.in"
+  ]
+ },
+ {
+  "id": "ssc",
+  "name": "Staff Selection Commission",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://ssc.gov.in/",
+   "https://ssc.gov.in/home/notice-board"
+  ],
+  "domains": [
+   "ssc.gov.in"
+  ]
+ },
+ {
+  "id": "nta",
+  "name": "National Testing Agency",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://nta.ac.in/"
+  ],
+  "domains": [
+   "nta.ac.in"
+  ]
+ },
+ {
+  "id": "empnews",
+  "name": "Employment News",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://www.employmentnews.gov.in/newemp/Home.aspx"
+  ],
+  "domains": [
+   "employmentnews.gov.in"
+  ]
+ },
+ {
+  "id": "ncs",
+  "name": "National Career Service",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://www.ncs.gov.in/"
+  ],
+  "domains": [
+   "ncs.gov.in"
+  ]
+ },
+ {
+  "id": "dsssb",
+  "name": "DSSSB Delhi",
+  "sector": "State SSB",
+  "state": "Delhi",
+  "pages": [
+   "https://dsssb.delhi.gov.in/"
+  ],
+  "domains": [
+   "dsssb.delhi.gov.in"
+  ]
+ },
+ {
+  "id": "indiapost",
+  "name": "India Post",
+  "sector": "Postal",
+  "state": "All India",
+  "pages": [
+   "https://www.indiapost.gov.in/VAS/Pages/Content/Recruitments.aspx",
+   "https://indiapostgdsonline.gov.in/"
+  ],
+  "domains": [
+   "indiapost.gov.in",
+   "indiapostgdsonline.gov.in"
+  ]
+ },
+ {
+  "id": "kvs",
+  "name": "Kendriya Vidyalaya Sangathan",
+  "sector": "Teaching",
+  "state": "All India",
+  "pages": [
+   "https://kvsangathan.nic.in/en/recruitment/"
+  ],
+  "domains": [
+   "kvsangathan.nic.in"
+  ]
+ },
+ {
+  "id": "nvs",
+  "name": "Navodaya Vidyalaya Samiti",
+  "sector": "Teaching",
+  "state": "All India",
+  "pages": [
+   "https://navodaya.gov.in/nvs/en/Recruitment/Notification-Vacancies/"
+  ],
+  "domains": [
+   "navodaya.gov.in"
+  ]
+ },
+ {
+  "id": "rrbcdg",
+  "name": "Railway Recruitment Boards",
+  "sector": "Railway",
+  "state": "All India",
+  "pages": [
+   "https://www.rrbcdg.gov.in/",
+   "https://www.rrbapply.gov.in/"
+  ],
+  "domains": [
+   "rrbcdg.gov.in",
+   "rrbapply.gov.in"
+  ]
+ },
+ {
+  "id": "rrbmumbai",
+  "name": "RRB Mumbai",
+  "sector": "Railway",
+  "state": "All India",
+  "pages": [
+   "https://www.rrbmumbai.gov.in/"
+  ],
+  "domains": [
+   "rrbmumbai.gov.in"
+  ]
+ },
+ {
+  "id": "rrcnr",
+  "name": "RRC Northern Railway",
+  "sector": "Railway",
+  "state": "All India",
+  "pages": [
+   "https://www.rrcnr.org/"
+  ],
+  "domains": [
+   "rrcnr.org"
+  ]
+ },
+ {
+  "id": "rrcecr",
+  "name": "RRC East Central Railway",
+  "sector": "Railway",
+  "state": "All India",
+  "pages": [
+   "https://www.rrcecr.gov.in/"
+  ],
+  "domains": [
+   "rrcecr.gov.in"
+  ]
+ },
+ {
+  "id": "rrccr",
+  "name": "RRC Central Railway",
+  "sector": "Railway",
+  "state": "All India",
+  "pages": [
+   "https://rrccr.com/"
+  ],
+  "domains": [
+   "rrccr.com"
+  ]
+ },
+ {
+  "id": "ibps",
+  "name": "IBPS",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.ibps.in/"
+  ],
+  "domains": [
+   "ibps.in"
+  ]
+ },
+ {
+  "id": "sbi",
+  "name": "State Bank of India",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://sbi.co.in/web/careers/current-openings"
+  ],
+  "domains": [
+   "sbi.co.in",
+   "bank.sbi"
+  ]
+ },
+ {
+  "id": "rbi",
+  "name": "Reserve Bank of India",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
+  ],
+  "domains": [
+   "rbi.org.in",
+   "opportunities.rbi.org.in"
+  ]
+ },
+ {
+  "id": "nabard",
+  "name": "NABARD",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26"
+  ],
+  "domains": [
+   "nabard.org"
+  ]
+ },
+ {
+  "id": "sidbi",
+  "name": "SIDBI",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.sidbi.in/en/careers"
+  ],
+  "domains": [
+   "sidbi.in"
+  ]
+ },
+ {
+  "id": "sebi",
+  "name": "SEBI",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doRecognisedFpi=yes&intmId=26"
+  ],
+  "domains": [
+   "sebi.gov.in"
+  ]
+ },
+ {
+  "id": "bob",
+  "name": "Bank of Baroda",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.bankofbaroda.in/career/current-opportunities"
+  ],
+  "domains": [
+   "bankofbaroda.in"
+  ]
+ },
+ {
+  "id": "pnb",
+  "name": "Punjab National Bank",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.pnbindia.in/Recruitments.aspx"
+  ],
+  "domains": [
+   "pnbindia.in"
+  ]
+ },
+ {
+  "id": "canara",
+  "name": "Canara Bank",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://canarabank.com/pages/Recruitment"
+  ],
+  "domains": [
+   "canarabank.com",
+   "canarabank.bank.in"
+  ]
+ },
+ {
+  "id": "union",
+  "name": "Union Bank of India",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.unionbankofindia.co.in/en/listing/recruitment"
+  ],
+  "domains": [
+   "unionbankofindia.co.in"
+  ]
+ },
+ {
+  "id": "boi",
+  "name": "Bank of India",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://bankofindia.co.in/career"
+  ],
+  "domains": [
+   "bankofindia.co.in"
+  ]
+ },
+ {
+  "id": "indianbank",
+  "name": "Indian Bank",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.indianbank.in/career/"
+  ],
+  "domains": [
+   "indianbank.in"
+  ]
+ },
+ {
+  "id": "centralbank",
+  "name": "Central Bank of India",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.centralbankofindia.co.in/en/recruitments"
+  ],
+  "domains": [
+   "centralbankofindia.co.in"
+  ]
+ },
+ {
+  "id": "iob",
+  "name": "Indian Overseas Bank",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.iob.in/Careers"
+  ],
+  "domains": [
+   "iob.in"
+  ]
+ },
+ {
+  "id": "uco",
+  "name": "UCO Bank",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.ucobank.com/job-opportunities"
+  ],
+  "domains": [
+   "ucobank.com"
+  ]
+ },
+ {
+  "id": "idbi",
+  "name": "IDBI Bank",
+  "sector": "Bank",
+  "state": "All India",
+  "pages": [
+   "https://www.idbibank.in/idbi-bank-careers-current-openings.aspx"
+  ],
+  "domains": [
+   "idbibank.in"
+  ]
+ },
+ {
+  "id": "lic",
+  "name": "LIC of India",
+  "sector": "Insurance",
+  "state": "All India",
+  "pages": [
+   "https://licindia.in/careers"
+  ],
+  "domains": [
+   "licindia.in"
+  ]
+ },
+ {
+  "id": "niacl",
+  "name": "New India Assurance",
+  "sector": "Insurance",
+  "state": "All India",
+  "pages": [
+   "https://www.newindia.co.in/recruitment"
+  ],
+  "domains": [
+   "newindia.co.in"
+  ]
+ },
+ {
+  "id": "uiic",
+  "name": "United India Insurance",
+  "sector": "Insurance",
+  "state": "All India",
+  "pages": [
+   "https://uiic.co.in/recruitment"
+  ],
+  "domains": [
+   "uiic.co.in"
+  ]
+ },
+ {
+  "id": "gic",
+  "name": "GIC Re",
+  "sector": "Insurance",
+  "state": "All India",
+  "pages": [
+   "https://www.gicre.in/en/careers"
+  ],
+  "domains": [
+   "gicre.in"
+  ]
+ },
+ {
+  "id": "army",
+  "name": "Indian Army",
+  "sector": "Defence",
+  "state": "All India",
+  "pages": [
+   "https://joinindianarmy.nic.in/default.aspx"
+  ],
+  "domains": [
+   "joinindianarmy.nic.in"
+  ]
+ },
+ {
+  "id": "navy",
+  "name": "Indian Navy",
+  "sector": "Defence",
+  "state": "All India",
+  "pages": [
+   "https://www.joinindiannavy.gov.in/en/account/state"
+  ],
+  "domains": [
+   "joinindiannavy.gov.in"
+  ]
+ },
+ {
+  "id": "iaf",
+  "name": "Indian Air Force",
+  "sector": "Defence",
+  "state": "All India",
+  "pages": [
+   "https://careerindianairforce.cdac.in/",
+   "https://agnipathvayu.cdac.in/"
+  ],
+  "domains": [
+   "careerindianairforce.cdac.in",
+   "agnipathvayu.cdac.in"
+  ]
+ },
+ {
+  "id": "icg",
+  "name": "Indian Coast Guard",
+  "sector": "Defence",
+  "state": "All India",
+  "pages": [
+   "https://joinindiancoastguard.cdac.in/"
+  ],
+  "domains": [
+   "joinindiancoastguard.cdac.in"
+  ]
+ },
+ {
+  "id": "bsf",
+  "name": "BSF",
+  "sector": "Police/CAPF",
+  "state": "All India",
+  "pages": [
+   "https://rectt.bsf.gov.in/"
+  ],
+  "domains": [
+   "rectt.bsf.gov.in",
+   "bsf.gov.in"
+  ]
+ },
+ {
+  "id": "crpf",
+  "name": "CRPF",
+  "sector": "Police/CAPF",
+  "state": "All India",
+  "pages": [
+   "https://rect.crpf.gov.in/"
+  ],
+  "domains": [
+   "crpf.gov.in"
+  ]
+ },
+ {
+  "id": "cisf",
+  "name": "CISF",
+  "sector": "Police/CAPF",
+  "state": "All India",
+  "pages": [
+   "https://cisfrectt.cisf.gov.in/"
+  ],
+  "domains": [
+   "cisf.gov.in"
+  ]
+ },
+ {
+  "id": "itbp",
+  "name": "ITBP",
+  "sector": "Police/CAPF",
+  "state": "All India",
+  "pages": [
+   "https://recruitment.itbpolice.nic.in/"
+  ],
+  "domains": [
+   "itbpolice.nic.in"
+  ]
+ },
+ {
+  "id": "ssb",
+  "name": "Sashastra Seema Bal",
+  "sector": "Police/CAPF",
+  "state": "All India",
+  "pages": [
+   "https://ssbrectt.gov.in/"
+  ],
+  "domains": [
+   "ssbrectt.gov.in"
+  ]
+ },
+ {
+  "id": "assamrifles",
+  "name": "Assam Rifles",
+  "sector": "Police/CAPF",
+  "state": "All India",
+  "pages": [
+   "https://assamrifles.gov.in/english/newwindow.html?2030"
+  ],
+  "domains": [
+   "assamrifles.gov.in"
+  ]
+ },
+ {
+  "id": "drdo",
+  "name": "DRDO",
+  "sector": "Research",
+  "state": "All India",
+  "pages": [
+   "https://www.drdo.gov.in/drdo/careers",
+   "https://rac.gov.in/"
+  ],
+  "domains": [
+   "drdo.gov.in",
+   "rac.gov.in"
+  ]
+ },
+ {
+  "id": "isro",
+  "name": "ISRO",
+  "sector": "Research",
+  "state": "All India",
+  "pages": [
+   "https://www.isro.gov.in/Careers.html"
+  ],
+  "domains": [
+   "isro.gov.in"
+  ]
+ },
+ {
+  "id": "barc",
+  "name": "BARC",
+  "sector": "Research",
+  "state": "All India",
+  "pages": [
+   "https://www.barc.gov.in/careers/"
+  ],
+  "domains": [
+   "barc.gov.in"
+  ]
+ },
+ {
+  "id": "npcil",
+  "name": "NPCIL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.npcilcareers.co.in/MainSiten/default.aspx"
+  ],
+  "domains": [
+   "npcil.nic.in",
+   "npcilcareers.co.in"
+  ]
+ },
+ {
+  "id": "csir",
+  "name": "CSIR",
+  "sector": "Research",
+  "state": "All India",
+  "pages": [
+   "https://www.csir.res.in/en/notifications/career-opportunities"
+  ],
+  "domains": [
+   "csir.res.in"
+  ]
+ },
+ {
+  "id": "icmr",
+  "name": "ICMR",
+  "sector": "Research",
+  "state": "All India",
+  "pages": [
+   "https://www.icmr.gov.in/jobs"
+  ],
+  "domains": [
+   "icmr.gov.in"
+  ]
+ },
+ {
+  "id": "asrb",
+  "name": "ASRB / ICAR",
+  "sector": "Research",
+  "state": "All India",
+  "pages": [
+   "http://www.asrb.org.in/"
+  ],
+  "domains": [
+   "asrb.org.in",
+   "icar.org.in"
+  ]
+ },
+ {
+  "id": "aiimsexams",
+  "name": "AIIMS (NORCET & recruitment)",
+  "sector": "Medical",
+  "state": "All India",
+  "pages": [
+   "https://www.aiimsexams.ac.in/"
+  ],
+  "domains": [
+   "aiimsexams.ac.in"
+  ]
+ },
+ {
+  "id": "aiimsdelhi",
+  "name": "AIIMS New Delhi",
+  "sector": "Medical",
+  "state": "Delhi",
+  "pages": [
+   "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment"
+  ],
+  "domains": [
+   "aiims.edu"
+  ]
+ },
+ {
+  "id": "esic",
+  "name": "ESIC",
+  "sector": "Medical",
+  "state": "All India",
+  "pages": [
+   "https://www.esic.gov.in/recruitments"
+  ],
+  "domains": [
+   "esic.gov.in"
+  ]
+ },
+ {
+  "id": "ongc",
+  "name": "ONGC",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.ongcindia.com/web/eng/career/recruitment-notice"
+  ],
+  "domains": [
+   "ongcindia.com"
+  ]
+ },
+ {
+  "id": "iocl",
+  "name": "Indian Oil (IOCL)",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://iocl.com/latest-job-opening"
+  ],
+  "domains": [
+   "iocl.com"
+  ]
+ },
+ {
+  "id": "ntpc",
+  "name": "NTPC",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://careers.ntpc.co.in/recruitment/"
+  ],
+  "domains": [
+   "ntpc.co.in"
+  ]
+ },
+ {
+  "id": "bhel",
+  "name": "BHEL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://careers.bhel.in/index.jsp"
+  ],
+  "domains": [
+   "bhel.in",
+   "bhel.com"
+  ]
+ },
+ {
+  "id": "sail",
+  "name": "SAIL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://sailcareers.com/"
+  ],
+  "domains": [
+   "sail.co.in",
+   "sailcareers.com"
+  ]
+ },
+ {
+  "id": "gail",
+  "name": "GAIL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://gailonline.com/CRApplyingGail.html"
+  ],
+  "domains": [
+   "gailonline.com"
+  ]
+ },
+ {
+  "id": "bpcl",
+  "name": "BPCL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.bharatpetroleum.in/Job-Seekers/Job-Openings.aspx"
+  ],
+  "domains": [
+   "bharatpetroleum.in"
+  ]
+ },
+ {
+  "id": "hpcl",
+  "name": "HPCL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.hindustanpetroleum.com/job-openings"
+  ],
+  "domains": [
+   "hindustanpetroleum.com"
+  ]
+ },
+ {
+  "id": "coalindia",
+  "name": "Coal India",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.coalindia.in/career-cil/jobs-coal-india/"
+  ],
+  "domains": [
+   "coalindia.in"
+  ]
+ },
+ {
+  "id": "powergrid",
+  "name": "POWERGRID",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.powergrid.in/en/job-opportunities"
+  ],
+  "domains": [
+   "powergrid.in"
+  ]
+ },
+ {
+  "id": "bel",
+  "name": "Bharat Electronics (BEL)",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://bel-india.in/job-notifications/"
+  ],
+  "domains": [
+   "bel-india.in"
+  ]
+ },
+ {
+  "id": "hal",
+  "name": "HAL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://hal-india.co.in/career"
+  ],
+  "domains": [
+   "hal-india.co.in"
+  ]
+ },
+ {
+  "id": "nhpc",
+  "name": "NHPC",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.nhpcindia.com/career"
+  ],
+  "domains": [
+   "nhpcindia.com"
+  ]
+ },
+ {
+  "id": "nlc",
+  "name": "NLC India",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.nlcindia.in/new_website/careers/careers.htm"
+  ],
+  "domains": [
+   "nlcindia.in"
+  ]
+ },
+ {
+  "id": "nmdc",
+  "name": "NMDC",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.nmdc.co.in/careers"
+  ],
+  "domains": [
+   "nmdc.co.in"
+  ]
+ },
+ {
+  "id": "oil",
+  "name": "Oil India",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.oil-india.com/Current_openings"
+  ],
+  "domains": [
+   "oil-india.com"
+  ]
+ },
+ {
+  "id": "eil",
+  "name": "Engineers India",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://recruitment.eil.co.in/"
+  ],
+  "domains": [
+   "eil.co.in",
+   "engineersindia.com"
+  ]
+ },
+ {
+  "id": "aai",
+  "name": "Airports Authority of India",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.aai.aero/en/careers/recruitment"
+  ],
+  "domains": [
+   "aai.aero"
+  ]
+ },
+ {
+  "id": "nhai",
+  "name": "NHAI",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://nhai.gov.in/#/vacancies/current"
+  ],
+  "domains": [
+   "nhai.gov.in"
+  ]
+ },
+ {
+  "id": "rites",
+  "name": "RITES",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.rites.com/Career"
+  ],
+  "domains": [
+   "rites.com"
+  ]
+ },
+ {
+  "id": "ircon",
+  "name": "IRCON",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.ircon.org/index.php?option=com_content&view=article&id=171&Itemid=631&lang=en"
+  ],
+  "domains": [
+   "ircon.org"
+  ]
+ },
+ {
+  "id": "rvnl",
+  "name": "RVNL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://rvnl.org/job-opportunities"
+  ],
+  "domains": [
+   "rvnl.org"
+  ]
+ },
+ {
+  "id": "beml",
+  "name": "BEML",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.bemlindia.in/careers/"
+  ],
+  "domains": [
+   "bemlindia.in"
+  ]
+ },
+ {
+  "id": "mdl",
+  "name": "Mazagon Dock",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://mazagondock.in/Career-Opportunities"
+  ],
+  "domains": [
+   "mazagondock.in"
+  ]
+ },
+ {
+  "id": "cochinship",
+  "name": "Cochin Shipyard",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://cochinshipyard.in/career"
+  ],
+  "domains": [
+   "cochinshipyard.in"
+  ]
+ },
+ {
+  "id": "rec",
+  "name": "REC Ltd",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://recindia.nic.in/careers"
+  ],
+  "domains": [
+   "recindia.nic.in"
+  ]
+ },
+ {
+  "id": "pfc",
+  "name": "PFC",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.pfcindia.com/Home/VS/29"
+  ],
+  "domains": [
+   "pfcindia.com"
+  ]
+ },
+ {
+  "id": "fci",
+  "name": "Food Corporation of India",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://fci.gov.in/recruitments"
+  ],
+  "domains": [
+   "fci.gov.in"
+  ]
+ },
+ {
+  "id": "ecil",
+  "name": "ECIL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.ecil.co.in/jobs.html"
+  ],
+  "domains": [
+   "ecil.co.in"
+  ]
+ },
+ {
+  "id": "bsnl",
+  "name": "BSNL",
+  "sector": "PSU",
+  "state": "All India",
+  "pages": [
+   "https://www.bsnl.co.in/opencms/bsnl/BSNL/about_us/hrd/jobs.html"
+  ],
+  "domains": [
+   "bsnl.co.in"
+  ]
+ },
+ {
+  "id": "apprentice",
+  "name": "Apprenticeship India",
+  "sector": "Central",
+  "state": "All India",
+  "pages": [
+   "https://www.apprenticeshipindia.gov.in/"
+  ],
+  "domains": [
+   "apprenticeshipindia.gov.in"
+  ]
+ },
+ {
+  "id": "sci",
+  "name": "Supreme Court of India",
+  "sector": "Judiciary",
+  "state": "All India",
+  "pages": [
+   "https://www.sci.gov.in/recruitments/"
+  ],
+  "domains": [
+   "sci.gov.in"
+  ]
+ },
+ {
+  "id": "uppsc",
+  "name": "UPPSC",
+  "sector": "State PSC",
+  "state": "Uttar Pradesh",
+  "pages": [
+   "https://uppsc.up.nic.in/"
+  ],
+  "domains": [
+   "uppsc.up.nic.in"
+  ]
+ },
+ {
+  "id": "upsssc",
+  "name": "UPSSSC",
+  "sector": "State SSB",
+  "state": "Uttar Pradesh",
+  "pages": [
+   "https://upsssc.gov.in/"
+  ],
+  "domains": [
+   "upsssc.gov.in"
+  ]
+ },
+ {
+  "id": "upprpb",
+  "name": "UP Police Recruitment Board",
+  "sector": "Police/CAPF",
+  "state": "Uttar Pradesh",
+  "pages": [
+   "https://uppbpb.gov.in/"
+  ],
+  "domains": [
+   "uppbpb.gov.in"
+  ]
+ },
+ {
+  "id": "bpsc",
+  "name": "BPSC",
+  "sector": "State PSC",
+  "state": "Bihar",
+  "pages": [
+   "https://bpsc.bihar.gov.in/"
+  ],
+  "domains": [
+   "bpsc.bih.nic.in",
+   "bpsc.bihar.gov.in"
+  ]
+ },
+ {
+  "id": "bssc",
+  "name": "BSSC",
+  "sector": "State SSB",
+  "state": "Bihar",
+  "pages": [
+   "https://bssc.bihar.gov.in/"
+  ],
+  "domains": [
+   "bssc.bihar.gov.in"
+  ]
+ },
+ {
+  "id": "csbc",
+  "name": "CSBC Bihar Police",
+  "sector": "Police/CAPF",
+  "state": "Bihar",
+  "pages": [
+   "https://csbc.bihar.gov.in/"
+  ],
+  "domains": [
+   "csbc.bihar.gov.in"
+  ]
+ },
+ {
+  "id": "mppsc",
+  "name": "MPPSC",
+  "sector": "State PSC",
+  "state": "Madhya Pradesh",
+  "pages": [
+   "https://mppsc.mp.gov.in/"
+  ],
+  "domains": [
+   "mppsc.mp.gov.in"
+  ]
+ },
+ {
+  "id": "mpesb",
+  "name": "MP Employee Selection Board",
+  "sector": "State SSB",
+  "state": "Madhya Pradesh",
+  "pages": [
+   "https://esb.mp.gov.in/"
+  ],
+  "domains": [
+   "esb.mp.gov.in"
+  ]
+ },
+ {
+  "id": "rpsc",
+  "name": "RPSC",
+  "sector": "State PSC",
+  "state": "Rajasthan",
+  "pages": [
+   "https://rpsc.rajasthan.gov.in/"
+  ],
+  "domains": [
+   "rpsc.rajasthan.gov.in"
+  ]
+ },
+ {
+  "id": "rssb",
+  "name": "Rajasthan Staff Selection Board",
+  "sector": "State SSB",
+  "state": "Rajasthan",
+  "pages": [
+   "https://rssb.rajasthan.gov.in/"
+  ],
+  "domains": [
+   "rssb.rajasthan.gov.in",
+   "rsmssb.rajasthan.gov.in"
+  ]
+ },
+ {
+  "id": "mpsc",
+  "name": "MPSC",
+  "sector": "State PSC",
+  "state": "Maharashtra",
+  "pages": [
+   "https://mpsc.gov.in/"
+  ],
+  "domains": [
+   "mpsc.gov.in"
+  ]
+ },
+ {
+  "id": "tnpsc",
+  "name": "TNPSC",
+  "sector": "State PSC",
+  "state": "Tamil Nadu",
+  "pages": [
+   "https://www.tnpsc.gov.in/english/notification.aspx"
+  ],
+  "domains": [
+   "tnpsc.gov.in"
+  ]
+ },
+ {
+  "id": "tnusrb",
+  "name": "TNUSRB",
+  "sector": "Police/CAPF",
+  "state": "Tamil Nadu",
+  "pages": [
+   "https://www.tnusrb.tn.gov.in/"
+  ],
+  "domains": [
+   "tnusrb.tn.gov.in"
+  ]
+ },
+ {
+  "id": "kpsc",
+  "name": "KPSC",
+  "sector": "State PSC",
+  "state": "Karnataka",
+  "pages": [
+   "https://kpsc.kar.nic.in/"
+  ],
+  "domains": [
+   "kpsc.kar.nic.in"
+  ]
+ },
+ {
+  "id": "kea",
+  "name": "Karnataka Examinations Authority",
+  "sector": "State SSB",
+  "state": "Karnataka",
+  "pages": [
+   "https://cetonline.karnataka.gov.in/kea/"
+  ],
+  "domains": [
+   "karnataka.gov.in"
+  ]
+ },
+ {
+  "id": "keralapsc",
+  "name": "Kerala PSC",
+  "sector": "State PSC",
+  "state": "Kerala",
+  "pages": [
+   "https://www.keralapsc.gov.in/notifications"
+  ],
+  "domains": [
+   "keralapsc.gov.in"
+  ]
+ },
+ {
+  "id": "appsc",
+  "name": "APPSC",
+  "sector": "State PSC",
+  "state": "Andhra Pradesh",
+  "pages": [
+   "https://psc.ap.gov.in/"
+  ],
+  "domains": [
+   "psc.ap.gov.in"
+  ]
+ },
+ {
+  "id": "tgpsc",
+  "name": "TGPSC",
+  "sector": "State PSC",
+  "state": "Telangana",
+  "pages": [
+   "https://www.tspsc.gov.in/"
+  ],
+  "domains": [
+   "tspsc.gov.in",
+   "tgpsc.gov.in"
+  ]
+ },
+ {
+  "id": "wbpsc",
+  "name": "WBPSC",
+  "sector": "State PSC",
+  "state": "West Bengal",
+  "pages": [
+   "https://psc.wb.gov.in/"
+  ],
+  "domains": [
+   "psc.wb.gov.in"
+  ]
+ },
+ {
+  "id": "opsc",
+  "name": "OPSC",
+  "sector": "State PSC",
+  "state": "Odisha",
+  "pages": [
+   "https://www.opsc.gov.in/"
+  ],
+  "domains": [
+   "opsc.gov.in"
+  ]
+ },
+ {
+  "id": "ossc",
+  "name": "OSSC",
+  "sector": "State SSB",
+  "state": "Odisha",
+  "pages": [
+   "https://www.ossc.gov.in/"
+  ],
+  "domains": [
+   "ossc.gov.in"
+  ]
+ },
+ {
+  "id": "osssc",
+  "name": "OSSSC",
+  "sector": "State SSB",
+  "state": "Odisha",
+  "pages": [
+   "https://www.osssc.gov.in/"
+  ],
+  "domains": [
+   "osssc.gov.in"
+  ]
+ },
+ {
+  "id": "gpsc",
+  "name": "GPSC",
+  "sector": "State PSC",
+  "state": "Gujarat",
+  "pages": [
+   "https://gpsc.gujarat.gov.in/"
+  ],
+  "domains": [
+   "gpsc.gujarat.gov.in"
+  ]
+ },
+ {
+  "id": "gsssb",
+  "name": "GSSSB",
+  "sector": "State SSB",
+  "state": "Gujarat",
+  "pages": [
+   "https://gsssb.gujarat.gov.in/"
+  ],
+  "domains": [
+   "gsssb.gujarat.gov.in"
+  ]
+ },
+ {
+  "id": "hpsc",
+  "name": "HPSC",
+  "sector": "State PSC",
+  "state": "Haryana",
+  "pages": [
+   "https://hpsc.gov.in/"
+  ],
+  "domains": [
+   "hpsc.gov.in"
+  ]
+ },
+ {
+  "id": "hssc",
+  "name": "HSSC",
+  "sector": "State SSB",
+  "state": "Haryana",
+  "pages": [
+   "https://www.hssc.gov.in/"
+  ],
+  "domains": [
+   "hssc.gov.in"
+  ]
+ },
+ {
+  "id": "ppsc",
+  "name": "PPSC",
+  "sector": "State PSC",
+  "state": "Punjab",
+  "pages": [
+   "https://ppsc.gov.in/"
+  ],
+  "domains": [
+   "ppsc.gov.in"
+  ]
+ },
+ {
+  "id": "psssb",
+  "name": "PSSSB",
+  "sector": "State SSB",
+  "state": "Punjab",
+  "pages": [
+   "https://sssb.punjab.gov.in/"
+  ],
+  "domains": [
+   "sssb.punjab.gov.in"
+  ]
+ },
+ {
+  "id": "hppsc",
+  "name": "HPPSC",
+  "sector": "State PSC",
+  "state": "Himachal Pradesh",
+  "pages": [
+   "https://www.hppsc.hp.gov.in/hppsc/"
+  ],
+  "domains": [
+   "hppsc.hp.gov.in"
+  ]
+ },
+ {
+  "id": "hprca",
+  "name": "HP Rajya Chayan Aayog",
+  "sector": "State SSB",
+  "state": "Himachal Pradesh",
+  "pages": [
+   "https://hprca.hp.gov.in/"
+  ],
+  "domains": [
+   "hprca.hp.gov.in"
+  ]
+ },
+ {
+  "id": "ukpsc",
+  "name": "UKPSC",
+  "sector": "State PSC",
+  "state": "Uttarakhand",
+  "pages": [
+   "https://psc.uk.gov.in/"
+  ],
+  "domains": [
+   "psc.uk.gov.in"
+  ]
+ },
+ {
+  "id": "uksssc",
+  "name": "UKSSSC",
+  "sector": "State SSB",
+  "state": "Uttarakhand",
+  "pages": [
+   "https://sssc.uk.gov.in/"
+  ],
+  "domains": [
+   "sssc.uk.gov.in"
+  ]
+ },
+ {
+  "id": "jpsc",
+  "name": "JPSC",
+  "sector": "State PSC",
+  "state": "Jharkhand",
+  "pages": [
+   "https://www.jpsc.gov.in/"
+  ],
+  "domains": [
+   "jpsc.gov.in"
+  ]
+ },
+ {
+  "id": "jssc",
+  "name": "JSSC",
+  "sector": "State SSB",
+  "state": "Jharkhand",
+  "pages": [
+   "https://jssc.jharkhand.gov.in/"
+  ],
+  "domains": [
+   "jssc.nic.in",
+   "jssc.jharkhand.gov.in"
+  ]
+ },
+ {
+  "id": "cgpsc",
+  "name": "CGPSC",
+  "sector": "State PSC",
+  "state": "Chhattisgarh",
+  "pages": [
+   "https://psc.cg.gov.in/"
+  ],
+  "domains": [
+   "psc.cg.gov.in"
+  ]
+ },
+ {
+  "id": "cgvyapam",
+  "name": "CG Vyapam",
+  "sector": "State SSB",
+  "state": "Chhattisgarh",
+  "pages": [
+   "https://vyapam.cgstate.gov.in/"
+  ],
+  "domains": [
+   "vyapam.cgstate.gov.in"
+  ]
+ },
+ {
+  "id": "apsc",
+  "name": "APSC",
+  "sector": "State PSC",
+  "state": "Assam",
+  "pages": [
+   "https://apsc.nic.in/"
+  ],
+  "domains": [
+   "apsc.nic.in"
+  ]
+ },
+ {
+  "id": "jkpsc",
+  "name": "JKPSC",
+  "sector": "State PSC",
+  "state": "Jammu & Kashmir",
+  "pages": [
+   "https://jkpsc.nic.in/"
+  ],
+  "domains": [
+   "jkpsc.nic.in"
+  ]
+ },
+ {
+  "id": "jkssb",
+  "name": "JKSSB",
+  "sector": "State SSB",
+  "state": "Jammu & Kashmir",
+  "pages": [
+   "https://jkssb.nic.in/"
+  ],
+  "domains": [
+   "jkssb.nic.in"
+  ]
+ },
+ {
+  "id": "goapsc",
+  "name": "Goa PSC",
+  "sector": "State PSC",
+  "state": "Goa",
+  "pages": [
+   "https://gpsc.goa.gov.in/"
+  ],
+  "domains": [
+   "gpsc.goa.gov.in"
+  ]
+ },
+ {
+  "id": "tpsc",
+  "name": "Tripura PSC",
+  "sector": "State PSC",
+  "state": "Tripura",
+  "pages": [
+   "https://tpsc.tripura.gov.in/"
+  ],
+  "domains": [
+   "tpsc.tripura.gov.in"
+  ]
+ },
+ {
+  "id": "mpscmeg",
+  "name": "Meghalaya PSC",
+  "sector": "State PSC",
+  "state": "Meghalaya",
+  "pages": [
+   "https://mpsc.nic.in/"
+  ],
+  "domains": [
+   "mpsc.nic.in"
+  ]
+ },
+ {
+  "id": "mizopsc",
+  "name": "Mizoram PSC",
+  "sector": "State PSC",
+  "state": "Mizoram",
+  "pages": [
+   "https://mpsc.mizoram.gov.in/"
+  ],
+  "domains": [
+   "mpsc.mizoram.gov.in"
+  ]
+ },
+ {
+  "id": "npsc",
+  "name": "Nagaland PSC",
+  "sector": "State PSC",
+  "state": "Nagaland",
+  "pages": [
+   "https://npsc.nagaland.gov.in/"
+  ],
+  "domains": [
+   "npsc.nagaland.gov.in"
+  ]
+ },
+ {
+  "id": "appscar",
+  "name": "Arunachal PSC",
+  "sector": "State PSC",
+  "state": "Arunachal Pradesh",
+  "pages": [
+   "https://appsc.gov.in/"
+  ],
+  "domains": [
+   "appsc.gov.in"
+  ]
+ },
+ {
+  "id": "spsc",
+  "name": "Sikkim PSC",
+  "sector": "State PSC",
+  "state": "Sikkim",
+  "pages": [
+   "https://spsc.sikkim.gov.in/"
+  ],
+  "domains": [
+   "spsc.sikkim.gov.in"
+  ]
+ },
+ {
+  "id": "manipurpsc",
+  "name": "Manipur PSC",
+  "sector": "State PSC",
+  "state": "Manipur",
+  "pages": [
+   "https://mpscmanipur.gov.in/"
+  ],
+  "domains": [
+   "mpscmanipur.gov.in"
+  ]
+ }
+]

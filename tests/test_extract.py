@@ -1,0 +1,42 @@
+from scraper.extract import (analyse, categories_mentioned, classify, extract_age, extract_dates,
+                             extract_education, extract_vacancies, parse_dates)
+
+
+def test_classify():
+    assert classify("Recruitment of Assistant Section Officer") == "recruitment"
+    assert classify("Final Result of Steno exam") == "result"
+    assert classify("Admit Card for CGL") == "admit_card"
+    assert classify("Answer Key for Tier I") == "answer_key"
+    assert classify("Corrigendum: extension of last date") == "corrigendum"
+    assert classify("Annual Examination Calendar 2027") == "calendar"
+    assert classify("Tender for supply of computers") is None
+    assert classify("About us") is None
+    assert classify("सहायक अध्यापक भर्ती 2026") == "recruitment"
+
+
+def test_dates():
+    d = [x[1].isoformat() for x in parse_dates("on 05/01/2027 and 3rd March 2026 and Dec 15, 2026")]
+    assert d == ["2027-01-05", "2026-03-03", "2026-12-15"]
+    r = extract_dates("Online application from 01-12-2026, Last Date 31-12-2026")
+    assert r == {"opens": "2026-12-01", "closes": "2026-12-31"}
+    assert extract_dates("closing date: 15.01.2027")["closes"] == "2027-01-15"
+    assert extract_dates("अंतिम तिथि 20-12-2026")["closes"] == "2026-12-20"
+
+
+def test_vacancies():
+    v = extract_vacancies("Total No. of Posts: 450 UR - 184 SC - 68 ST - 34 OBC - 119 EWS - 45 PwBD - 18")
+    assert v["total"] == 450
+    assert v["categories"] == {"UR": 184, "SC": 68, "ST": 34, "OBC": 119, "EWS": 45, "PwBD": 18}
+    # Relaxation lines must not be read as seat counts
+    v = extract_vacancies("Relaxation for SC/ST 5 years, OBC 3 years")
+    assert "categories" not in v
+
+
+def test_misc():
+    assert "Graduate" in extract_education("Bachelor's degree in any discipline")
+    assert "B.Tech/BE" in extract_education("B.Tech in Computer Science")
+    assert extract_education("10th pass + ITI in Fitter trade") == ["10th", "ITI"]
+    assert extract_age("Age: 18 to 27 years") == {"min": 18, "max": 27}
+    assert categories_mentioned("reserved for SC, OBC and Ex-Servicemen") == ["ExSM", "OBC", "SC"]
+    a = analyse("Advertisement No. 12/2026 dated 25-11-2026")
+    assert a["advt_no"] == "12/2026"

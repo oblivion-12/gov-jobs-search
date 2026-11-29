@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sarkari Job Tracker</title>
+<meta name="description" content="Government job notices collected only from official websites, updated automatically.">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f5132">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <h1>Sarkari Job Tracker</h1>
+    <p class="sub">Notices collected only from official government websites. <span id="updated">Loading…</span></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="filters" aria-label="Filters">
+    <input id="q" type="search" placeholder="Search post, organisation, advt no…" aria-label="Search">
+    <div class="grid">
+      <label>Status
+        <select id="status">
+          <option value="open">Open now</option>
+          <option value="new">New (last 7 days)</option>
+          <option value="closing">Closing in 7 days</option>
+          <option value="all">All</option>
+          <option value="saved">⭐ Saved</option>
+        </select>
+      </label>
+      <label>Type
+        <select id="type">
+          <option value="jobs">Recruitment + corrigenda</option>
+          <option value="recruitment">Recruitment only</option>
+          <option value="calendar">Upcoming / exam calendar</option>
+          <option value="admit_card">Admit cards</option>
+          <option value="answer_key">Answer keys</option>
+          <option value="result">Results</option>
+          <option value="any">Everything</option>
+        </select>
+      </label>
+      <label>State <select id="state"><option value="">All states</option></select></label>
+      <label>Sector <select id="sector"><option value="">All sectors</option></select></label>
+      <label>Education <select id="edu"><option value="">Any qualification</option></select></label>
+      <label>Category
+        <select id="cat">
+          <option value="">Any category</option>
+          <option>UR</option><option>SC</option><option>ST</option><option>OBC</option>
+          <option>EWS</option><option>PwBD</option><option>ExSM</option>
+        </select>
+      </label>
+      <label>Your age <input id="age" type="number" min="14" max="65" placeholder="e.g. 26"></label>
+      <label>Sort
+        <select id="sort">
+          <option value="new">Newest first</option>
+          <option value="closing">Closing soonest</option>
+          <option value="org">Organisation A–Z</option>
+        </select>
+      </label>
+    </div>
+    <div class="row">
+      <span id="count" class="muted"></span>
+      <button id="reset" type="button" class="link">Reset filters</button>
+    </div>
+  </section>
+
+  <section id="list" aria-live="polite"></section>
+  <p id="empty" class="muted center" hidden>No notices match these filters.</p>
+
+  <details class="sources">
+    <summary>Sources checked (<span id="srcsum"></span>)</summary>
+    <div id="srclist"></div>
+  </details>
+
+  <footer class="muted">
+    <p><b>How to read this:</b> every link points to an official government domain. Vacancy counts, dates, qualification and age
+      marked <i>auto-read</i> were extracted automatically from the official notice and can be wrong or missing —
+      always confirm in the official PDF before applying.</p>
+    <p>Government recruiters never ask for money by UPI/WhatsApp or promise jobs for payment. Apply only through the official link.</p>
+  </footer>
+</main>
+
+<template id="card">
+  <article class="card">
+    <div class="head">
+      <div>
+        <div class="org"></div>
+        <a class="title" target="_blank" rel="noopener"></a>
+      </div>
+      <button class="star" type="button" aria-label="Save">☆</button>
+    </div>
+    <div class="badges"></div>
+    <dl class="facts"></dl>
+    <div class="cats"></div>
+    <div class="links">
+      <a class="official" target="_blank" rel="noopener">Official notice ↗</a>
+      <a class="srcpage" target="_blank" rel="noopener">Source page ↗</a>
+    </div>
+  </article>
+</template>
+
+<script src="app.js"></script>
+</body>
+</html>
