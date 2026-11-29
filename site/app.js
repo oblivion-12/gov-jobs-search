@@ -5,7 +5,8 @@
     "Pharmacy", "B.Ed/Teaching", "LLB/Law", "CA/CMA/CS", "Post Graduate", "PhD"];
   const RELAX = { SC: 5, ST: 5, OBC: 3, PwBD: 10, ExSM: 3, EWS: 0, UR: 0, "": 0 };
   const TYPE_LABEL = { recruitment: "Recruitment", corrigendum: "Corrigendum / date change", calendar: "Exam calendar",
-    admit_card: "Admit card", answer_key: "Answer key", result: "Result" };
+    admit_card: "Admit card", answer_key: "Answer key", result: "Result / shortlist", syllabus: "Syllabus" };
+  const OPEN_DAYS = 45;
   const FIELDS = ["q", "status", "type", "state", "sector", "edu", "cat", "age", "sort"];
   const DAY = 86400000;
   let jobs = [];
@@ -21,7 +22,17 @@
   const fmtDate = (s) => { const d = parseDay(s); return d ? d.toLocaleDateString("en-IN", { day: "2-digit", month: "short", year: "numeric" }) : ""; };
   const daysLeft = (j) => { const d = parseDay(j.closes); return d ? Math.round((d - today) / DAY) : null; };
   const ageDays = (j) => (Date.now() - new Date(j.first_seen)) / DAY;
-  const isClosed = (j) => { const d = daysLeft(j); return d !== null ? d < 0 : ageDays(j) > 60; };
+  // Reference date when no closing date was found: the newest date in the listing, else when we first saw it
+  // (not for notices that were already on the page when tracking started — their age is unknown).
+  const refDay = (j) => j.posted || (j.baseline ? null : j.first_seen.slice(0, 10));
+  const isNew = (j) => !j.baseline && ageDays(j) <= 7;
+  const isClosed = (j) => {
+    const d = daysLeft(j);
+    if (d !== null) return d < 0;
+    const r = parseDay(refDay(j));
+    return !r || (today - r) / DAY > OPEN_DAYS;
+  };
+  const sortKey = (j) => j.posted || (j.baseline ? "" : j.first_seen);
 
   function options(sel, values) {
     for (const v of values) { const o = document.createElement("option"); o.value = o.textContent = v; sel.appendChild(o); }
@@ -32,7 +43,7 @@
   function match(j, f) {
     if (f.status === "saved") { if (!saved.has(j.id)) return false; }
     else if (f.status === "open" && isClosed(j)) return false;
-    else if (f.status === "new" && ageDays(j) > 7) return false;
+    else if (f.status === "new" && !isNew(j)) return false;
     else if (f.status === "closing") { const d = daysLeft(j); if (d === null || d < 0 || d > 7) return false; }
 
     if (f.type === "jobs") { if (j.type !== "recruitment" && j.type !== "corrigendum") return false; }
@@ -58,7 +69,7 @@
   function sorter(kind) {
     if (kind === "closing") return (a, b) => (daysLeft(a) ?? 1e9) - (daysLeft(b) ?? 1e9) || b.first_seen.localeCompare(a.first_seen);
     if (kind === "org") return (a, b) => a.org.localeCompare(b.org) || b.first_seen.localeCompare(a.first_seen);
-    return (a, b) => b.first_seen.localeCompare(a.first_seen);
+    return (a, b) => sortKey(b).localeCompare(sortKey(a)) || b.first_seen.localeCompare(a.first_seen);
   }
 
   function badge(text, cls = "") { const s = document.createElement("span"); s.className = "b " + cls; s.textContent = text; return s; }
@@ -81,7 +92,7 @@
     star.onclick = () => { saved.has(j.id) ? saved.delete(j.id) : saved.add(j.id); put("saved", [...saved]); paint(); };
 
     const b = n.querySelector(".badges");
-    if (ageDays(j) <= 7) b.appendChild(badge("NEW", "new"));
+    if (isNew(j)) b.appendChild(badge("NEW", "new"));
     if (closed) b.appendChild(badge("Closed", "closed"));
     else if (left !== null && left <= 7) b.appendChild(badge(left === 0 ? "Closes today" : `${left} day${left > 1 ? "s" : ""} left`, "soon"));
     b.appendChild(badge(TYPE_LABEL[j.type] || j.type, "type"));
@@ -90,6 +101,7 @@
 
     const dl = n.querySelector(".facts");
     fact(dl, "Advt no.", j.advt_no);
+    fact(dl, "Notice date", j.posted && !j.closes ? fmtDate(j.posted) : "");
     fact(dl, "Opens", fmtDate(j.opens));
     fact(dl, "Last date", fmtDate(j.closes));
     fact(dl, "Total posts", j.total ? String(j.total) : "");

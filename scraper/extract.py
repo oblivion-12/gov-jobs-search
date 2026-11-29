@@ -16,9 +16,14 @@ RECRUIT_RE = re.compile(
     re.I,
 )
 TYPE_RULES = [
-    ("result", re.compile(r"\bresult|final\s+select|merit\s+list|selected\s+candidates|परिणाम", re.I)),
+    ("result", re.compile(
+        r"\bresult|final\s+select|merit\s+list|select(?:ed|ion)\s+list|selected\s+candidate|shortlist|short-listed"
+        r"|provisionally\s+(?:selected|qualified|shortlisted)|qualified\s+candidates|interview\s+schedule"
+        r"|schedule\s+(?:of|for)\s+interview|document\s+verification|\bdv\b|\bpeme\b|wait\s*-?\s*list|cut\s*-?\s*off"
+        r"|marks\s+of|score\s*card|परिणाम|चयन\s+सूची", re.I)),
     ("admit_card", re.compile(r"admit\s*card|e-?admit|call\s*letter|hall\s*ticket|प्रवेश\s*पत्र", re.I)),
     ("answer_key", re.compile(r"answer\s*key|उत्तर\s*कुंजी", re.I)),
+    ("syllabus", re.compile(r"syllabus|exam\s+pattern|scheme\s+of\s+exam|पाठ्यक्रम", re.I)),
     ("calendar", re.compile(r"calendar|tentative\s+schedule|annual\s+plan|कैलेंडर", re.I)),
     ("corrigendum", re.compile(r"corrigendum|addendum|extension|extended|शुद्धि", re.I)),
     ("recruitment", RECRUIT_RE),
@@ -56,7 +61,7 @@ def _mk(y: int, m: int, d: int) -> date | None:
         dt = date(y, m, d)
     except ValueError:
         return None
-    return dt if 2015 <= dt.year <= 2035 else None
+    return dt if 2000 <= dt.year <= 2035 else None
 
 
 def parse_dates(text: str) -> list[tuple[int, date]]:
@@ -229,3 +234,20 @@ def analyse(text: str) -> dict:
     }
     out.update(extract_vacancies(text))
     return out
+
+
+YEAR_RE = re.compile(r"(?<!\d)(20[0-3]\d)(?!\d)")
+
+
+def latest_date(text: str, today: date | None = None) -> str | None:
+    """Most recent date (not in the future by > 1 year) found in title/context/url.
+
+    Used as a rough "posted" date so old notices still listed on a page aren't
+    shown as open. Falls back to 1 January of the latest year mentioned.
+    """
+    today = today or date.today()
+    ds = [d for _, d in parse_dates(text) if d.year <= today.year + 1]
+    if ds:
+        return max(ds).isoformat()
+    ys = [int(y) for y in YEAR_RE.findall(text) if int(y) <= today.year + 1]
+    return date(max(ys), 1, 1).isoformat() if ys else None

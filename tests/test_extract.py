@@ -40,3 +40,22 @@ def test_misc():
     assert categories_mentioned("reserved for SC, OBC and Ex-Servicemen") == ["ExSM", "OBC", "SC"]
     a = analyse("Advertisement No. 12/2026 dated 25-11-2026")
     assert a["advt_no"] == "12/2026"
+
+
+def test_result_like_notices_are_not_recruitment():
+    for t in ["List of Shortlisted Candidates for Interview for the post of Officer",
+              "Interview schedule for Clerical Recruitment",
+              "List of Provisionally Selected Candidate under Wait List",
+              "Notice regarding DV and PEME for the post of Field Supervisor"]:
+        assert classify(t) == "result", t
+    assert classify("Syllabus for recruitment of Junior Engineer") == "syllabus"
+
+
+def test_latest_date():
+    from datetime import date
+    from scraper.extract import latest_date
+    t = date(2026, 11, 29)
+    assert latest_date("Interview schedule View 15 Mar 2008", t) == "2008-03-15"
+    assert latest_date("Advt 2024 and corrigendum 05-10-2026", t) == "2026-10-05"
+    assert latest_date("Recruitment 2025 notice", t) == "2025-01-01"
+    assert latest_date("no dates here", t) is None

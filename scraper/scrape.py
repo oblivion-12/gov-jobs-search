@@ -22,7 +22,7 @@ from urllib.parse import urljoin, urlparse
 import requests
 from bs4 import BeautifulSoup
 
-from .extract import analyse, classify
+from .extract import analyse, classify, latest_date
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES = ROOT / "sources.json"
@@ -30,18 +30,26 @@ OUT = ROOT / "site" / "data" / "jobs.json"
 NEW_OUT = ROOT / "site" / "data" / "new.json"
 
 IST = timezone(timedelta(hours=5, minutes=30))
-UA = "Mozilla/5.0 (compatible; SarkariJobTracker/1.0; +https://github.com/)"
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+      "Chrome/130.0.0.0 Safari/537.36")
 TIMEOUT = 30
 MAX_PDF_BYTES = 12 * 1024 * 1024
 MAX_PDFS_PER_RUN = 80
 PDF_PAGES = 8
 KEEP_DAYS = 120
-GENERIC = re.compile(r"^(click\s*here|here|download|view|pdf|details?|more|read\s*more|new|link|apply|open)\W*$", re.I)
+GENERIC = re.compile(
+    r"^(click\s*here|here|download|view|pdf|details?|more|read\s*more|new|link|apply|apply\s+online|open|english|hindi"
+    r"|advertisement|detailed\s+advertisement|notification|notice|corrigendum|updated\s+on\b.*|[\d\s./-]+)\W*$", re.I)
 OFFICIAL_SUFFIXES = (".gov.in", ".nic.in")
 
 log = logging.getLogger("scrape")
 session = requests.Session()
-session.headers.update({"User-Agent": UA, "Accept-Language": "en-IN,en;q=0.9,hi;q=0.8"})
+session.headers.update({
+    "User-Agent": UA,
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "en-IN,en;q=0.9,hi;q=0.8",
+    "Upgrade-Insecure-Requests": "1",
+})
 
 
 def now_ist() -> datetime:
@@ -122,7 +130,13 @@ def links_from_page(src: dict, page_url: str) -> list[dict]:
             continue
         anchor = clean(a.get_text(" ")) or clean(a.get("title", ""))
         context = row_text(a)
-        title = context if (not anchor or GENERIC.match(anchor) or len(anchor) < 12) else anchor
+        anchor = re.sub(r'^[\s">\'\-:|]+', "", anchor)
+        if not anchor or GENERIC.match(anchor) or len(anchor) < 12:
+            title = context
+        elif len(anchor) < 40 and context.startswith(anchor) is False and len(context) > len(anchor) + 15:
+            title = f"{anchor} — {context}" if anchor.lower() not in context.lower() else context
+        else:
+            title = anchor
         if len(title) < 10:
             continue
         kind = classify(f"{title} {context}") or (classify(href) if "recruit" in href.lower() else None)
@@ -167,8 +181,54 @@ def scrape_source(src: dict) -> tuple[dict, list[dict], str | None]:
                 items.setdefault(it["url"], it)
         except Exception as e:
             errors.append(f"{page}: {type(e).__name__}: {str(e)[:120]}")
+            # Page moved (404) or blocked deep link: fall back to the site's home page.
+            resp = getattr(e, "response", None)
+            root = f"{urlparse(page).scheme}://{urlparse(page).netloc}/"
+            if resp is not None and resp.status_code in (403, 404) and page.rstrip("/") != root.rstrip("/"):
+                try:
+                    for it in links_from_page(src, root):
+                        items.setdefault(it["url"], it)
+                except Exception as e2:
+                    errors.append(f"{root}: {type(e2).__name__}: {str(e2)[:120]}")
     err = "; ".join(errors) if errors and not items else None
     return src, list(items.values()), err
+
+
+def needs_pdf(it: dict) -> bool:
+    return urlparse(it["url"]).path.lower().endswith(".pdf") and it["type"] in ("recruitment", "corrigendum")
+
+
+def enrich(j: dict, src: dict, it: dict, ts: str, pdf_ok: bool) -> None:
+    """Fill a job record from its listing (and the PDF when allowed)."""
+    text = f"{it['title']}\n{it['context']}"
+    pdf_parsed = False
+    tried = False
+    if needs_pdf(it) and pdf_ok:
+        tried = True
+        try:
+            t = pdf_text(it["url"])
+            if len(t) > 200:
+                text += "\n" + t
+                pdf_parsed = True
+        except Exception as e:
+            log.debug("pdf fetch failed %s: %s", it["url"], e)
+    j.update({
+        "id": job_id(it["url"]),
+        "title": it["title"],
+        "url": it["url"],
+        "page_url": it["page_url"],
+        "org": src["name"],
+        "source_id": src["id"],
+        "sector": src["sector"],
+        "state": src["state"],
+        "type": it["type"],
+        "last_seen": ts,
+        "tls_ok": it["tls_ok"],
+        "pdf_parsed": pdf_parsed,
+        "pdf_tried": tried or not needs_pdf(it),
+        "posted": latest_date(f"{it['title']} {it['context']} {it['url']}"),
+        **analyse(text),
+    })
 
 
 def job_id(url: str) -> str:
@@ -193,49 +253,47 @@ def run(only: set[str] | None = None, workers: int = 10) -> dict:
     with ThreadPoolExecutor(max_workers=workers) as ex:
         results = list(ex.map(scrape_source, sources))
 
+    first_run = not old
+    src_by_id = {s["id"]: s for s in sources}
+    backfill: list = []
     for src, items, err in results:
         status.append({"id": src["id"], "name": src["name"], "ok": err is None,
                        "found": len(items), "error": err, "checked_at": ts})
         for it in items:
             jid = job_id(it["url"])
             if jid in jobs:
-                jobs[jid]["last_seen"] = ts
-                if it["type"] != jobs[jid]["type"] and it["type"] == "corrigendum":
-                    jobs[jid]["type"] = "corrigendum"
+                j = jobs[jid]
+                j.setdefault("baseline", True)  # records from before this field existed
+                j["last_seen"] = ts
+                j["type"] = it["type"]  # classification rules may have improved
+                j["title"] = it["title"]
+                j["posted"] = latest_date(f"{it['title']} {it['context']} {it['url']}")
+                if not j.get("pdf_tried"):
+                    backfill.append((jid, it))
                 continue
-            text = f"{it['title']}\n{it['context']}"
-            pdf_parsed = False
-            is_pdf = urlparse(it["url"]).path.lower().endswith(".pdf")
-            if is_pdf and it["type"] in ("recruitment", "corrigendum") and pdf_budget > 0:
-                pdf_budget -= 1
-                try:
-                    t = pdf_text(it["url"])
-                    if len(t) > 200:
-                        text += "\n" + t
-                        pdf_parsed = True
-                except Exception as e:
-                    log.debug("pdf fetch failed %s: %s", it["url"], e)
-            info = analyse(text)
             jobs[jid] = {
-                "id": jid,
-                "title": it["title"],
-                "url": it["url"],
-                "page_url": it["page_url"],
-                "org": src["name"],
-                "source_id": src["id"],
-                "sector": src["sector"],
-                "state": src["state"],
-                "type": it["type"],
                 "first_seen": ts,
-                "last_seen": ts,
-                "tls_ok": it["tls_ok"],
-                "pdf_parsed": pdf_parsed,
-                **info,
+                "baseline": first_run,
             }
+            enrich(jobs[jid], src, it, ts, pdf_ok=pdf_budget > 0)
+            if needs_pdf(it):
+                pdf_budget -= 1
             new_ids.append(jid)
 
-    # On the very first run everything is "new"; don't spam alerts.
-    first_run = not old
+    # Read PDFs of recent notices found earlier but not yet parsed.
+    for jid, it in sorted(backfill, key=lambda x: jobs[x[0]].get("posted") or "", reverse=True):
+        if pdf_budget <= 0:
+            break
+        j = jobs[jid]
+        if j["type"] not in ("recruitment", "corrigendum"):
+            j["pdf_tried"] = True
+            continue
+        src = src_by_id.get(j["source_id"])
+        if src:
+            enrich(j, src, it, ts, pdf_ok=True)
+            if needs_pdf(it):
+                pdf_budget -= 1
+
     cutoff = (now_ist() - timedelta(days=KEEP_DAYS)).isoformat()
     today = now_ist().date().isoformat()
     jobs = {k: v for k, v in jobs.items()
@@ -248,6 +306,7 @@ def run(only: set[str] | None = None, workers: int = 10) -> dict:
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    # On the very first run everything is "new"; don't spam alerts.
     new_jobs = [] if first_run else [jobs[i] for i in new_ids if i in jobs]
     NEW_OUT.write_text(json.dumps({"updated_at": ts, "jobs": new_jobs}, ensure_ascii=False, indent=1),
                        encoding="utf-8")
