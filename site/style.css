@@ -68,3 +68,13 @@ footer { padding: 8px 0 40px; }
 .b.v-link { background: var(--info-soft); color: var(--info); border-color: transparent; }
 .b.v-unconf { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
 .auto.portal { color: var(--accent); font-style: normal; font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 10px; }
+.btn { font: inherit; font-size: .9rem; padding: 7px 14px; border-radius: 8px; border: 1px solid var(--line);
+  background: var(--bg); color: var(--text); cursor: pointer; }
+.btn.primary { background: var(--brand); border-color: var(--brand); color: var(--surface); font-weight: 600; }
+.btn:disabled { opacity: .6; cursor: wait; }
+.token-box { margin-top: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); font-size: .9rem; }
+.token-box ol { padding-left: 20px; margin: 6px 0; }
+.token-box a { color: var(--brand); }
+.row2 { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.row2 input { flex: 1 1 220px; }

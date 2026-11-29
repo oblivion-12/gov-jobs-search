@@ -184,27 +184,139 @@
     }));
   }
 
+  function fillSelect(sel, values) {
+    const keep = sel.value;
+    while (sel.options.length > 1) sel.remove(1);
+    options(sel, values);
+    if ([...sel.options].some((o) => o.value === keep)) sel.value = keep;
+  }
+
+  let dataUpdatedAt = null;
+  function showUpdated() {
+    if (!dataUpdatedAt) return;
+    const upd = new Date(dataUpdatedAt);
+    const mins = Math.max(0, Math.round((Date.now() - upd) / 60000));
+    $("updated").textContent = `Last updated ${upd.toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })}` +
+      ` (${mins < 1 ? "just now" : mins < 60 ? mins + " min ago" : Math.round(mins / 60) + " h ago"}).`;
+  }
+
+  // Returns true when newer data than what is shown was loaded.
+  async function loadData() {
+    // The query string bypasses browser and CDN caches so a click always gets the latest published file.
+    const r = await fetch(`data/jobs.json?t=${Date.now()}`, { cache: "no-store" });
+    const data = await r.json();
+    if (!data.updated_at) throw new Error("no data yet");
+    const newer = data.updated_at !== dataUpdatedAt;
+    dataUpdatedAt = data.updated_at;
+    jobs = data.jobs || [];
+    fillSelect($("state"), [...new Set(jobs.map((j) => j.state))].filter((s) => s !== "All India").sort());
+    fillSelect($("sector"), [...new Set(jobs.map((j) => j.sector))].sort());
+    renderSources(data.sources || []);
+    showUpdated();
+    return newer;
+  }
+
   async function load() {
-    try {
-      const r = await fetch("data/jobs.json", { cache: "no-store" });
-      const data = await r.json();
-      jobs = data.jobs || [];
-      if (!data.updated_at) throw new Error("no data yet");
-      const upd = new Date(data.updated_at);
-      const mins = Math.round((Date.now() - upd) / 60000);
-      $("updated").textContent = `Last updated ${upd.toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" })}` +
-        (mins >= 0 ? ` (${mins < 60 ? mins + " min" : Math.round(mins / 60) + " h"} ago).` : ".");
-      options($("state"), [...new Set(jobs.map((j) => j.state))].filter((s) => s !== "All India").sort());
-      options($("sector"), [...new Set(jobs.map((j) => j.sector))].sort());
-      options($("edu"), EDU);
-      renderSources(data.sources || []);
-    } catch (e) {
-      $("updated").textContent = "No data yet — the first update runs automatically within 30 minutes (or run the scraper, see README).";
+    options($("edu"), EDU);
+    try { await loadData(); } catch (e) {
+      $("updated").textContent = "No data yet — press “Update now” to collect it.";
     }
     const f = store("filters", null);
     if (f) for (const k of FIELDS) if (f[k] != null && $(k)) $(k).value = f[k];
     render();
+    setInterval(showUpdated, 60000);
+    watchRun(false);
   }
+
+  // ------------------------------------------------------------ manual update via GitHub Actions
+  const REPO = (() => {
+    const owner = location.hostname.endsWith(".github.io") ? location.hostname.split(".")[0] : "oblivion-12";
+    const name = location.hostname.endsWith(".github.io") ? (location.pathname.split("/")[1] || "gov-jobs-search") : "gov-jobs-search";
+    return `${owner}/${name}`;
+  })();
+  const API = `https://api.github.com/repos/${REPO}`;
+  const status = (t) => { $("upd-status").textContent = t; };
+  $("actions-link").href = `https://github.com/${REPO}/actions/workflows/update.yml`;
+  document.querySelectorAll(".repo-name").forEach((e) => { e.textContent = REPO; });
+
+  async function latestRun() {
+    const r = await fetch(`${API}/actions/runs?per_page=1&t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) throw new Error("GitHub API " + r.status);
+    return (await r.json()).workflow_runs[0];
+  }
+
+  let watching = false;
+  async function watchRun(fromClick, since) {
+    if (watching) return;
+    watching = true;
+    $("update").disabled = true;
+    let sawRunning = false;
+    try {
+      for (let i = 0; i < 90; i++) {           // up to ~45 minutes
+        let run;
+        try { run = await latestRun(); } catch (e) { if (!fromClick) break; status("Waiting for GitHub…"); }
+        if (run && (!since || new Date(run.created_at) >= since)) {
+          const mins = Math.round((Date.now() - new Date(run.run_started_at || run.created_at)) / 60000);
+          if (run.status === "completed") {
+            if (fromClick || sawRunning) {
+              status(run.conclusion === "success" ? "Update finished — loading new data…" : `Update ended (${run.conclusion}).`);
+              await new Promise((ok) => setTimeout(ok, 15000)); // let the website copy refresh
+              const newer = await loadData().catch(() => false);
+              render();
+              status(newer ? "✓ New data loaded." : "Update finished. No newer data than shown.");
+            } else status("");
+            break;
+          }
+          sawRunning = true;
+          status(`Update running… ${mins} min so far (usually 10–15 min). New data will load automatically.`);
+        } else if (!fromClick) { break; } else { status("Starting update…"); }
+        await new Promise((ok) => setTimeout(ok, 30000));
+      }
+    } finally {
+      watching = false;
+      $("update").disabled = false;
+    }
+  }
+
+  function getToken() { try { return localStorage.getItem("sjt_token"); } catch { return null; } }
+
+  async function startUpdate() {
+    const token = getToken();
+    if (!token) { $("token-box").hidden = false; return; }
+    status("Starting update…");
+    const since = new Date(Date.now() - 5000);
+    const r = await fetch(`${API}/actions/workflows/update.yml/dispatches`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" },
+      body: JSON.stringify({ ref: "main" }),
+    }).catch(() => null);
+    if (!r || r.status !== 204) {
+      status(r && (r.status === 401 || r.status === 403 || r.status === 404)
+        ? "GitHub refused the token (expired or missing “Actions: Read and write”). Please save a new one."
+        : "Could not reach GitHub. Try again in a minute.");
+      if (r && [401, 403, 404].includes(r.status)) { try { localStorage.removeItem("sjt_token"); } catch {} $("token-box").hidden = false; }
+      return;
+    }
+    watchRun(true, since);
+  }
+
+  $("update").onclick = startUpdate;
+  $("token-save").onclick = () => {
+    const t = $("token").value.trim();
+    if (!t) return;
+    try { localStorage.setItem("sjt_token", t); } catch {}
+    $("token").value = ""; $("token-box").hidden = true;
+    startUpdate();
+  };
+  $("token-cancel").onclick = () => { $("token-box").hidden = true; };
+  $("check").onclick = async () => {
+    $("check").disabled = true; status("Checking…");
+    try {
+      const newer = await loadData(); render();
+      status(newer ? "✓ New data loaded." : "You already have the latest data. Press “Update now” to collect fresh notices.");
+    } catch { status("Could not load data."); }
+    $("check").disabled = false;
+  };
 
   let timer;
   for (const k of FIELDS) $(k).addEventListener(k === "q" || k === "age" ? "input" : "change", () => {

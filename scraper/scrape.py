@@ -32,7 +32,7 @@ NEW_OUT = ROOT / "site" / "data" / "new.json"
 IST = timezone(timedelta(hours=5, minutes=30))
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/130.0.0.0 Safari/537.36")
-TIMEOUT = 30
+TIMEOUT = (8, 25)  # (connect, read) seconds; sites that block overseas servers fail fast
 MAX_PDF_BYTES = 12 * 1024 * 1024
 MAX_PDFS_PER_RUN = 80
 PDF_PAGES = 8
@@ -61,7 +61,7 @@ def get(url: str, **kw) -> requests.Response:
     verification fails we retry without it, but only for hosts on the source's
     official allow-list (checked by the caller), and flag the result."""
     last = None
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             r = session.get(url, timeout=TIMEOUT, **kw)
             r.raise_for_status()
@@ -78,9 +78,11 @@ def get(url: str, **kw) -> requests.Response:
                     return r
                 except requests.RequestException as e2:
                     last = e2
+        except (requests.exceptions.ConnectTimeout, requests.exceptions.ConnectionError) as e:
+            raise e  # unreachable host (often geo-blocked): retrying only wastes time
         except requests.RequestException as e:
             last = e
-        time.sleep(2 * (attempt + 1))
+        time.sleep(2)
     raise last  # type: ignore[misc]
 
 
@@ -310,7 +312,8 @@ def run(only: set[str] | None = None, workers: int = 10) -> dict:
             if v["last_seen"] >= cutoff or (v.get("closes") and v["closes"] >= today)}
 
     data = {
-        "updated_at": ts,
+        "updated_at": now_ist().isoformat(timespec="seconds"),
+        "run_started": ts,
         "sources": sorted(status, key=lambda s: s["name"].lower()),
         "jobs": sorted(jobs.values(), key=lambda j: j["first_seen"], reverse=True),
     }

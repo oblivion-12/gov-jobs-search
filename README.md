@@ -1,4 +1,4 @@
-# Sarkari Job Tracker
+# Govt Job Search
 
 A free, self-updating website that collects Indian government job notices **only from official websites**
 (UPSC, SSC, Railways, IBPS/SBI/RBI and public sector banks, insurance, defence, CAPF, DRDO/ISRO/BARC, 30+ PSUs,
@@ -46,12 +46,12 @@ so GitHub's servers can't read them directly. To still catch those vacancies, th
 
 ## Set up (free, about 10 minutes, no coding)
 1. Create a free account at github.com.
-2. Create a new **public** repository (e.g. `sarkari-job-tracker`) and upload all the files in this folder
+2. Create a new **public** repository (e.g. `gov-jobs-search`) and upload all the files in this folder
    (or push them with git).
 3. In the repository: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
 4. **Actions** tab → enable workflows if asked → open "Update job notices" → **Run workflow**.
 5. After it finishes (5–15 minutes the first time), your site is at
-   `https://<your-username>.github.io/sarkari-job-tracker/`. It then updates by itself every 30 minutes.
+   `https://<your-username>.github.io/gov-jobs-search/`. It then updates by itself every 30 minutes.
 
 ### Telegram alerts (optional)
 1. In Telegram, message **@BotFather** → `/newbot` → copy the bot token.

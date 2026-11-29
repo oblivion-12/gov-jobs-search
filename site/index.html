@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sarkari Job Tracker</title>
+<title>Govt Job Search</title>
 <meta name="description" content="Government job notices collected only from official websites, updated automatically.">
 <link rel="stylesheet" href="style.css">
 <link rel="manifest" href="manifest.json">
@@ -12,8 +12,28 @@
 <body>
 <header class="top">
   <div class="wrap">
-    <h1>Sarkari Job Tracker</h1>
+    <h1>Govt Job Search</h1>
     <p class="sub">Notices collected only from official government websites. <span id="updated">Loading…</span></p>
+    <div class="actions">
+      <button id="check" type="button" class="btn">↻ Check for new data</button>
+      <button id="update" type="button" class="btn primary">⚡ Update now</button>
+      <span id="upd-status" class="muted" role="status"></span>
+    </div>
+    <div id="token-box" class="token-box" hidden>
+      <p><b>One-time setup for the “Update now” button.</b> Starting an update needs permission from your GitHub account.</p>
+      <ol>
+        <li>Open <a id="pat-link" target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new">GitHub → new fine-grained token</a>.</li>
+        <li>Token name: <i>govt-job-search</i> · Expiration: 1 year · Repository access: <b>Only select repositories</b> → <span class="repo-name"></span>.</li>
+        <li>Permissions → Repository permissions → <b>Actions: Read and write</b>. Nothing else. Click <b>Generate token</b> and copy it.</li>
+        <li>Paste it here. It is saved <b>only in this browser</b> and sent only to github.com.</li>
+      </ol>
+      <div class="row2">
+        <input id="token" type="password" placeholder="github_pat_…" autocomplete="off" aria-label="GitHub token">
+        <button id="token-save" type="button" class="btn primary">Save &amp; update</button>
+        <button id="token-cancel" type="button" class="btn">Cancel</button>
+      </div>
+      <p class="muted">No token? You can also start an update yourself: <a id="actions-link" target="_blank" rel="noopener">Actions → Update job notices → Run workflow</a>.</p>
+    </div>
   </div>
 </header>
 

@@ -1,6 +1,6 @@
 {
-  "name": "Sarkari Job Tracker",
-  "short_name": "Sarkari Jobs",
+  "name": "Govt Job Search",
+  "short_name": "Govt Jobs",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f6f7f5",

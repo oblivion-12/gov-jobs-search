@@ -43,7 +43,7 @@ jobs:
 
       - name: Save data to repository
         run: |
-          git config user.name "job-tracker-bot"
+          git config user.name "govt-job-search-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data
           git diff --cached --quiet || git commit -m "Update job data $(TZ=Asia/Kolkata date '+%d-%m-%Y %H:%M IST')"
