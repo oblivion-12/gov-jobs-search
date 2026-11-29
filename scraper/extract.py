@@ -20,7 +20,7 @@ TYPE_RULES = [
         r"\bresult|final\s+select|merit\s+list|select(?:ed|ion)\s+list|selected\s+candidate|shortlist|short-listed"
         r"|provisionally\s+(?:selected|qualified|shortlisted)|qualified\s+candidates|interview\s+schedule"
         r"|schedule\s+(?:of|for)\s+interview|document\s+verification|\bdv\b|\bpeme\b|wait\s*-?\s*list|cut\s*-?\s*off"
-        r"|marks\s+of|score\s*card|परिणाम|चयन\s+सूची", re.I)),
+        r"|marks\s+of|score\s*card|rejection\s+(?:notice|list)|rejected\s+candidates|परिणाम|चयन\s+सूची", re.I)),
     ("admit_card", re.compile(r"admit\s*card|e-?admit|call\s*letter|hall\s*ticket|प्रवेश\s*पत्र", re.I)),
     ("answer_key", re.compile(r"answer\s*key|उत्तर\s*कुंजी", re.I)),
     ("syllabus", re.compile(r"syllabus|exam\s+pattern|scheme\s+of\s+exam|पाठ्यक्रम", re.I)),
@@ -30,7 +30,7 @@ TYPE_RULES = [
 ]
 IGNORE_RE = re.compile(
     r"tender|\brti\b|auction|e-?procure|quotation|\beoi\b|expression\s+of\s+interest"
-    r"|annual\s+report|press\s+release|circular\s+for\s+staff|pension|holiday|सूचना\s+का\s+अधिकार",
+    r"|annual\s+report|press\s+release|circular\s+for\s+staff|pension|holiday|\bgem/\d|two-factor|सूचना\s+का\s+अधिकार",
     re.I,
 )
 
@@ -85,10 +85,10 @@ def parse_dates(text: str) -> list[tuple[int, date]]:
 
 CLOSE_KW = re.compile(
     r"last\s+date|closing\s+date|closes?\s+on|close\s+date|end\s+date|up\s*to|upto|till|before"
-    r"|deadline|अंतिम\s+तिथि|अन्तिम\s+तिथि", re.I)
+    r"|deadline|(?<=\d{4})\s+(?:to|till)\b|अंतिम\s+तिथि|अन्तिम\s+तिथि", re.I)
 OPEN_KW = re.compile(
     r"opening\s+date|start(?:ing)?\s+date|commence|starts?\s+(?:on|from)|open(?:s|ed)?\s+(?:on|from)"
-    r"|from\s+date|online\s+application\s+from|प्रारंभ", re.I)
+    r"|from\s+date|online\s+application\s+from|registration\s+(?:from|starts?)|प्रारंभ", re.I)
 
 
 def _date_after_keyword(text: str, kw: re.Pattern, window: int = 140) -> date | None:

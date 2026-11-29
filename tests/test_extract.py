@@ -59,3 +59,9 @@ def test_latest_date():
     assert latest_date("Advt 2024 and corrigendum 05-10-2026", t) == "2026-10-05"
     assert latest_date("Recruitment 2025 notice", t) == "2025-01-01"
     assert latest_date("no dates here", t) is None
+
+
+def test_ibps_registration_and_rejection():
+    assert extract_dates("SBI Recruitment of Officers Registration From 21-Nov-2026 To 11-Dec-2026") == {"opens": "2026-11-21", "closes": "2026-12-11"}
+    assert classify("REJECTION NOTICE No. 391 for the post of PGT") == "result"
+    assert classify("Corrigendum 2: GEM/2026/B/8134254 - Appointment of an Actuary") is None
