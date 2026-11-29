@@ -20,6 +20,7 @@ from __future__ import annotations
 import json
 import logging
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlparse
@@ -36,6 +37,7 @@ PORTALS = ROOT / "portals.json"
 SEEN = ROOT / "site" / "data" / "leads_seen.json"
 
 MAX_NEW_POSTS = 160       # portal posts read per run
+TIME_BUDGET = 9 * 60      # seconds for all portal work per run; the rest continues next run
 MAX_VERIFY = 90           # official files opened per run
 POST_KEEP_DAYS = 90
 
@@ -245,6 +247,7 @@ def collect(jobs: dict, sources: list[dict], ts: str, first_run: bool) -> tuple[
     portals = load_json(PORTALS, [])
     if not portals:
         return [], []
+    deadline = time.monotonic() + TIME_BUDGET
     dom_map = official_domains(sources)
     seen: dict = load_json(SEEN, {})
     first_run = first_run or not SEEN.exists()  # don't flag a portal backlog as "new"
@@ -266,6 +269,8 @@ def collect(jobs: dict, sources: list[dict], ts: str, first_run: bool) -> tuple[
 
     def _read(pu):
         portal, u = pu
+        if time.monotonic() > deadline:
+            return portal, u, "error"  # out of time: read next run
         try:
             return portal, u, read_post(u, dom_map)
         except Exception as e:
@@ -333,7 +338,7 @@ def collect(jobs: dict, sources: list[dict], ts: str, first_run: bool) -> tuple[
             if info["reported"].get(k):
                 rec[k] = info["reported"][k]
         rec["details_from"] = "portal"
-        if level_link and verify_budget > 0:
+        if level_link and verify_budget > 0 and time.monotonic() < deadline:
             verify_budget -= 1
             upgrade(rec, key_url)
         jobs[jid] = rec
@@ -342,7 +347,7 @@ def collect(jobs: dict, sources: list[dict], ts: str, first_run: bool) -> tuple[
 
     # Retry verification for earlier portal records that are still unconfirmed.
     for j in sorted(jobs.values(), key=lambda j: j.get("posted") or "", reverse=True):
-        if verify_budget <= 0:
+        if verify_budget <= 0 or time.monotonic() > deadline:
             break
         if j.get("verification") == "official_link" and j.get("verify_attempts", 0) < 6 and j["id"] not in new_ids:
             verify_budget -= 1
