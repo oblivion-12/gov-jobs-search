@@ -21,7 +21,9 @@ TYPE_RULES = [
         r"|provisionally\s+(?:selected|qualified|shortlisted)|qualified\s+candidates|interview\s+schedule"
         r"|schedule\s+(?:of|for)\s+interview|document\s+verification|\bdv\b|\bpeme\b|wait\s*-?\s*list|cut\s*-?\s*off"
         r"|marks\s+of|score\s*card|rejection\s+(?:notice|list)|rejected\s+candidates|परिणाम|चयन\s+सूची", re.I)),
-    ("admit_card", re.compile(r"admit\s*card|e-?admit|call\s*letter|hall\s*ticket|प्रवेश\s*पत्र", re.I)),
+    ("admit_card", re.compile(
+        r"admit\s*card|e-?admit|call\s*letter|hall\s*ticket|mock\s*test|application\s+status|exam\s+city"
+        r"|exam\s+date|personality\s+test\s+date|interview\s+date|correction\s*(?:/|window|form)|edit\s+form|प्रवेश\s*पत्र", re.I)),
     ("answer_key", re.compile(r"answer\s*key|उत्तर\s*कुंजी", re.I)),
     ("syllabus", re.compile(r"syllabus|exam\s+pattern|scheme\s+of\s+exam|पाठ्यक्रम", re.I)),
     ("calendar", re.compile(r"calendar|tentative\s+schedule|annual\s+plan|कैलेंडर", re.I)),

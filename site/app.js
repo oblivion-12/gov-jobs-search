@@ -5,7 +5,7 @@
     "Pharmacy", "B.Ed/Teaching", "LLB/Law", "CA/CMA/CS", "Post Graduate", "PhD"];
   const RELAX = { SC: 5, ST: 5, OBC: 3, PwBD: 10, ExSM: 3, EWS: 0, UR: 0, "": 0 };
   const TYPE_LABEL = { recruitment: "Recruitment", corrigendum: "Corrigendum / date change", calendar: "Exam calendar",
-    admit_card: "Admit card", answer_key: "Answer key", result: "Result / shortlist", syllabus: "Syllabus" };
+    admit_card: "Admit card / exam update", answer_key: "Answer key", result: "Result / shortlist", syllabus: "Syllabus" };
   const OPEN_DAYS = 45;
   const FIELDS = ["q", "status", "type", "state", "sector", "edu", "cat", "age", "verify", "sort"];
   const VERIFY = {
@@ -242,7 +242,16 @@
   async function latestRun() {
     const r = await fetch(`${API}/actions/runs?per_page=1&t=${Date.now()}`, { cache: "no-store" });
     if (!r.ok) throw new Error("GitHub API " + r.status);
-    return (await r.json()).workflow_runs[0];
+    const run = (await r.json()).workflow_runs[0];
+    if (!run) return run;
+    // A run has two jobs: "update" (scrape + publish) and "next" (waits, then starts the next run).
+    // Only the "update" job matters for the website.
+    const jr = await fetch(`${API}/actions/runs/${run.id}/jobs?t=${Date.now()}`, { cache: "no-store" });
+    if (jr.ok) {
+      const job = ((await jr.json()).jobs || []).find((x) => x.name === "update");
+      if (job) return { ...run, status: job.status, conclusion: job.conclusion, run_started_at: job.started_at || run.run_started_at };
+    }
+    return run;
   }
 
   let watching = false;
@@ -270,7 +279,7 @@
           sawRunning = true;
           status(`Update running… ${mins} min so far (usually 10–15 min). New data will load automatically.`);
         } else if (!fromClick) { break; } else { status("Starting update…"); }
-        await new Promise((ok) => setTimeout(ok, 30000));
+        await new Promise((ok) => setTimeout(ok, 45000));
       }
     } finally {
       watching = false;

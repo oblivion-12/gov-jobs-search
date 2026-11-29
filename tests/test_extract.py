@@ -74,3 +74,9 @@ def test_category_table_layout():
     assert extract_vacancies(t)["categories"]["OBC"] == 119
     assert extract_dates("Application Begin : 01/12/2026 Last Date for Apply Online : 31/12/2026") == \
         {"opens": "2026-12-01", "closes": "2026-12-31"}
+
+
+def test_exam_updates_are_not_recruitment():
+    for t in ["RRB NTPC Application Status 2026 Out", "RRB Paramedical Official Mock Test 2026 Link Out",
+              "IBPS PO Personality Test Date 2026 Released", "UPESSC UP TGT Correction / Edit Form 2026"]:
+        assert classify(t) == "admit_card", t

@@ -12,19 +12,23 @@ permissions:
   contents: write
   pages: write
   id-token: write
-
-concurrency:
-  group: update
-  cancel-in-progress: false
+  actions: write
 
 jobs:
   update:
+    concurrency:
+      group: update
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 45
+    outputs:
+      started: ${{ steps.t.outputs.started }}
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
+      - id: t
+        run: echo "started=$(date +%s)" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
@@ -64,3 +68,28 @@ jobs:
         uses: actions/deploy-pages@v4
       - if: steps.pages.outcome != 'success'
         run: echo "::warning::Website not published - enable it in Settings > Pages > Source > GitHub Actions"
+
+  # GitHub's cron is best-effort and often skips runs on new repositories, so each
+  # run also starts the next one ~30 minutes after it began. Only one chain is kept:
+  # if another run is already queued or running, this one does not start a new run.
+  next:
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - name: Wait, then start the next update
+        env:
+          GH_TOKEN: ${{ github.token }}
+          STARTED: ${{ needs.update.outputs.started }}
+        run: |
+          now=$(date +%s); start=${STARTED:-$now}
+          wait=$(( 1800 - (now - start) )); [ $wait -gt 0 ] && sleep $wait
+          others=$(gh run list -R "$GITHUB_REPOSITORY" --workflow update.yml -L 20 \
+            --json databaseId,status --jq "[.[] | select(.databaseId != ${GITHUB_RUN_ID}) |
+            select(.status == \"queued\" or .status == \"in_progress\" or .status == \"waiting\" or .status == \"pending\")] | length")
+          if [ "$others" = "0" ]; then
+            gh workflow run update.yml -R "$GITHUB_REPOSITORY" --ref main && echo "Next update started."
+          else
+            echo "Another update is already queued/running ($others); not starting a new one."
+          fi
