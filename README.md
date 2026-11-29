@@ -21,6 +21,10 @@ It runs on its own. No Claude, no paid server.
 - Auto-read details come from PDFs written in many formats (some scanned or Hindi-only). They can be missing or
   wrong, so each card links to the official PDF. **Always confirm in the official notice before applying.**
   When nothing could be read, the notice is still shown (it is never hidden by the education/category filters).
+- **Many Indian government sites only accept visitors from inside India.** GitHub's servers are in the US, so
+  sites such as Railways (RRB), Army/Navy/Air Force, several state PSCs and Employment News time out there.
+  To cover them, also run `python run_local.py` on a computer in India — it reaches those sites and shows
+  everything on http://127.0.0.1:8000.
 - Some official sites block automated visitors, go down, or build their pages with JavaScript. The
   "Sources checked" section at the bottom of the website shows which sources worked on the last run.
   Fix or add sources by editing `sources.json`.
