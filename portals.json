@@ -1,0 +1,66 @@
+[
+ {
+  "id": "freejobalert",
+  "name": "FreeJobAlert",
+  "pages": [
+   "https://www.freejobalert.com/latest-notifications/",
+   "https://www.freejobalert.com/railway-jobs/",
+   "https://www.freejobalert.com/bank-jobs/",
+   "https://www.freejobalert.com/police-defence-jobs/",
+   "https://www.freejobalert.com/teaching-faculty-jobs/",
+   "https://www.freejobalert.com/engineering-jobs/",
+   "https://www.freejobalert.com/upsc-jobs/",
+   "https://www.freejobalert.com/ssc-jobs/"
+  ]
+ },
+ {
+  "id": "sarkariresult",
+  "name": "SarkariResult",
+  "pages": [
+   "https://www.sarkariresult.com/latestjob/",
+   "https://www.sarkariresult.com/"
+  ]
+ },
+ {
+  "id": "sarkariexam",
+  "name": "SarkariExam",
+  "pages": [
+   "https://www.sarkariexam.com/"
+  ]
+ },
+ {
+  "id": "rojgarresult",
+  "name": "RojgarResult",
+  "pages": [
+   "https://www.rojgarresult.com/"
+  ]
+ },
+ {
+  "id": "indgovtjobs",
+  "name": "IndGovtJobs",
+  "pages": [
+   "https://www.indgovtjobs.in/"
+  ]
+ },
+ {
+  "id": "recruitmentguru",
+  "name": "Recruitment.Guru",
+  "pages": [
+   "https://recruitment.guru/"
+  ]
+ },
+ {
+  "id": "govtjobguru",
+  "name": "GovtJobGuru",
+  "pages": [
+   "https://govtjobguru.in/"
+  ]
+ },
+ {
+  "id": "sarkarinaukri",
+  "name": "SarkariNaukri.com",
+  "pages": [
+   "https://www.sarkarinaukri.com/"
+  ]
+ }
+]

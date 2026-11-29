@@ -64,3 +64,7 @@ button.link { background: none; border: 0; color: var(--brand); cursor: pointer;
 #srclist { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 4px 16px; margin-top: 10px; font-size: .82rem; }
 .ok { color: var(--brand); } .fail { color: var(--danger); }
 footer { padding: 8px 0 40px; }
+.b.v-ok { background: var(--brand-soft); color: var(--brand); border-color: transparent; }
+.b.v-link { background: var(--info-soft); color: var(--info); border-color: transparent; }
+.b.v-unconf { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.auto.portal { color: var(--accent); font-style: normal; font-weight: 600; }

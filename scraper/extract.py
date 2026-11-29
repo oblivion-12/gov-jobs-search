@@ -88,7 +88,8 @@ CLOSE_KW = re.compile(
     r"|deadline|(?<=\d{4})\s+(?:to|till)\b|अंतिम\s+तिथि|अन्तिम\s+तिथि", re.I)
 OPEN_KW = re.compile(
     r"opening\s+date|start(?:ing)?\s+date|commence|starts?\s+(?:on|from)|open(?:s|ed)?\s+(?:on|from)"
-    r"|from\s+date|online\s+application\s+from|registration\s+(?:from|starts?)|प्रारंभ", re.I)
+    r"|from\s+date|online\s+application\s+from|registration\s+(?:from|starts?)|application\s+begins?"
+    r"|begin(?:s|ning)?\s+(?:on|from|date)?|apply\s+(?:online\s+)?(?:start|from)|प्रारंभ", re.I)
 
 
 def _date_after_keyword(text: str, kw: re.Pattern, window: int = 140) -> date | None:
@@ -156,7 +157,45 @@ def extract_vacancies(text: str) -> dict:
     # Need at least UR + two other categories to trust it as a reservation split.
     if "UR" in cats and len(cats) >= 3:
         res["categories"] = cats
+    else:
+        table = category_table(text)
+        if table:
+            res["categories"] = table
     return res
+
+
+_CAT_TOKEN = re.compile(rf"^(?:{'|'.join(f'(?P<{k}>{v})' for k, v in CAT_ALIASES.items())}|(?P<Total>TOTAL))$", re.I)
+
+
+def _cat_of(token: str) -> str | None:
+    m = _CAT_TOKEN.match(token.strip(" .:-()|"))
+    return m.lastgroup if m else None
+
+
+def category_table(text: str) -> dict | None:
+    """Read a header row of categories followed by a row of numbers, e.g.
+
+        UR  EWS  OBC  SC  ST  Total
+        184  45  119  68  34   450
+
+    (one line each, as text from PDFs or flattened HTML tables). Sums all
+    such tables in the text (one per post).
+    """
+    lines = [ln for ln in text.splitlines() if ln.strip()]
+    found: dict = {}
+    for i, ln in enumerate(lines[:-1]):
+        toks = re.split(r"[\s|,]+", ln.strip())
+        cats = [_cat_of(t) for t in toks if t]
+        if len(cats) < 3 or None in cats or "UR" not in cats:
+            continue
+        for nxt in lines[i + 1:i + 3]:
+            nums = re.findall(r"(?<![\d/.-])\d{1,6}(?![\d/.-])", nxt)
+            if len(nums) == len(cats):
+                for c, n in zip(cats, nums):
+                    if c != "Total":
+                        found[c] = found.get(c, 0) + int(n)
+                break
+    return found or None
 
 
 RES_MENTION = re.compile(r"(?<![A-Za-z])(SC|ST|OBC|EWS|PwBD|PWD|ESM|Ex-?Servicem[ae]n)(?![A-Za-z])", re.I)

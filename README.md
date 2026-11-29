@@ -29,6 +29,21 @@ It runs on its own. No Claude, no paid server.
   "Sources checked" section at the bottom of the website shows which sources worked on the last run.
   Fix or add sources by editing `sources.json`.
 
+## Job portals as leads (how RRB and other blocked sites are covered)
+Many official sites (Railway boards, Army/Navy/Air Force, several state PSCs) refuse visitors from outside India,
+so GitHub's servers can't read them directly. To still catch those vacancies, the tracker also reads the
+"latest jobs" pages of popular job portals listed in `portals.json` — **only to discover notices**:
+
+1. From each portal post it keeps only links that point to an **official government domain**
+   (the domains in `sources.json`, or any `.gov.in` / `.nic.in`). Posts without one are dropped.
+2. It opens that official notice directly — or, if the site blocks overseas servers, the **Internet Archive's
+   stored copy of that exact official file** — and reads dates, seats, qualification and age from it.
+3. Each card shows its verification level: ✓ *Official notice verified* · ✓ *Listed on official site* ·
+   🔗 *Official link* (official domain, file couldn't be opened — click to confirm) · *Unconfirmed report*
+   (only an official homepage was linked; hidden unless you choose "Include unconfirmed reports").
+4. Until the official file is read, dates/seats copied from portals are shown in orange as
+   "reported by <portal> — NOT yet confirmed".
+
 ## Set up (free, about 10 minutes, no coding)
 1. Create a free account at github.com.
 2. Create a new **public** repository (e.g. `sarkari-job-tracker`) and upload all the files in this folder

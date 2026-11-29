@@ -294,6 +294,16 @@ def run(only: set[str] | None = None, workers: int = 10) -> dict:
             if needs_pdf(it):
                 pdf_budget -= 1
 
+    if not only or "portals" in only:
+        from . import leads
+        all_sources = json.loads(SOURCES.read_text(encoding="utf-8"))
+        try:
+            portal_new, portal_status = leads.collect(jobs, all_sources, ts, first_run)
+            new_ids += portal_new
+            status += portal_status
+        except Exception as e:  # portals are a bonus; never break the official scrape
+            log.warning("portal leads failed: %s", e)
+
     cutoff = (now_ist() - timedelta(days=KEEP_DAYS)).isoformat()
     today = now_ist().date().isoformat()
     jobs = {k: v for k, v in jobs.items()
@@ -307,7 +317,8 @@ def run(only: set[str] | None = None, workers: int = 10) -> dict:
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     # On the very first run everything is "new"; don't spam alerts.
-    new_jobs = [] if first_run else [jobs[i] for i in new_ids if i in jobs]
+    new_jobs = [] if first_run else [jobs[i] for i in new_ids
+                                     if i in jobs and not jobs[i].get("hidden") and not jobs[i].get("baseline")]
     NEW_OUT.write_text(json.dumps({"updated_at": ts, "jobs": new_jobs}, ensure_ascii=False, indent=1),
                        encoding="utf-8")
     ok = sum(s["ok"] for s in status)

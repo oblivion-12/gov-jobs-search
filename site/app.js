@@ -7,7 +7,14 @@
   const TYPE_LABEL = { recruitment: "Recruitment", corrigendum: "Corrigendum / date change", calendar: "Exam calendar",
     admit_card: "Admit card", answer_key: "Answer key", result: "Result / shortlist", syllabus: "Syllabus" };
   const OPEN_DAYS = 45;
-  const FIELDS = ["q", "status", "type", "state", "sector", "edu", "cat", "age", "sort"];
+  const FIELDS = ["q", "status", "type", "state", "sector", "edu", "cat", "age", "verify", "sort"];
+  const VERIFY = {
+    official_site: ["✓ Listed on official site", "ok"],
+    official_file: ["✓ Official notice verified", "ok"],
+    official_link: ["🔗 Official link (site blocks overseas servers)", "link"],
+    reported: ["Unconfirmed report", "unconf"],
+  };
+  const level = (j) => j.verification || "official_site";
   const DAY = 86400000;
   let jobs = [];
   let saved = new Set(store("saved", []));
@@ -41,6 +48,9 @@
   function readFilters() { const f = {}; for (const k of FIELDS) f[k] = $(k).value.trim(); return f; }
 
   function match(j, f) {
+    const lv = level(j);
+    if (f.verify === "verified" && !(lv === "official_site" || lv === "official_file")) return false;
+    if (f.verify !== "all" && (lv === "reported" || j.hidden)) return false;
     if (f.status === "saved") { if (!saved.has(j.id)) return false; }
     else if (f.status === "open" && isClosed(j)) return false;
     else if (f.status === "new" && !isNew(j)) return false;
@@ -96,6 +106,7 @@
     if (closed) b.appendChild(badge("Closed", "closed"));
     else if (left !== null && left <= 7) b.appendChild(badge(left === 0 ? "Closes today" : `${left} day${left > 1 ? "s" : ""} left`, "soon"));
     b.appendChild(badge(TYPE_LABEL[j.type] || j.type, "type"));
+    const v = VERIFY[level(j)]; if (v) b.appendChild(badge(v[0], "v-" + v[1]));
     b.appendChild(badge(j.sector));
     b.appendChild(badge(j.state));
 
@@ -108,6 +119,7 @@
     fact(dl, "Age", j.age && (j.age.min || j.age.max) ? `${j.age.min ? j.age.min + "–" : "up to "}${j.age.max ?? "?"} yrs (before relaxation)` : "");
     fact(dl, "Qualification", (j.education || []).join(", "));
     fact(dl, "Reserved categories mentioned", (j.categories_mentioned || []).join(", "));
+    if (j.reported_by && j.reported_by.length) fact(dl, "Also reported by", j.reported_by.join(", "));
     fact(dl, "First seen", new Date(j.first_seen).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" }));
 
     const cats = n.querySelector(".cats");
@@ -117,7 +129,14 @@
     }
     if (j.opens || j.closes || j.total || j.categories || (j.education || []).length) {
       const p = document.createElement("div"); p.className = "auto";
-      p.textContent = j.pdf_parsed ? "Details auto-read from the official PDF — confirm before applying." : "Details auto-read from the listing text — open the notice for full details.";
+      if (j.details_from === "portal") {
+        p.className = "auto portal";
+        p.textContent = `Dates/seats above are as reported by ${(j.reported_by || ["a job portal"]).join(", ")} — NOT yet confirmed from the official notice. Open the official link to confirm.`;
+      } else if (j.verified_via === "archive") {
+        p.textContent = "Details auto-read from the Internet Archive's stored copy of the official notice — confirm before applying.";
+      } else {
+        p.textContent = j.pdf_parsed ? "Details auto-read from the official PDF — confirm before applying." : "Details auto-read from the official listing — open the notice for full details.";
+      }
       cats.appendChild(p);
     }
     if (j.tls_ok === false) {
@@ -126,6 +145,8 @@
       cats.appendChild(w);
     }
     n.querySelector(".official").href = j.url;
+    const ap = n.querySelector(".apply");
+    if (j.apply_url) ap.href = j.apply_url; else ap.remove();
     const sp = n.querySelector(".srcpage"); sp.href = j.page_url;
     try { sp.textContent = `Source: ${new URL(j.page_url).hostname} ↗`; } catch { /* keep default */ }
     return n;

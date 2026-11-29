@@ -53,6 +53,13 @@
         </select>
       </label>
       <label>Your age <input id="age" type="number" min="14" max="65" placeholder="e.g. 26"></label>
+      <label>Verification
+        <select id="verify">
+          <option value="official">Official only (default)</option>
+          <option value="verified">Verified notice only</option>
+          <option value="all">Include unconfirmed reports</option>
+        </select>
+      </label>
       <label>Sort
         <select id="sort">
           <option value="new">Newest first</option>
@@ -76,6 +83,11 @@
   </details>
 
   <footer class="muted">
+    <p><b>Verification:</b> “Listed on official site” and “Official notice verified” were read from the government's own
+      website or notice (sometimes via the Internet Archive's stored copy of that exact official file, when the site blocks
+      overseas servers). “Official link” means a job portal pointed to a notice on an official government domain that our
+      server could not open — click it to confirm. Job portals are used only to discover notices; anything without an
+      official link is never shown.</p>
     <p><b>How to read this:</b> every link points to an official government domain. Vacancy counts, dates, qualification and age
       marked <i>auto-read</i> were extracted automatically from the official notice and can be wrong or missing —
       always confirm in the official PDF before applying.</p>
@@ -97,6 +109,7 @@
     <div class="cats"></div>
     <div class="links">
       <a class="official" target="_blank" rel="noopener">Official notice ↗</a>
+      <a class="apply" target="_blank" rel="noopener">Apply (official) ↗</a>
       <a class="srcpage" target="_blank" rel="noopener">Source page ↗</a>
     </div>
   </article>

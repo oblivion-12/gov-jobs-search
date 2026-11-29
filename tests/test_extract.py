@@ -65,3 +65,12 @@ def test_ibps_registration_and_rejection():
     assert extract_dates("SBI Recruitment of Officers Registration From 21-Nov-2026 To 11-Dec-2026") == {"opens": "2026-11-21", "closes": "2026-12-11"}
     assert classify("REJECTION NOTICE No. 391 for the post of PGT") == "result"
     assert classify("Corrigendum 2: GEM/2026/B/8134254 - Appointment of an Actuary") is None
+
+
+def test_category_table_layout():
+    from scraper.extract import category_table
+    t = "Post Name: Junior Engineer\nUR EWS OBC SC ST Total\n184 45 119 68 34 450\nAge 18-33"
+    assert category_table(t) == {"UR": 184, "EWS": 45, "OBC": 119, "SC": 68, "ST": 34}
+    assert extract_vacancies(t)["categories"]["OBC"] == 119
+    assert extract_dates("Application Begin : 01/12/2026 Last Date for Apply Online : 31/12/2026") == \
+        {"opens": "2026-12-01", "closes": "2026-12-31"}
