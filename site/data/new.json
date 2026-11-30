@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-11-30T16:21:14+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-11-30T16:21:14+05:30",
-   "baseline": false,
-   "id": "a52470a27226",
-   "title": "आईसीएमआर वित्त पोषित परियोजना में रिक्त पदों हेतु आवेदन आमंत्रित किए जाते है, जे.पी.एन.ए.टी.सी, एम्स, नई दिल्ली/Applications are invited for various posts funded by ICMR at J.P.N.A.T.C, AIIMS, New Delhi",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25254",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
-   "state": "Delhi",
-   "type": "recruitment",
-   "last_seen": "2026-11-30T16:21:14+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-10",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-11-30T16:51:27+05:30",
+ "jobs": []
 }
