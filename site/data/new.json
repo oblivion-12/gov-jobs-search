@@ -1,62 +1,211 @@
 {
- "updated_at": "2026-11-30T10:48:59+05:30",
+ "updated_at": "2026-11-30T11:19:22+05:30",
  "jobs": [
   {
-   "id": "64fca0ada1ea",
-   "title": "CGSSB Sub Engineer Recruitment 2026 (Short Notice)",
-   "url": "https://cgssb.cgstate.gov.in/uploads/pdfs/1795938134425-880799246.pdf",
-   "page_url": "https://cgssb.cgstate.gov.in",
-   "apply_url": null,
-   "org": "cgssb.cgstate.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Chhattisgarh",
+   "id": "52d4929162c3",
+   "title": "Central Railway Apprentice Recruitment 2026 - Apply Online for 2861 Posts | Last Date 02-12-2026",
+   "url": "https://rrccr.com/rrwc/Files/7131ab94-6fc8-45c1-a2ed-f9191914dcbd.pdf",
+   "page_url": "https://rrccr.com/",
+   "apply_url": "https://rrccr.com/TradeApp/Registration/Index",
+   "org": "RRC Central Railway",
+   "source_id": "rrccr",
+   "sector": "Railway",
+   "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-11-30T10:48:59+05:30",
-   "last_seen": "2026-11-30T10:48:59+05:30",
+   "first_seen": "2026-11-30T11:19:22+05:30",
+   "last_seen": "2026-11-30T11:19:22+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-01-01",
+   "posted": "2026-12-02",
    "reported_by": [
-    "FreeJobAlert"
+    "IndGovtJobs"
    ],
    "reported": {
-    "opens": "2026-11-29",
-    "closes": "2026-11-29",
+    "closes": "2026-12-02",
     "education": [
      "10th",
-     "12th",
      "ITI",
      "Diploma",
      "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Post Graduate"
+     "B.Tech/BE"
     ],
-    "total": 215
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 15,
+     "max": 24
+    },
+    "advt_no": "tification",
+    "total": 2861
    },
-   "verification": "official_link",
+   "verification": "official_file",
    "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-11-03",
+   "closes": "2026-12-02",
    "education": [
     "10th",
-    "12th",
+    "ITI",
+    "B.Tech/BE",
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "RAILWAY RECRUITMENT CELL",
+   "total": 2861,
+   "verified_via": "direct"
+  },
+  {
+   "id": "f3bc50b48b35",
+   "title": "RITES Technical Assistant & Technician Vacancy 2026 - Apply Online for 14 Posts | Last Date 15-12-2026",
+   "url": "https://www.rites.com/Upload/Career/Final_adv_of_RG_50-52_26_pdf-2026-Nov-16-13-3-13.pdf",
+   "page_url": "https://www.rites.com/",
+   "apply_url": "https://recruit.rites.com/frmRegistration.aspx",
+   "org": "RITES",
+   "source_id": "rites",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-11-30T11:19:22+05:30",
+   "last_seen": "2026-11-30T11:19:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-15",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-11-16",
+    "closes": "2026-12-15",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma",
+     "B.Tech/BE",
+     "Nursing"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 32,
+     "max": 36
+    },
+    "total": 14,
+    "categories": {
+     "UR": 6,
+     "ST": 2,
+     "OBC": 1,
+     "EWS": 1
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-11-16",
+   "closes": "2026-12-15",
+   "education": [
+    "8th",
+    "10th",
     "ITI",
     "Diploma",
     "Graduate",
     "B.Tech/BE",
     "MBBS/Medical",
-    "Post Graduate"
+    "Nursing",
+    "Post Graduate",
+    "PhD"
    ],
-   "categories_mentioned": [],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
    "age": {},
    "advt_no": null,
-   "opens": "2026-11-29",
-   "closes": "2026-11-29",
-   "total": 215,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "total": 14,
+   "verified_via": "direct"
+  },
+  {
+   "id": "63a235b615bd",
+   "title": "Central Railway Cultural Quota Recruitment 2026 - Apply Online for 02 Posts | Last Date 04-12-2026",
+   "url": "https://rrccr.com/Home/Home",
+   "page_url": "https://rrccr.com/",
+   "apply_url": "https://rrccr.com/Home/Home",
+   "org": "RRC Central Railway",
+   "source_id": "rrccr",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-11-30T11:19:22+05:30",
+   "last_seen": "2026-11-30T11:19:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-04",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-11-05",
+    "closes": "2026-12-04",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 30
+    },
+    "total": 2026
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-04",
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "total": 2,
+   "verified_via": "direct"
   }
  ]
 }
