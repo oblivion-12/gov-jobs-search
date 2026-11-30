@@ -1,32 +1,143 @@
 {
- "updated_at": "2026-11-30T21:02:04+05:30",
+ "updated_at": "2026-11-30T21:32:14+05:30",
  "jobs": [
   {
-   "id": "eb21d50f6d4f",
-   "title": "VMMC Junior Resident Recruitment 2026",
-   "url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2030.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Junior%20Resident%20(Non-PG)%20MBBS%20&%20BDS%20on%20Regular%20basis.pdf",
-   "page_url": "https://vmmc-sjh.mohfw.gov.in",
+   "first_seen": "2026-11-30T21:32:14+05:30",
+   "baseline": false,
+   "id": "e9a32a8b13fa",
+   "title": "Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261130212307.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-11-30T21:32:14+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-11-30T21:32:14+05:30",
+   "baseline": false,
+   "id": "02efb13ebe83",
+   "title": "Release of Admit Cards for Rashtriya Indian Military College Entrance Examination (RIMCEE) – 2026- Reg Read More Inviting Online Applications for Empanelment of Scribes for Conduct of NTA Examinations in Computer-Based Test (CBT) Mode and Pen Paper Test (PPT) mode - reg. Read More Inviting Online Ap",
+   "url": "https://nta.ac.in/NoticeBoardArchive",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-11-30T21:32:14+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "7a40953e7f9d",
+   "title": "CRPF Specialist Medical Officer Recruitment 2026 – Walk-in for 19 Posts",
+   "url": "https://rect.crpf.gov.in/Upload/Recruitment/WINDOW_ADVERTISEMENT_WALK_IN_INTERVIEW_IN_CRPF_339112026-463.pdf",
+   "page_url": "https://rect.crpf.gov.in/",
    "apply_url": null,
-   "org": "vmmc-sjh.mohfw.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "org": "CRPF",
+   "source_id": "crpf",
+   "sector": "Police/CAPF",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-11-30T21:02:04+05:30",
-   "last_seen": "2026-11-30T21:02:04+05:30",
+   "first_seen": "2026-11-30T21:32:14+05:30",
+   "last_seen": "2026-11-30T21:32:14+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-11-30",
+   "posted": "2026-01-01",
    "reported_by": [
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-11",
+    "closes": "2026-12-21",
     "education": [
      "10th",
+     "ITI",
      "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 2500
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-21",
+   "total": 2500,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "9352d2661367",
+   "title": "NPC Technical Assistant Recruitment 2026",
+   "url": "https://npcindia.gov.in/api/v1/careers/files/career_20261130063322_c35ee6eeeb0747b6b780383e9ebc8805.pdf",
+   "page_url": "https://npcindia.gov.in/",
+   "apply_url": null,
+   "org": "npcindia.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-11-30T21:32:14+05:30",
+   "last_seen": "2026-11-30T21:32:14+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-28",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma",
+     "Graduate",
      "B.Tech/BE",
      "MBBS/Medical",
      "Post Graduate",
@@ -39,26 +150,26 @@
      "SC",
      "ST"
     ],
-    "advt_no": "ACDM-14024/1/2026-ACAD-VMMC)",
-    "total": 470,
+    "advt_no": "NPC/TA/1/2026)",
+    "total": 2500,
     "categories": {
-     "UR": 175,
-     "SC": 65,
-     "ST": 31,
-     "OBC": 114,
-     "EWS": 43
+     "UR": 10,
+     "SC": 1,
+     "OBC": 3,
+     "EWS": 1
     }
    },
-   "verification": "official_file",
+   "verification": "official_link",
    "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-12-01",
-   "closes": "2027-12-31",
    "education": [
+    "10th",
+    "ITI",
+    "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical"
+    "MBBS/Medical",
+    "Post Graduate",
+    "PhD"
    ],
    "categories_mentioned": [
     "EWS",
@@ -68,86 +179,18 @@
     "ST"
    ],
    "age": {},
-   "advt_no": null,
-   "total": 17,
-   "verified_via": "direct"
-  },
-  {
-   "id": "3ca8508fdb5d",
-   "title": "SVNIRTAR Recruitment 2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2026/11/202611301356947385.pdf",
-   "page_url": "https://svnirtar.nic.in",
-   "apply_url": null,
-   "org": "cdnbbsr.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-11-30T21:02:04+05:30",
-   "last_seen": "2026-11-30T21:02:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-11-26",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-30",
-    "education": [
-     "10th",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "B.Ed/Teaching",
-     "Post Graduate",
-     "PhD"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "max": 56
-    },
-    "advt_no": "AD6B37/10/2026)",
-    "total": 428
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
+   "advt_no": "NPC/TA/1/2026)",
    "opens": null,
-   "closes": "2026-12-30",
-   "education": [
-    "10th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Nursing",
-    "B.Ed/Teaching",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 56
+   "closes": "2026-12-28",
+   "total": 2500,
+   "categories": {
+    "UR": 10,
+    "SC": 1,
+    "OBC": 3,
+    "EWS": 1
    },
-   "advt_no": null,
-   "total": 2,
-   "verified_via": "direct"
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
