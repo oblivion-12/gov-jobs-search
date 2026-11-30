@@ -1,34 +1,36 @@
 {
- "updated_at": "2026-11-30T20:31:50+05:30",
+ "updated_at": "2026-11-30T21:02:04+05:30",
  "jobs": [
   {
-   "id": "523623e3766a",
-   "title": "ISRO LPSC Technician Recruitment 2026 – Walk-in for 87 Graduate & Technician Apprentice Posts",
-   "url": "https://www.lpsc.gov.in/docs/ADVERTISEMENT_05-12-2026.pdf",
-   "page_url": "https://www.lpsc.gov.in",
+   "id": "eb21d50f6d4f",
+   "title": "VMMC Junior Resident Recruitment 2026",
+   "url": "https://vmmc-sjh.mohfw.gov.in/sites/default/files/Notice%20dated%2030.11.2026%20-%20Advertisement%20for%20the%20post%20of%20Junior%20Resident%20(Non-PG)%20MBBS%20&%20BDS%20on%20Regular%20basis.pdf",
+   "page_url": "https://vmmc-sjh.mohfw.gov.in",
    "apply_url": null,
-   "org": "lpsc.gov.in",
+   "org": "vmmc-sjh.mohfw.gov.in",
    "source_id": "portal",
-   "sector": "State PSC",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-11-30T20:31:50+05:30",
-   "last_seen": "2026-11-30T20:31:50+05:30",
+   "first_seen": "2026-11-30T21:02:04+05:30",
+   "last_seen": "2026-11-30T21:02:04+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-05",
+   "posted": "2026-11-30",
    "reported_by": [
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-05",
+    "closes": "2026-12-11",
     "education": [
+     "10th",
      "Diploma",
-     "Graduate",
      "B.Tech/BE",
-     "Post Graduate"
+     "MBBS/Medical",
+     "Post Graduate",
+     "PhD"
     ],
     "categories_mentioned": [
      "EWS",
@@ -37,17 +39,26 @@
      "SC",
      "ST"
     ],
-    "advt_no": "2/9(6)-APP/2026-RMT)"
+    "advt_no": "ACDM-14024/1/2026-ACAD-VMMC)",
+    "total": 470,
+    "categories": {
+     "UR": 175,
+     "SC": 65,
+     "ST": 31,
+     "OBC": 114,
+     "EWS": 43
+    }
    },
    "verification": "official_file",
    "hidden": false,
    "details_from": "official",
    "verify_attempts": 1,
-   "opens": null,
-   "closes": null,
+   "opens": "2026-12-01",
+   "closes": "2027-12-31",
    "education": [
-    "Diploma",
-    "Graduate"
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical"
    ],
    "categories_mentioned": [
     "EWS",
@@ -58,6 +69,84 @@
    ],
    "age": {},
    "advt_no": null,
+   "total": 17,
+   "verified_via": "direct"
+  },
+  {
+   "id": "3ca8508fdb5d",
+   "title": "SVNIRTAR Recruitment 2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ee8fe9093fbbb687bef15a38facc44d2/uploads/2026/11/202611301356947385.pdf",
+   "page_url": "https://svnirtar.nic.in",
+   "apply_url": null,
+   "org": "cdnbbsr.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-11-30T21:02:04+05:30",
+   "last_seen": "2026-11-30T21:02:04+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-11-26",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-30",
+    "education": [
+     "10th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 56
+    },
+    "advt_no": "AD6B37/10/2026)",
+    "total": 428
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-30",
+   "education": [
+    "10th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 56
+   },
+   "advt_no": null,
+   "total": 2,
    "verified_via": "direct"
   }
  ]
