@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-11-30T12:49:45+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-11-30T12:49:45+05:30",
-   "baseline": false,
-   "id": "cda01c19b3e2",
-   "title": "MAIN RESULT NOTICE NO: 1073 :- FOR THE POST OF ASSISTANT LIBRARIAN UNDER POST CODE - 34/25 IN URDU ACADEMY Date: 09-11-2026 | 1.6 MB Download",
-   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/1073.pdf",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
-   "sector": "State SSB",
-   "state": "Delhi",
-   "type": "result",
-   "last_seen": "2026-11-30T12:49:45+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-11-09",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-11-30T13:19:59+05:30",
+ "jobs": []
 }
