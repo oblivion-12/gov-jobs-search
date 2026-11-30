@@ -1,4 +1,81 @@
 {
- "updated_at": "2026-11-30T16:51:27+05:30",
- "jobs": []
+ "updated_at": "2026-11-30T17:21:46+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-11-30T17:21:46+05:30",
+   "baseline": false,
+   "id": "8275e2ed487a",
+   "title": "Result Notice No. 1677, PGT English Female under Post Code 06/25 in DoE Date: 30-11-2026 View",
+   "url": "https://dsssb.delhi.gov.in/dsssb/result-notice-no-1677-pgt-english-female-under-post-code-0625-doe",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "result",
+   "last_seen": "2026-11-30T17:21:46+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-11-30",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-11-30T17:21:46+05:30",
+   "baseline": false,
+   "id": "9a4f1bf70a83",
+   "title": "Rejection Notice No. 1676, PGT English Female under Post Code 06/25 in DoE Date: 30-11-2026 View",
+   "url": "https://dsssb.delhi.gov.in/dsssb/rejection-notice-no-1676-pgt-english-female-under-post-code-0625-doe",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "result",
+   "last_seen": "2026-11-30T17:21:46+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-11-30",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-11-30T17:21:46+05:30",
+   "baseline": false,
+   "id": "0f09a3837f45",
+   "title": "MAIN RESULT NOTICE NO: 1074 WELFARE OFFICER/PROBATION OFFICER/PRISON WELFARE OFFICER IN DEPARTMENT OF WOMEN & CHILD DEVELOPMENT AND WELFARE OFFICER/PROBATION OFFICER/PRISON WELFARE OFFICER IN DEPARTMENT OF SOCIAL WELFARE UNDER POST CODE - 801/23 Date: 09-11-2026 | 1.82 MB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_1074_801_23.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "result",
+   "last_seen": "2026-11-30T17:21:46+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-11-09",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
