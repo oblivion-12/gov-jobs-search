@@ -1,19 +1,64 @@
 {
- "updated_at": "2026-12-01T09:49:01+05:30",
+ "updated_at": "2026-12-01T10:19:13+05:30",
  "jobs": [
   {
-   "id": "46a4437331f6",
-   "title": "Diploma Pass Govt Jobs 2026: 24719 Vacancies – Apply Online",
-   "url": "https://mazagondock.in/app/writereaddata/career/MDL-Advt-JD_1128202612510PM.pdf",
-   "page_url": "https://fmuniversity.nic.in/getdata?dir=InstituteNotice&rid=inotice1116_301120261796040758787.pdf",
-   "apply_url": null,
-   "org": "Mazagon Dock",
-   "source_id": "mdl",
-   "sector": "PSU",
+   "id": "871faa001f67",
+   "title": "RBI Grade A Officer Recruitment 2026 - Apply Online for 40 Posts | Last Date 24-12-2026",
+   "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "page_url": "https://opportunities.rbi.org.in/",
+   "apply_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "org": "Reserve Bank of India",
+   "source_id": "rbi",
+   "sector": "Bank",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-01T09:49:01+05:30",
-   "last_seen": "2026-12-01T09:49:01+05:30",
+   "first_seen": "2026-12-01T10:19:13+05:30",
+   "last_seen": "2026-12-01T10:19:13+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-24",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-24",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "advt_no": "tification",
+    "total": 40
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-24",
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "total": 40,
+   "verified_via": "archive"
+  },
+  {
+   "id": "bf19b410fc32",
+   "title": "Indian Army Havildar and Naib Subedar Recruitment 2026",
+   "url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/pdf/DIRECT_ENTRY_HAVILDAR_AND_NAIB_SUBEDAR_(SPORTS)_INTAKE_SER_NO_07_2026.pdf",
+   "page_url": "https://www.joinindianarmy.nic.in/",
+   "apply_url": null,
+   "org": "Indian Army",
+   "source_id": "army",
+   "sector": "Defence",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T10:19:13+05:30",
+   "last_seen": "2026-12-01T10:19:13+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -23,58 +68,112 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-21",
+    "opens": "2026-12-31",
+    "closes": "2026-12-31",
     "education": [
-     "8th",
      "10th",
-     "12th",
      "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
      "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "B.Ed/Teaching",
-     "LLB/Law",
-     "Post Graduate",
-     "PhD"
+     "CA/CMA/CS",
+     "Post Graduate"
     ],
     "categories_mentioned": [
-     "SC",
-     "ST"
+     "ExSM",
+     "SC"
     ],
-    "total": 24719
+    "advt_no": "Intake Ser No 07/2026)",
+    "total": 2500
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "8th",
     "10th",
-    "12th",
     "ITI",
     "Diploma",
     "Graduate",
     "B.Tech/BE",
     "MBBS/Medical",
-    "Nursing",
-    "Pharmacy",
-    "B.Ed/Teaching",
-    "LLB/Law",
-    "Post Graduate",
-    "PhD"
+    "CA/CMA/CS",
+    "Post Graduate"
    ],
    "categories_mentioned": [
-    "SC",
-    "ST"
+    "ExSM",
+    "SC"
    ],
    "age": {},
-   "advt_no": null,
-   "opens": null,
-   "closes": "2026-12-21",
-   "total": 24719,
+   "advt_no": "Intake Ser No 07/2026)",
+   "opens": "2026-12-31",
+   "closes": "2026-12-31",
+   "total": 2500,
    "details_from": "portal",
    "verify_attempts": 1
+  },
+  {
+   "id": "7bbc5d1ed5b4",
+   "title": "Punjab & Sind Bank SO Recruitment 2026 – Apply Online for 171 Manager – IT & Manager",
+   "url": "https://ibpsreg.ibps.in/psbltoct26/",
+   "page_url": "https://ibpsreg.ibps.in/",
+   "apply_url": "https://ibpsreg.ibps.in/psbltoct26/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T10:19:13+05:30",
+   "last_seen": "2026-12-01T10:19:13+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-01",
+    "closes": "2026-12-15",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "categories": {
+     "UR": 76,
+     "SC": 24,
+     "ST": 14,
+     "OBC": 44,
+     "EWS": 13
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-01",
+   "closes": "2026-12-30",
+   "education": [
+    "B.Tech/BE",
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
