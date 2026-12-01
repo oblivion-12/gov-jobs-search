@@ -1,53 +1,208 @@
 {
- "updated_at": "2026-12-01T16:21:42+05:30",
+ "updated_at": "2026-12-01T16:51:56+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-01T16:21:42+05:30",
+   "id": "ac8a24953e83",
+   "title": "UPSSSC Livestock Extension Officer Mains Exam Fee Payment 2026",
+   "url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=",
+   "page_url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
+   "apply_url": "https://upsssc.gov.in/AllNotifications.aspx",
+   "org": "UPSSSC",
+   "source_id": "upsssc",
+   "sector": "State SSB",
+   "state": "Uttar Pradesh",
+   "type": "corrigendum",
+   "first_seen": "2026-12-01T16:51:56+05:30",
+   "last_seen": "2026-12-01T16:51:56+05:30",
    "baseline": false,
-   "id": "1a523dda3973",
-   "title": "Exam Calendar || Exam Prep Karo",
-   "url": "https://examprepkaro.nta.gov.in/login",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "calendar",
-   "last_seen": "2026-12-01T16:21:42+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": null,
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-09-09",
+    "closes": "2026-09-29",
+    "education": [
+     "12th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "total": 1251
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": "2026-09-09",
+   "closes": "2026-09-29",
+   "total": 1251,
+   "details_from": "portal",
+   "verify_attempts": 1
   },
   {
-   "first_seen": "2026-12-01T16:21:42+05:30",
-   "baseline": false,
-   "id": "713a0e7e52b1",
-   "title": "आईसीएमआर वित्त पोषित परियोजना में पद हेतु आवेदन आमंत्रित किए जाते है, स्टेम सैल सुविधा, एम्स/Applications are invited for following post under ICMR funded project at Dept. of Stem Cell Facility, AIIMS",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25262",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
-   "state": "Delhi",
+   "id": "4f018717c06a",
+   "title": "UPSSSC Veterinary Pharmacist Mains Exam Fee Payment 2026",
+   "url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=",
+   "page_url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
+   "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
+   "org": "UPSSSC",
+   "source_id": "upsssc",
+   "sector": "State SSB",
+   "state": "Uttar Pradesh",
    "type": "recruitment",
-   "last_seen": "2026-12-01T16:21:42+05:30",
+   "first_seen": "2026-12-01T16:51:56+05:30",
+   "last_seen": "2026-12-01T16:51:56+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-17",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-09-14",
+    "closes": "2026-10-05",
+    "education": [
+     "12th",
+     "Diploma",
+     "B.Tech/BE",
+     "Pharmacy"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "total": 1308,
+    "categories": {
+     "UR": 576,
+     "SC": 237,
+     "ST": 6,
+     "OBC": 359,
+     "EWS": 130
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "B.Tech/BE",
+    "Pharmacy"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": "2026-09-14",
+   "closes": "2026-10-05",
+   "total": 1308,
+   "categories": {
+    "UR": 576,
+    "SC": 237,
+    "ST": 6,
+    "OBC": 359,
+    "EWS": 130
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "f6bbf5a03642",
+   "title": "UPSSSC Computer Operator Mains Exam Fee Payment 2026",
+   "url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WjeLlXSUKU5KxRxA3jrPbhYDkZJhG0lZA=",
+   "page_url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
+   "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
+   "org": "UPSSSC",
+   "source_id": "upsssc",
+   "sector": "State SSB",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T16:51:56+05:30",
+   "last_seen": "2026-12-01T16:51:56+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-09-07",
+    "closes": "2026-09-28",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "total": 12
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": "2026-09-07",
+   "closes": "2026-09-28",
+   "total": 12,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
