@@ -1,19 +1,45 @@
 {
- "updated_at": "2026-12-01T16:51:56+05:30",
+ "updated_at": "2026-12-01T17:22:07+05:30",
  "jobs": [
   {
-   "id": "ac8a24953e83",
-   "title": "UPSSSC Livestock Extension Officer Mains Exam Fee Payment 2026",
-   "url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8VSvZjGtY8DefrgJvyMPq/fzvK8R1tQ/b8=",
-   "page_url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
-   "apply_url": "https://upsssc.gov.in/AllNotifications.aspx",
-   "org": "UPSSSC",
-   "source_id": "upsssc",
-   "sector": "State SSB",
-   "state": "Uttar Pradesh",
-   "type": "corrigendum",
-   "first_seen": "2026-12-01T16:51:56+05:30",
-   "last_seen": "2026-12-01T16:51:56+05:30",
+   "first_seen": "2026-12-01T17:22:07+05:30",
+   "baseline": false,
+   "id": "65ce4350095a",
+   "title": "Clcik here to view/downlaod Notice regarding downloading of Call Letters for CBT scheduled on 5th and 12th December, 2026 - Uploaded on 01.12.2026",
+   "url": "https://www.rrc-wr.com/rrwc/Files/6a23ae7f-3a2c-4a41-9646-b22827cba5ef.pdf",
+   "page_url": "https://www.rrc-wr.com/",
+   "org": "RRC Western Railway",
+   "source_id": "rrcwr",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-01T17:22:07+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-12",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "12th"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "130c75b90652",
+   "title": "UPSC NDA/ NA-I Final Result / Marks 2026",
+   "url": "https://www.upsc.gov.in/sites/default/files/MksRcdCndts-NDANA-I-2026-Engl-181126.pdf",
+   "page_url": "https://upsconline.nic.in/login",
+   "apply_url": "https://upsconline.nic.in/login",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
+   "state": "All India",
+   "type": "result",
+   "first_seen": "2026-12-01T17:22:07+05:30",
+   "last_seen": "2026-12-01T17:22:07+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -23,8 +49,63 @@
     "SarkariExam"
    ],
    "reported": {
-    "opens": "2026-09-09",
-    "closes": "2026-09-29",
+    "opens": "2025-12-10",
+    "closes": "2025-12-30",
+    "education": [
+     "12th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "03/2026",
+    "total": 394
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "03/2026",
+   "opens": "2025-12-10",
+   "closes": "2025-12-30",
+   "total": 394,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "8c21f01b63a9",
+   "title": "UPSSSC Vidhan Bhawan Guard/ Fire Guard Mains Exam Fee Payment 2026",
+   "url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3NFZsKvFUIS5GrgH7FqWWLlUWSnON7Kjw=",
+   "page_url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
+   "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
+   "org": "UPSSSC",
+   "source_id": "upsssc",
+   "sector": "State SSB",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T17:22:07+05:30",
+   "last_seen": "2026-12-01T17:22:07+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-06-09",
+    "closes": "2026-06-29",
     "education": [
      "12th",
      "B.Tech/BE"
@@ -38,7 +119,14 @@
     "age": {
      "max": 40
     },
-    "total": 1251
+    "total": 170,
+    "categories": {
+     "UR": 77,
+     "SC": 40,
+     "ST": 3,
+     "OBC": 33,
+     "EWS": 815
+    }
    },
    "verification": "official_link",
    "hidden": false,
@@ -56,104 +144,32 @@
     "max": 40
    },
    "advt_no": null,
-   "opens": "2026-09-09",
-   "closes": "2026-09-29",
-   "total": 1251,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "4f018717c06a",
-   "title": "UPSSSC Veterinary Pharmacist Mains Exam Fee Payment 2026",
-   "url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WAfA+y6hhRGOBu1wa/ODBNqBcEvU5JpvI=",
-   "page_url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
-   "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
-   "org": "UPSSSC",
-   "source_id": "upsssc",
-   "sector": "State SSB",
-   "state": "Uttar Pradesh",
-   "type": "recruitment",
-   "first_seen": "2026-12-01T16:51:56+05:30",
-   "last_seen": "2026-12-01T16:51:56+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "SarkariExam"
-   ],
-   "reported": {
-    "opens": "2026-09-14",
-    "closes": "2026-10-05",
-    "education": [
-     "12th",
-     "Diploma",
-     "B.Tech/BE",
-     "Pharmacy"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "max": 40
-    },
-    "total": 1308,
-    "categories": {
-     "UR": 576,
-     "SC": 237,
-     "ST": 6,
-     "OBC": 359,
-     "EWS": 130
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "12th",
-    "Diploma",
-    "B.Tech/BE",
-    "Pharmacy"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 40
-   },
-   "advt_no": null,
-   "opens": "2026-09-14",
-   "closes": "2026-10-05",
-   "total": 1308,
+   "opens": "2026-06-09",
+   "closes": "2026-06-29",
+   "total": 170,
    "categories": {
-    "UR": 576,
-    "SC": 237,
-    "ST": 6,
-    "OBC": 359,
-    "EWS": 130
+    "UR": 77,
+    "SC": 40,
+    "ST": 3,
+    "OBC": 33,
+    "EWS": 815
    },
    "details_from": "portal",
    "verify_attempts": 1
   },
   {
-   "id": "f6bbf5a03642",
-   "title": "UPSSSC Computer Operator Mains Exam Fee Payment 2026",
-   "url": "https://upsssc.gov.in/ViewPdf.aspx?F8Dh6e4k/8WjeLlXSUKU5KxRxA3jrPbhYDkZJhG0lZA=",
+   "id": "cbb670617c2c",
+   "title": "UPSSSC Auditor/ Assistant Accountant Mains Exam Fee Payment 2026",
+   "url": "https://upsssc.gov.in/ViewPdf.aspx?Y4xbAdM1Qk3LVYO8KZLbg0TRB/mCKrGKQNGqrHViKeU=",
    "page_url": "https://upsssc.gov.in/Interface/Authentication.aspx?NO/WElvPxNJJ/MszfbTUoiya6+j+60nloRK/wJ+Hma/peo+LypGARxykN88mZ0GWnpIBcPHGPx6XKnMmy76dwCXeE3KYnOjOH3riGr1fN9P9B2Efupj9zX0CKJSMG6ToGn9MH0ABA3Sd9Ni7A20mRA==",
-   "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
+   "apply_url": "https://upsssc.gov.in/AllNotifications.aspx",
    "org": "UPSSSC",
    "source_id": "upsssc",
    "sector": "State SSB",
    "state": "Uttar Pradesh",
    "type": "recruitment",
-   "first_seen": "2026-12-01T16:51:56+05:30",
-   "last_seen": "2026-12-01T16:51:56+05:30",
+   "first_seen": "2026-12-01T17:22:07+05:30",
+   "last_seen": "2026-12-01T17:22:07+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -163,8 +179,8 @@
     "SarkariExam"
    ],
    "reported": {
-    "opens": "2026-09-07",
-    "closes": "2026-09-28",
+    "opens": "2026-07-14",
+    "closes": "2026-08-03",
     "education": [
      "Diploma",
      "Graduate",
@@ -179,7 +195,7 @@
     "age": {
      "max": 40
     },
-    "total": 12
+    "total": 1937
    },
    "verification": "official_link",
    "hidden": false,
@@ -198,9 +214,9 @@
     "max": 40
    },
    "advt_no": null,
-   "opens": "2026-09-07",
-   "closes": "2026-09-28",
-   "total": 12,
+   "opens": "2026-07-14",
+   "closes": "2026-08-03",
+   "total": 1937,
    "details_from": "portal",
    "verify_attempts": 1
   }
