@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-01T13:50:38+05:30",
- "jobs": []
+ "updated_at": "2026-12-01T14:20:55+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-01T14:20:55+05:30",
+   "baseline": false,
+   "id": "337dfc496471",
+   "title": "सीएसआईआर-सीएमईआरआई में सिक्योरिटी असिस्टेंट के पद के लिए विज्ञापन [अंतिम तिथि: 12/01/2027]",
+   "url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-saiemaiaraai-maen-saikayaoraitai-asaisataenta-kae-pada",
+   "page_url": "https://www.csir.res.in/hi",
+   "org": "CSIR",
+   "source_id": "csir",
+   "sector": "Research",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-01T14:20:55+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-12",
+   "opens": null,
+   "closes": "2027-01-12",
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
