@@ -1,140 +1,148 @@
 {
- "updated_at": "2026-12-01T20:23:40+05:30",
+ "updated_at": "2026-12-01T20:53:50+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-01T20:23:40+05:30",
-   "baseline": false,
-   "id": "956091b9d4dd",
-   "title": "Display of Admit Cards of Study Webs of Active Learning for Young Aspiring Minds (SWAYAM) July 2026 Semester Exams-reg. Read More",
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261201202246.pdf",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "admit_card",
-   "last_seen": "2026-12-01T20:23:40+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "id": "8305f1d7cc6d",
-   "title": "NHPC Limited Recruitment of Trainee Engineers in Civil, Electrical and Mechanical Recruitment 2026 : Apply Online for 213 Post",
-   "url": "https://www.nhpcindia.com/assests/pzi_public/job/details_hi_1795520940_3588.pdf",
-   "page_url": "https://www.nhpcindia.com/",
+   "id": "a49fb112ba6e",
+   "title": "ISRO SAC Apprentice Recruitment 2026 - Apply Online for Graduate, Diploma & ITI Posts | Last Date 02-12-2026",
+   "url": "https://www.sac.gov.in/file/career/Detailed%20Advertisement%20Apprentices%20FY%202026-27.pdf",
+   "page_url": "https://careers.sac.gov.in/",
    "apply_url": null,
-   "org": "NHPC",
-   "source_id": "nhpc",
-   "sector": "PSU",
+   "org": "sac.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-01T20:23:40+05:30",
-   "last_seen": "2026-12-01T20:23:40+05:30",
+   "first_seen": "2026-12-01T20:53:50+05:30",
+   "last_seen": "2026-12-01T20:53:50+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "SarkariResult"
-   ],
-   "reported": {
-    "opens": "2026-11-27",
-    "closes": "2026-12-26",
-    "education": [
-     "Graduate",
-     "B.Tech/BE"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "NH/Talent Acquisition/07/2026"
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": null,
-   "closes": "2013-05-31",
-   "education": [
-    "10th",
-    "12th",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "NH/Talent Acquisition/07/2026",
-   "verified_via": "direct"
-  },
-  {
-   "id": "95fc6253ae52",
-   "title": "Coal India Limited Office Intern Vacancy 2026 - Apply Online for 50 Posts | Last Date 02-12-2026",
-   "url": "https://pminternship.mca.gov.in/login/",
-   "page_url": "https://www.coalindia.in/",
-   "apply_url": "https://pminternship.mca.gov.in/login/",
-   "org": "pminternship.mca.gov.in",
-   "source_id": "portal",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-01T20:23:40+05:30",
-   "last_seen": "2026-12-01T20:23:40+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-12-02",
    "reported_by": [
     "IndGovtJobs"
    ],
    "reported": {
-    "opens": "2026-11-02",
+    "opens": "2026-11-11",
     "closes": "2026-12-02",
     "education": [
+     "10th",
+     "12th",
      "ITI",
      "Diploma",
      "Graduate",
-     "B.Tech/BE",
-     "Post Graduate"
+     "B.Tech/BE"
     ],
-    "advt_no": "tification",
-    "total": 50
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 28
+    },
+    "advt_no": "tification"
    },
    "verification": "official_file",
    "hidden": false,
    "details_from": "official",
    "verify_attempts": 1,
-   "opens": null,
+   "opens": "2026-11-11",
    "closes": "2026-12-02",
    "education": [
-    "10th"
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate"
    ],
-   "categories_mentioned": [],
-   "age": {},
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 28
+   },
    "advt_no": null,
-   "total": 50,
    "verified_via": "direct"
+  },
+  {
+   "id": "866949b34f9a",
+   "title": "UP Anganwadi Bharti 2026",
+   "url": "https://cdn.s3waas.gov.in/s31d7f7abc18fcb43975065399b0d1e48e/uploads/2026/09/17888619244782.pdf",
+   "page_url": "https://cdn.s3waas.gov.in/",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T20:53:50+05:30",
+   "last_seen": "2026-12-01T20:53:50+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-01-01",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 35
+    },
+    "total": 5431
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 35
+   },
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-01-01",
+   "total": 5431,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
