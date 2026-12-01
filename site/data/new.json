@@ -1,59 +1,29 @@
 {
- "updated_at": "2026-12-01T10:49:25+05:30",
+ "updated_at": "2026-12-01T11:19:35+05:30",
  "jobs": [
   {
-   "id": "6bc79ad556f8",
-   "title": "UP Polytechnic JEECUP Online Form 2027",
-   "url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2022/02/2022021068.pdf",
-   "page_url": "https://jeecup.admissions.nic.in/",
-   "apply_url": null,
-   "org": "cdnbbsr.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "first_seen": "2026-12-01T11:19:35+05:30",
+   "baseline": false,
+   "id": "d5cf758c0d26",
+   "title": "Engagement of Part-time Bank’s Medical Consultant on Contract Basis with Fixed Hourly Remuneration at Reserve Bank of India, Aizawl",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5234",
+   "page_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "org": "Reserve Bank of India",
+   "source_id": "rbi",
+   "sector": "Bank",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-01T10:49:25+05:30",
-   "last_seen": "2026-12-01T10:49:25+05:30",
-   "baseline": false,
+   "last_seen": "2026-12-01T11:19:35+05:30",
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2022-02-22",
-   "reported_by": [
-    "SarkariExam"
-   ],
-   "reported": {
-    "opens": "2026-12-01",
-    "closes": "2027-04-20",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Pharmacy",
-     "B.Ed/Teaching",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ]
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
+   "posted": null,
    "opens": null,
    "closes": null,
    "education": [],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
+   "advt_no": null
   }
  ]
 }
