@@ -1,175 +1,55 @@
 {
- "updated_at": "2026-12-01T10:19:13+05:30",
+ "updated_at": "2026-12-01T10:49:25+05:30",
  "jobs": [
   {
-   "id": "871faa001f67",
-   "title": "RBI Grade A Officer Recruitment 2026 - Apply Online for 40 Posts | Last Date 24-12-2026",
-   "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "page_url": "https://opportunities.rbi.org.in/",
-   "apply_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "org": "Reserve Bank of India",
-   "source_id": "rbi",
-   "sector": "Bank",
+   "id": "6bc79ad556f8",
+   "title": "UP Polytechnic JEECUP Online Form 2027",
+   "url": "https://cdnbbsr.s3waas.gov.in/s325db67c5657914454081c6a18e93d6dd/uploads/2022/02/2022021068.pdf",
+   "page_url": "https://jeecup.admissions.nic.in/",
+   "apply_url": null,
+   "org": "cdnbbsr.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-01T10:19:13+05:30",
-   "last_seen": "2026-12-01T10:19:13+05:30",
+   "first_seen": "2026-12-01T10:49:25+05:30",
+   "last_seen": "2026-12-01T10:49:25+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-24",
+   "posted": "2022-02-22",
    "reported_by": [
-    "IndGovtJobs"
+    "SarkariExam"
    ],
    "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-24",
+    "opens": "2026-12-01",
+    "closes": "2027-04-20",
     "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
      "Graduate",
      "B.Tech/BE",
+     "Pharmacy",
+     "B.Ed/Teaching",
      "Post Graduate"
     ],
-    "advt_no": "tification",
-    "total": 40
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ]
    },
    "verification": "official_file",
    "hidden": false,
    "details_from": "official",
    "verify_attempts": 1,
    "opens": null,
-   "closes": "2026-12-24",
+   "closes": null,
    "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null,
-   "total": 40,
-   "verified_via": "archive"
-  },
-  {
-   "id": "bf19b410fc32",
-   "title": "Indian Army Havildar and Naib Subedar Recruitment 2026",
-   "url": "https://www.joinindianarmy.nic.in/writereaddata/Portal/Images/pdf/DIRECT_ENTRY_HAVILDAR_AND_NAIB_SUBEDAR_(SPORTS)_INTAKE_SER_NO_07_2026.pdf",
-   "page_url": "https://www.joinindianarmy.nic.in/",
-   "apply_url": null,
-   "org": "Indian Army",
-   "source_id": "army",
-   "sector": "Defence",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-01T10:19:13+05:30",
-   "last_seen": "2026-12-01T10:19:13+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-31",
-    "closes": "2026-12-31",
-    "education": [
-     "10th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC"
-    ],
-    "advt_no": "Intake Ser No 07/2026)",
-    "total": 2500
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "CA/CMA/CS",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "SC"
-   ],
-   "age": {},
-   "advt_no": "Intake Ser No 07/2026)",
-   "opens": "2026-12-31",
-   "closes": "2026-12-31",
-   "total": 2500,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "7bbc5d1ed5b4",
-   "title": "Punjab & Sind Bank SO Recruitment 2026 – Apply Online for 171 Manager – IT & Manager",
-   "url": "https://ibpsreg.ibps.in/psbltoct26/",
-   "page_url": "https://ibpsreg.ibps.in/",
-   "apply_url": "https://ibpsreg.ibps.in/psbltoct26/",
-   "org": "IBPS",
-   "source_id": "ibps",
-   "sector": "Bank",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-01T10:19:13+05:30",
-   "last_seen": "2026-12-01T10:19:13+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-01",
-    "closes": "2026-12-15",
-    "education": [
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "LLB/Law",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "categories": {
-     "UR": 76,
-     "SC": 24,
-     "ST": 14,
-     "OBC": 44,
-     "EWS": 13
-    }
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-12-01",
-   "closes": "2026-12-30",
-   "education": [
-    "B.Tech/BE",
-    "MBBS/Medical"
-   ],
    "categories_mentioned": [],
    "age": {},
    "advt_no": null,
