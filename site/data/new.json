@@ -1,92 +1,69 @@
 {
- "updated_at": "2026-12-01T20:53:50+05:30",
+ "updated_at": "2026-12-01T21:24:11+05:30",
  "jobs": [
   {
-   "id": "a49fb112ba6e",
-   "title": "ISRO SAC Apprentice Recruitment 2026 - Apply Online for Graduate, Diploma & ITI Posts | Last Date 02-12-2026",
-   "url": "https://www.sac.gov.in/file/career/Detailed%20Advertisement%20Apprentices%20FY%202026-27.pdf",
-   "page_url": "https://careers.sac.gov.in/",
-   "apply_url": null,
-   "org": "sac.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-01T20:53:50+05:30",
-   "last_seen": "2026-12-01T20:53:50+05:30",
+   "first_seen": "2026-12-01T21:24:11+05:30",
    "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
+   "id": "ee82c9ceda7c",
+   "title": "List of Provisionally Selected Candidate for Apprenticeship",
+   "url": "https://www.ucobank.com/documents/20120/670460/List+of+Provisionally+Selected+Candidate+for+Apprenticeship+2026-27.pdf/a91eaf16-c014-310d-df78-a9334da17ac4?t=1796139610757",
+   "page_url": "https://www.ucobank.com/job-opportunities",
+   "org": "UCO Bank",
+   "source_id": "uco",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-01T21:24:11+05:30",
+   "tls_ok": false,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-02",
-   "reported_by": [
-    "IndGovtJobs"
-   ],
-   "reported": {
-    "opens": "2026-11-11",
-    "closes": "2026-12-02",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 28
-    },
-    "advt_no": "tification"
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-11-11",
-   "closes": "2026-12-02",
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
    "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Post Graduate"
+    "MBBS/Medical"
    ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 28
-   },
-   "advt_no": null,
-   "verified_via": "direct"
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   },
   {
-   "id": "866949b34f9a",
-   "title": "UP Anganwadi Bharti 2026",
-   "url": "https://cdn.s3waas.gov.in/s31d7f7abc18fcb43975065399b0d1e48e/uploads/2026/09/17888619244782.pdf",
-   "page_url": "https://cdn.s3waas.gov.in/",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "first_seen": "2026-12-01T21:24:11+05:30",
+   "baseline": false,
+   "id": "8d38e087a65a",
+   "title": "List of Provisionally Selected Candidate for Apprenticeship",
+   "url": "https://www.ucobank.com/documents/d/guest/list-of-provisionally-selected-candidate-for-apprenticeship-2026-27",
+   "page_url": "https://www.ucobank.com/job-opportunities",
+   "org": "UCO Bank",
+   "source_id": "uco",
+   "sector": "Bank",
    "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-01T21:24:11+05:30",
+   "tls_ok": false,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-10-13",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "2d6f96e273f6",
+   "title": "KEA Female Supervisor Recruitment 2026",
+   "url": "https://cetonline.karnataka.gov.in/keawebentry456/nurrpc2026/womenkk30112026english.pdf",
+   "page_url": "https://cetonline.karnataka.gov.in/kea/",
+   "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+   "org": "Karnataka Examinations Authority",
+   "source_id": "kea",
+   "sector": "State SSB",
+   "state": "Karnataka",
    "type": "recruitment",
-   "first_seen": "2026-12-01T20:53:50+05:30",
-   "last_seen": "2026-12-01T20:53:50+05:30",
+   "first_seen": "2026-12-01T21:24:11+05:30",
+   "last_seen": "2026-12-01T21:24:11+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -96,7 +73,7 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-01-01",
+    "closes": "2026-12-01",
     "education": [
      "10th",
      "12th",
@@ -108,13 +85,15 @@
      "Post Graduate"
     ],
     "categories_mentioned": [
+     "ExSM",
      "SC",
      "ST"
     ],
     "age": {
      "min": 18,
-     "max": 35
+     "max": 40
     },
+    "advt_no": "ED/KEA/43/NV/2026 (KK)",
     "total": 5431
    },
    "verification": "official_link",
@@ -130,16 +109,95 @@
     "Post Graduate"
    ],
    "categories_mentioned": [
+    "ExSM",
     "SC",
     "ST"
    ],
    "age": {
     "min": 18,
-    "max": 35
+    "max": 40
    },
-   "advt_no": null,
+   "advt_no": "ED/KEA/43/NV/2026 (KK)",
    "opens": null,
-   "closes": "2026-01-01",
+   "closes": "2026-12-01",
+   "total": 5431,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "b37b8afee224",
+   "title": "KEA Female Supervisor Recruitment 2026",
+   "url": "https://cetonline.karnataka.gov.in/keawebentry456/nurrpc2026/womenrpc30112026english.pdf",
+   "page_url": "https://cetonline.karnataka.gov.in/keawebentry456/nurrpc2026/womenrpc30112026engl",
+   "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+   "org": "Karnataka Examinations Authority",
+   "source_id": "kea",
+   "sector": "State SSB",
+   "state": "Karnataka",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T21:24:11+05:30",
+   "last_seen": "2026-12-01T21:24:11+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-11-03",
+    "closes": "2026-12-01",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 40
+    },
+    "advt_no": "RPC/FQN/42/3E.1/2026 (RPC))",
+    "total": 5431
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 40
+   },
+   "advt_no": "RPC/FQN/42/3E.1/2026 (RPC))",
+   "opens": "2026-11-03",
+   "closes": "2026-12-01",
    "total": 5431,
    "details_from": "portal",
    "verify_attempts": 1
