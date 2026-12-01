@@ -1,96 +1,78 @@
 {
- "updated_at": "2026-12-01T09:18:51+05:30",
+ "updated_at": "2026-12-01T09:49:01+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-01T09:18:51+05:30",
-   "baseline": false,
-   "id": "64de01ff815e",
-   "title": "ePost Office Login (opens in a new tab)",
-   "url": "https://www.epostoffice.gov.in/Home/login",
-   "page_url": "https://www.indiapost.gov.in/",
-   "org": "India Post",
-   "source_id": "indiapost",
-   "sector": "Postal",
+   "id": "46a4437331f6",
+   "title": "Diploma Pass Govt Jobs 2026: 24719 Vacancies – Apply Online",
+   "url": "https://mazagondock.in/app/writereaddata/career/MDL-Advt-JD_1128202612510PM.pdf",
+   "page_url": "https://fmuniversity.nic.in/getdata?dir=InstituteNotice&rid=inotice1116_301120261796040758787.pdf",
+   "apply_url": null,
+   "org": "Mazagon Dock",
+   "source_id": "mdl",
+   "sector": "PSU",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-01T09:18:51+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": null,
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "id": "7bccdabe4d63",
-   "title": "SLPRB AP Police Recruitment 2026 Notification Out",
-   "url": "https://slprb.ap.gov.in/2026_PDFS/PressNote_dated_26112026.pdf",
-   "page_url": "https://slprb.ap.gov.in/",
-   "apply_url": null,
-   "org": "slprb.ap.gov.in",
-   "source_id": "portal",
-   "sector": "Police/CAPF",
-   "state": "Andhra Pradesh",
-   "type": "recruitment",
-   "first_seen": "2026-12-01T09:18:51+05:30",
-   "last_seen": "2026-12-01T09:18:51+05:30",
+   "first_seen": "2026-12-01T09:49:01+05:30",
+   "last_seen": "2026-12-01T09:49:01+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
    "reported_by": [
-    "FreeJobAlert"
+    "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-11-27",
-    "closes": "2026-12-16",
+    "closes": "2026-12-21",
     "education": [
+     "8th",
+     "10th",
      "12th",
      "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "Post Graduate"
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "Post Graduate",
+     "PhD"
     ],
     "categories_mentioned": [
-     "EWS",
-     "ExSM",
      "SC",
      "ST"
     ],
-    "age": {
-     "max": 32
-    },
-    "total": 2197
+    "total": 24719
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
+    "8th",
+    "10th",
     "12th",
     "ITI",
     "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "Post Graduate"
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "LLB/Law",
+    "Post Graduate",
+    "PhD"
    ],
    "categories_mentioned": [
-    "EWS",
-    "ExSM",
     "SC",
     "ST"
    ],
-   "age": {
-    "max": 32
-   },
+   "age": {},
    "advt_no": null,
-   "opens": "2026-11-27",
-   "closes": "2026-12-16",
-   "total": 2197,
+   "opens": null,
+   "closes": "2026-12-21",
+   "total": 24719,
    "details_from": "portal",
    "verify_attempts": 1
   }
