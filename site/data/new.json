@@ -1,4 +1,98 @@
 {
- "updated_at": "2026-12-01T08:48:40+05:30",
- "jobs": []
+ "updated_at": "2026-12-01T09:18:51+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-01T09:18:51+05:30",
+   "baseline": false,
+   "id": "64de01ff815e",
+   "title": "ePost Office Login (opens in a new tab)",
+   "url": "https://www.epostoffice.gov.in/Home/login",
+   "page_url": "https://www.indiapost.gov.in/",
+   "org": "India Post",
+   "source_id": "indiapost",
+   "sector": "Postal",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-01T09:18:51+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "7bccdabe4d63",
+   "title": "SLPRB AP Police Recruitment 2026 Notification Out",
+   "url": "https://slprb.ap.gov.in/2026_PDFS/PressNote_dated_26112026.pdf",
+   "page_url": "https://slprb.ap.gov.in/",
+   "apply_url": null,
+   "org": "slprb.ap.gov.in",
+   "source_id": "portal",
+   "sector": "Police/CAPF",
+   "state": "Andhra Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T09:18:51+05:30",
+   "last_seen": "2026-12-01T09:18:51+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-11-27",
+    "closes": "2026-12-16",
+    "education": [
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 32
+    },
+    "total": 2197
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 32
+   },
+   "advt_no": null,
+   "opens": "2026-11-27",
+   "closes": "2026-12-16",
+   "total": 2197,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
