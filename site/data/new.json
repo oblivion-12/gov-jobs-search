@@ -1,4 +1,79 @@
 {
- "updated_at": "2026-12-01T15:21:20+05:30",
- "jobs": []
+ "updated_at": "2026-12-01T15:51:31+05:30",
+ "jobs": [
+  {
+   "id": "6242052fd370",
+   "title": "BPSC AGEQD Recruitment 2026",
+   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
+   "page_url": "https://bpsc.bihar.gov.in/",
+   "apply_url": null,
+   "org": "BPSC",
+   "source_id": "bpsc",
+   "sector": "State PSC",
+   "state": "Bihar",
+   "type": "recruitment",
+   "first_seen": "2026-12-01T15:51:31+05:30",
+   "last_seen": "2026-12-01T15:51:31+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-12-15",
+    "closes": "2027-01-14",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 37
+    },
+    "advt_no": "22/2026",
+    "total": 6,
+    "categories": {
+     "UR": 2,
+     "SC": 1,
+     "OBC": 1,
+     "EWS": 1
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 37
+   },
+   "advt_no": "22/2026",
+   "opens": "2026-12-15",
+   "closes": "2027-01-14",
+   "total": 6,
+   "categories": {
+    "UR": 2,
+    "SC": 1,
+    "OBC": 1,
+    "EWS": 1
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
