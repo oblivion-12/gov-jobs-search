@@ -1,79 +1,53 @@
 {
- "updated_at": "2026-12-01T15:51:31+05:30",
+ "updated_at": "2026-12-01T16:21:42+05:30",
  "jobs": [
   {
-   "id": "6242052fd370",
-   "title": "BPSC AGEQD Recruitment 2026",
-   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-222026-Assistant-Govt.-Sandigdha-lekhya-Parikshak_BPSC-20261127-5vos9t.pdf",
-   "page_url": "https://bpsc.bihar.gov.in/",
-   "apply_url": null,
-   "org": "BPSC",
-   "source_id": "bpsc",
-   "sector": "State PSC",
-   "state": "Bihar",
-   "type": "recruitment",
-   "first_seen": "2026-12-01T15:51:31+05:30",
-   "last_seen": "2026-12-01T15:51:31+05:30",
+   "first_seen": "2026-12-01T16:21:42+05:30",
    "baseline": false,
+   "id": "1a523dda3973",
+   "title": "Exam Calendar || Exam Prep Karo",
+   "url": "https://examprepkaro.nta.gov.in/login",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "calendar",
+   "last_seen": "2026-12-01T16:21:42+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "SarkariExam"
-   ],
-   "reported": {
-    "opens": "2026-12-15",
-    "closes": "2027-01-14",
-    "education": [
-     "Graduate",
-     "B.Tech/BE",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "max": 37
-    },
-    "advt_no": "22/2026",
-    "total": 6,
-    "categories": {
-     "UR": 2,
-     "SC": 1,
-     "OBC": 1,
-     "EWS": 1
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "Graduate",
-    "B.Tech/BE",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 37
-   },
-   "advt_no": "22/2026",
-   "opens": "2026-12-15",
-   "closes": "2027-01-14",
-   "total": 6,
-   "categories": {
-    "UR": 2,
-    "SC": 1,
-    "OBC": 1,
-    "EWS": 1
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-01T16:21:42+05:30",
+   "baseline": false,
+   "id": "713a0e7e52b1",
+   "title": "आईसीएमआर वित्त पोषित परियोजना में पद हेतु आवेदन आमंत्रित किए जाते है, स्टेम सैल सुविधा, एम्स/Applications are invited for following post under ICMR funded project at Dept. of Stem Cell Facility, AIIMS",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25262",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-01T16:21:42+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-17",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
