@@ -1,4 +1,92 @@
 {
- "updated_at": "2026-12-02T09:42:49+05:30",
- "jobs": []
+ "updated_at": "2026-12-02T10:13:12+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-02T10:13:12+05:30",
+   "baseline": false,
+   "id": "41ca588d6ef0",
+   "title": "IBPS Careers",
+   "url": "https://ibpsreg.ibps.in/ibpsafeb26/dcm_nove26/",
+   "page_url": "https://www.ibps.in/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-02T10:13:12+05:30",
+   "tls_ok": false,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-02",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "1e2eff0ade9d",
+   "title": "Railway RRC CR Apprentice Recruitment 2026",
+   "url": "https://rrccr.com/rrwc/Files/89178478-8bc4-43c2-b1a2-384d4c8fda73.pdf",
+   "page_url": "https://www.rrccr.com/Home/Home",
+   "apply_url": "https://rrccr.com/TradeApp/login/Index",
+   "org": "RRC Central Railway",
+   "source_id": "rrccr",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T10:13:12+05:30",
+   "last_seen": "2026-12-02T10:13:12+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-11-03",
+    "closes": "2026-12-02",
+    "education": [
+     "10th",
+     "ITI",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 15,
+     "max": 24
+    },
+    "advt_no": "RRC/CR/AA/2026",
+    "total": 2861
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "ITI",
+    "B.Tech/BE",
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "total": 2861,
+   "verified_via": "direct"
+  }
+ ]
 }
