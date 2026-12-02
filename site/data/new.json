@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-02T16:46:00+05:30",
- "jobs": []
+ "updated_at": "2026-12-02T17:16:13+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-02T17:16:13+05:30",
+   "baseline": false,
+   "id": "3a8e32a0e93d",
+   "title": "मोबिलिटी प्लस प्रोजेक्ट प्रस्तावों के चौथे कॉल (2026) के संयुक्त मूल्यांकन परिणाम",
+   "url": "https://www.csir.res.in/hi/news-calls-and-events/maobailaitai-palasa-paraojaekata-parasataavaon-kae-caauthae-kaola-2026-kae",
+   "page_url": "https://www.csir.res.in/hi",
+   "org": "CSIR",
+   "source_id": "csir",
+   "sector": "Research",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-02T17:16:13+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
