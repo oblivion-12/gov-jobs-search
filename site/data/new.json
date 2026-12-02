@@ -1,99 +1,19 @@
 {
- "updated_at": "2026-12-02T13:44:35+05:30",
+ "updated_at": "2026-12-02T14:14:47+05:30",
  "jobs": [
   {
-   "id": "dddfc0ea15f0",
-   "title": "Jharkhand Home Guard Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3a760880003e7ddedfef56acb3b09697f/uploads/2026/11/17944722975418.pdf",
-   "page_url": "http://recruitment.Jharkhand.gov.in",
-   "apply_url": "https://recruitment.jharkhand.gov.in/Home/fileDownload/210",
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Police/CAPF",
-   "state": "Jharkhand",
-   "type": "recruitment",
-   "first_seen": "2026-12-02T13:44:35+05:30",
-   "last_seen": "2026-12-02T13:44:35+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-11-27",
-    "closes": "2026-12-11",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "LLB/Law",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 19,
-     "max": 40
-    },
-    "advt_no": "01/2026)",
-    "total": 5431
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Pharmacy",
-    "LLB/Law",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 19,
-    "max": 40
-   },
-   "advt_no": "01/2026)",
-   "opens": "2026-11-27",
-   "closes": "2026-12-11",
-   "total": 5431,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "68a041a762f6",
-   "title": "PILBS Recruitment 2026",
-   "url": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf",
-   "page_url": "https://pilbs.punjab.gov.in",
+   "id": "ad83d56f99be",
+   "title": "GSSSB Laboratory Technician Class-3 Recruitment 2026",
+   "url": "https://gsssb.gujarat.gov.in/ViewFile?fileName=4naZ%E2%9C%BF8wS64TzwZ61AZrbMP4tvDBt3Mj8UPSd1xKcshtB9h%E2%9C%BFvtWCvjAgamuYjTh87F9MtUMQqhpbAhKEga7irPxGWPwtSHSFAKyqfoxTCgTiwzwhi4LtZf4%E2%9C%A4aDJX79AsMA31NDVoVi5%E2%9C%A4PJDSwrfs1rw%E2%99%AC%E2%99%AC",
+   "page_url": "https://gsssb.gujarat.gov.in",
    "apply_url": null,
-   "org": "pilbs.punjab.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Punjab",
+   "org": "GSSSB",
+   "source_id": "gsssb",
+   "sector": "State SSB",
+   "state": "Gujarat",
    "type": "recruitment",
-   "first_seen": "2026-12-02T13:44:35+05:30",
-   "last_seen": "2026-12-02T13:44:35+05:30",
+   "first_seen": "2026-12-02T14:14:47+05:30",
+   "last_seen": "2026-12-02T14:14:47+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -103,64 +23,64 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-09",
+    "opens": "2026-12-01",
+    "closes": "2026-12-15",
     "education": [
-     "10th",
-     "12th",
-     "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "B.Ed/Teaching"
+     "Post Graduate"
     ],
     "categories_mentioned": [
      "EWS",
      "ExSM",
-     "SC"
+     "PwBD",
+     "SC",
+     "ST"
     ],
-    "advt_no": "PILBS/2026/9283)",
-    "total": 5431,
+    "age": {
+     "min": 18,
+     "max": 36
+    },
+    "advt_no": "472/202627)",
+    "total": 227,
     "categories": {
-     "UR": 4,
-     "SC": 7,
-     "OBC": 2,
-     "EWS": 1,
-     "ExSM": 2
+     "UR": 145,
+     "SC": 15,
+     "ST": 39,
+     "EWS": 27,
+     "ExSM": 20
     }
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "10th",
-    "12th",
-    "ITI",
     "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Pharmacy",
-    "B.Ed/Teaching"
+    "Post Graduate"
    ],
    "categories_mentioned": [
     "EWS",
     "ExSM",
-    "SC"
+    "PwBD",
+    "SC",
+    "ST"
    ],
-   "age": {},
-   "advt_no": "PILBS/2026/9283)",
-   "opens": null,
-   "closes": "2026-12-09",
-   "total": 5431,
+   "age": {
+    "min": 18,
+    "max": 36
+   },
+   "advt_no": "472/202627)",
+   "opens": "2026-12-01",
+   "closes": "2026-12-15",
+   "total": 227,
    "categories": {
-    "UR": 4,
-    "SC": 7,
-    "OBC": 2,
-    "EWS": 1,
-    "ExSM": 2
+    "UR": 145,
+    "SC": 15,
+    "ST": 39,
+    "EWS": 27,
+    "ExSM": 20
    },
    "details_from": "portal",
    "verify_attempts": 1
