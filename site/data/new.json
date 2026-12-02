@@ -1,89 +1,29 @@
 {
- "updated_at": "2026-12-02T14:14:47+05:30",
+ "updated_at": "2026-12-02T14:45:04+05:30",
  "jobs": [
   {
-   "id": "ad83d56f99be",
-   "title": "GSSSB Laboratory Technician Class-3 Recruitment 2026",
-   "url": "https://gsssb.gujarat.gov.in/ViewFile?fileName=4naZ%E2%9C%BF8wS64TzwZ61AZrbMP4tvDBt3Mj8UPSd1xKcshtB9h%E2%9C%BFvtWCvjAgamuYjTh87F9MtUMQqhpbAhKEga7irPxGWPwtSHSFAKyqfoxTCgTiwzwhi4LtZf4%E2%9C%A4aDJX79AsMA31NDVoVi5%E2%9C%A4PJDSwrfs1rw%E2%99%AC%E2%99%AC",
-   "page_url": "https://gsssb.gujarat.gov.in",
-   "apply_url": null,
-   "org": "GSSSB",
-   "source_id": "gsssb",
-   "sector": "State SSB",
-   "state": "Gujarat",
-   "type": "recruitment",
-   "first_seen": "2026-12-02T14:14:47+05:30",
-   "last_seen": "2026-12-02T14:14:47+05:30",
+   "first_seen": "2026-12-02T14:45:04+05:30",
    "baseline": false,
+   "id": "6d400aac53a4",
+   "title": "आईसीएमआर वित्त पोषित परियोजना में पद ( प्रोजेक्ट रिसर्च साइटिस्ट-I, गैर चिकित्सा) हेतु आवेदन आमंत्रित किए जाते है, हेमोटोल़ॉजी विभाग, एम्स/Applications are invited for post (Project Research Scientist-I, Non Medical) funded by ICMR at Dept. of Hematology, AIIMS (Project Code - I-2070)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25274",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-02T14:45:04+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-01",
-    "closes": "2026-12-15",
-    "education": [
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 36
-    },
-    "advt_no": "472/202627)",
-    "total": 227,
-    "categories": {
-     "UR": 145,
-     "SC": 15,
-     "ST": 39,
-     "EWS": 27,
-     "ExSM": 20
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 36
-   },
-   "advt_no": "472/202627)",
-   "opens": "2026-12-01",
-   "closes": "2026-12-15",
-   "total": 227,
-   "categories": {
-    "UR": 145,
-    "SC": 15,
-    "ST": 39,
-    "EWS": 27,
-    "ExSM": 20
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
+   "posted": "2026-12-17",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
