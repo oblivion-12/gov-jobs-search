@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-02T13:14:24+05:30",
+ "updated_at": "2026-12-02T13:44:35+05:30",
  "jobs": [
   {
-   "id": "c88d74667f4b",
-   "title": "DSHM Recruitment 2026",
-   "url": "https://dshm.delhi.gov.in/mis/PDF/052026_PMABHIM.pdf",
-   "page_url": "https://dshm.delhi.gov.in",
-   "apply_url": "https://dshm.delhi.gov.in/mis/frmRecruitment.html",
-   "org": "dshm.delhi.gov.in",
+   "id": "dddfc0ea15f0",
+   "title": "Jharkhand Home Guard Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3a760880003e7ddedfef56acb3b09697f/uploads/2026/11/17944722975418.pdf",
+   "page_url": "http://recruitment.Jharkhand.gov.in",
+   "apply_url": "https://recruitment.jharkhand.gov.in/Home/fileDownload/210",
+   "org": "cdn.s3waas.gov.in",
    "source_id": "portal",
-   "sector": "Other",
-   "state": "Delhi",
+   "sector": "Police/CAPF",
+   "state": "Jharkhand",
    "type": "recruitment",
-   "first_seen": "2026-12-02T13:14:24+05:30",
-   "last_seen": "2026-12-02T13:14:24+05:30",
+   "first_seen": "2026-12-02T13:44:35+05:30",
+   "last_seen": "2026-12-02T13:44:35+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -23,8 +23,8 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-02",
-    "closes": "2026-12-16",
+    "opens": "2026-11-27",
+    "closes": "2026-12-11",
     "education": [
      "10th",
      "12th",
@@ -35,16 +35,19 @@
      "MBBS/Medical",
      "Nursing",
      "Pharmacy",
-     "CA/CMA/CS",
+     "LLB/Law",
      "Post Graduate"
     ],
     "categories_mentioned": [
-     "EWS",
      "OBC",
-     "PwBD",
-     "SC"
+     "SC",
+     "ST"
     ],
-    "advt_no": "05-2026)",
+    "age": {
+     "min": 19,
+     "max": 40
+    },
+    "advt_no": "01/2026)",
     "total": 5431
    },
    "verification": "official_link",
@@ -59,20 +62,106 @@
     "MBBS/Medical",
     "Nursing",
     "Pharmacy",
-    "CA/CMA/CS",
+    "LLB/Law",
     "Post Graduate"
    ],
    "categories_mentioned": [
-    "EWS",
     "OBC",
-    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 19,
+    "max": 40
+   },
+   "advt_no": "01/2026)",
+   "opens": "2026-11-27",
+   "closes": "2026-12-11",
+   "total": 5431,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "68a041a762f6",
+   "title": "PILBS Recruitment 2026",
+   "url": "https://pilbs.punjab.gov.in/media/documents/advertisement.pdf",
+   "page_url": "https://pilbs.punjab.gov.in",
+   "apply_url": null,
+   "org": "pilbs.punjab.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Punjab",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T13:44:35+05:30",
+   "last_seen": "2026-12-02T13:44:35+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-09",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "SC"
+    ],
+    "advt_no": "PILBS/2026/9283)",
+    "total": 5431,
+    "categories": {
+     "UR": 4,
+     "SC": 7,
+     "OBC": 2,
+     "EWS": 1,
+     "ExSM": 2
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
     "SC"
    ],
    "age": {},
-   "advt_no": "05-2026)",
-   "opens": "2026-12-02",
-   "closes": "2026-12-16",
+   "advt_no": "PILBS/2026/9283)",
+   "opens": null,
+   "closes": "2026-12-09",
    "total": 5431,
+   "categories": {
+    "UR": 4,
+    "SC": 7,
+    "OBC": 2,
+    "EWS": 1,
+    "ExSM": 2
+   },
    "details_from": "portal",
    "verify_attempts": 1
   }
