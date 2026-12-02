@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-02T19:47:10+05:30",
- "jobs": []
+ "updated_at": "2026-12-02T20:17:23+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-02T20:17:23+05:30",
+   "baseline": false,
+   "id": "b9086a876bda",
+   "title": "Interview Call Letter for CRP-PO/MTs-XVI",
+   "url": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+   "page_url": "https://www.ibps.in/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-02T20:17:23+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-02",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
