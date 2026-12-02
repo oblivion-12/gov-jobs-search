@@ -1,4 +1,286 @@
 {
- "updated_at": "2026-12-02T12:13:56+05:30",
- "jobs": []
+ "updated_at": "2026-12-02T12:44:17+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-02T12:44:17+05:30",
+   "baseline": false,
+   "id": "9ab9a22a7aba",
+   "title": "Selection Methodology for Recruitment of Officers (Content is in Hindi)",
+   "url": "https://www.hindustanpetroleum.com/documents/pdf/Selection_Methodology_Hindi.docx",
+   "page_url": "https://www.hindustanpetroleum.com/job-openings",
+   "org": "HPCL",
+   "source_id": "hpcl",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-02T12:44:17+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-02T12:44:17+05:30",
+   "baseline": false,
+   "id": "2eaf7b3acd2a",
+   "title": "Corrigendum/ Addendum dated 2nd July, 2026",
+   "url": "https://www.hindustanpetroleum.com/documents/pdf/Corrigendum Addendum.pdf",
+   "page_url": "https://www.hindustanpetroleum.com/job-openings",
+   "org": "HPCL",
+   "source_id": "hpcl",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "corrigendum",
+   "last_seen": "2026-12-02T12:44:17+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-07-02",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "HPCL/OPEN/HR/1/2026-27"
+  },
+  {
+   "first_seen": "2026-12-02T12:44:17+05:30",
+   "baseline": false,
+   "id": "5f65613806d8",
+   "title": "Corrigendum/ Addendum dated 2nd July, 2026 (Content is in Hindi)",
+   "url": "https://www.hindustanpetroleum.com/documents/pdf/HPCL_Corrigendum_Addendum_Hindi.docx",
+   "page_url": "https://www.hindustanpetroleum.com/job-openings",
+   "org": "HPCL",
+   "source_id": "hpcl",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "corrigendum",
+   "last_seen": "2026-12-02T12:44:17+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-07-02",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-02T12:44:17+05:30",
+   "baseline": false,
+   "id": "4c3c49dddd74",
+   "title": "View Window Advertisement",
+   "url": "https://www.hindustanpetroleum.com/documents/pdf/Window advertisement.pdf",
+   "page_url": "https://www.hindustanpetroleum.com/job-openings",
+   "org": "HPCL",
+   "source_id": "hpcl",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-02T12:44:17+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "HPCL/OPEN/HR/1/2026-27"
+  },
+  {
+   "id": "7b743847354e",
+   "title": "NTA AISSEE Sainik School Online Form 2027",
+   "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611031403322790.pdf",
+   "page_url": "https://exams.nta.nic.in/sainik-school-society/",
+   "apply_url": "https://examinationservices.nic.in/ExamSys27/root/Home.aspx?enc=Ei4cajBkK1gZSfgr53ImFW8P1Xap7O/lqTK2sIa/rRALVvvLMEYCALOMg/Z5nuRz",
+   "org": "cdnbbsr.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T12:44:17+05:30",
+   "last_seen": "2026-12-02T12:44:17+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-11-26",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-11-03",
+    "closes": "2026-12-02",
+    "education": [
+     "8th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ]
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-02",
+   "education": [
+    "B.Tech/BE",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
+  },
+  {
+   "id": "385a5719cb8b",
+   "title": "UPSC CISF AC (EXE) LDCE 2027 Online Form",
+   "url": "https://www.upsc.gov.in/latest-updates/examinations/22907/",
+   "page_url": "https://upsc.gov.in",
+   "apply_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F60fd1b65-1a09-1b0f-415e-507a031d68f6&response_type=code&scope=openid",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T12:44:17+05:30",
+   "last_seen": "2026-12-02T12:44:17+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-15",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "advt_no": "F. No. 15/02/2026-E.I.(B))",
+    "total": 5431
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
+  },
+  {
+   "id": "eac61fbab030",
+   "title": "HSSC Stenographer Skill Test Date 2026-27 Announced",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
+   "page_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-331c4689001f/publicNotice",
+   "apply_url": null,
+   "org": "HSSC",
+   "source_id": "hssc",
+   "sector": "State SSB",
+   "state": "Haryana",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T12:44:17+05:30",
+   "last_seen": "2026-12-02T12:44:17+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-03-16",
+    "closes": "2026-03-19",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 42
+    },
+    "advt_no": "03/2026)",
+    "total": 5431
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 42
+   },
+   "advt_no": "03/2026)",
+   "opens": "2026-03-16",
+   "closes": "2026-03-19",
+   "total": 5431,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
