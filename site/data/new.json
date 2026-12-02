@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-02T15:45:22+05:30",
+ "updated_at": "2026-12-02T16:15:37+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-02T15:45:22+05:30",
+   "first_seen": "2026-12-02T16:15:37+05:30",
    "baseline": false,
-   "id": "208e9870ed39",
-   "title": "Notice No. 393_ Notice for release of marks and shortlisting of candidates for Trade Skill Test for the Post of Cook (Female) in Department of Women and Child Development, GNCTD under post Code 06/24 Date: 02-12-2026 View",
-   "url": "https://dsssb.delhi.gov.in/dsssb/notice-no-393-notice-release-marks-and-shortlisting-candidates-trade-skill-test-post-cook",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
-   "sector": "State SSB",
+   "id": "f85bbe5df82e",
+   "title": "आईसीएमआर वित्त पोषित टैम्पररी पोस्ट (प्रोजेक्ट रिसर्च साइंटिस्ट-I, मेडिकल) हेतु आवेदन आमंत्रित किए जाते है, पल्मोनरी क्रिटिकल केयर ओर स्लीप मेडिसन विभाग, एम्स/Applications are invited for tempoaray post ( Project Research Scientist-I, Medical) funded by ICMR at Dept. of pulmonary Critical Care & Sle",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25275",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
    "state": "Delhi",
-   "type": "result",
-   "last_seen": "2026-12-02T15:45:22+05:30",
+   "type": "recruitment",
+   "last_seen": "2026-12-02T16:15:37+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-02",
+   "posted": "2026-12-12",
    "opens": null,
    "closes": null,
    "education": [],
@@ -26,52 +26,72 @@
    "advt_no": null
   },
   {
-   "first_seen": "2026-12-02T15:45:22+05:30",
-   "baseline": false,
-   "id": "e40c3dbbfe00",
-   "title": "Notice No. 1679, Release of Tier-II marks and calling of e-dossiers to the post of Assistant Section Officer under Post Code-101/23 in SCERT Date: 02-12-2026 View",
-   "url": "https://dsssb.delhi.gov.in/dsssb/notice-no-1679-release-tier-ii-marks-and-calling-e-dossiers-post-assistant-section-officer",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
-   "sector": "State SSB",
-   "state": "Delhi",
+   "id": "37a5f9466218",
+   "title": "RITES Recruitment 2026",
+   "url": "https://rites.com/Upload/Career/VC_No_2426_pdf-2026-Dec-02-15-7-41.pdf",
+   "page_url": "http://www.rites.com",
+   "apply_url": null,
+   "org": "RITES",
+   "source_id": "rites",
+   "sector": "PSU",
+   "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-02T15:45:22+05:30",
+   "first_seen": "2026-12-02T16:15:37+05:30",
+   "last_seen": "2026-12-02T16:15:37+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-02",
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2027-01-16",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "age": {
+     "max": 57
+    },
+    "total": 1
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {
+    "max": 57
+   },
+   "advt_no": null,
    "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-02T15:45:22+05:30",
-   "baseline": false,
-   "id": "9dc684b6d475",
-   "title": "Notice No. 1678_Release of marks and calling of e-dossier to the post of Mason under Post Code 21/25 in NDMC Date: 02-12-2026 View",
-   "url": "https://dsssb.delhi.gov.in/dsssb/notice-no-1678release-marks-and-calling-e-dossier-post-mason-under-post-code-2125-ndmc",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
-   "sector": "State SSB",
-   "state": "Delhi",
-   "type": "recruitment",
-   "last_seen": "2026-12-02T15:45:22+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-02",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "closes": "2027-01-16",
+   "total": 1,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
