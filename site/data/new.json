@@ -1,29 +1,161 @@
 {
- "updated_at": "2026-12-02T20:17:23+05:30",
+ "updated_at": "2026-12-02T20:47:40+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-02T20:17:23+05:30",
+   "first_seen": "2026-12-02T20:47:40+05:30",
    "baseline": false,
-   "id": "b9086a876bda",
-   "title": "Interview Call Letter for CRP-PO/MTs-XVI",
-   "url": "http://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
-   "page_url": "https://www.ibps.in/",
-   "org": "IBPS",
-   "source_id": "ibps",
+   "id": "c0aa98a129ce",
+   "title": "Engagement of Chief Risk Officer (CRO) on Fixed Term Employment Basis Advertisement No. HO/HRM/RECR/2026-27/COM-03 View 03 December 2026",
+   "url": "https://www.ucobank.com/documents/20120/1431577/Advertisement+Chief+Risk+Officer+%28CRO%29+dated+03.12.2026.pdf/f7dfd1d5-3746-5d5b-7462-e11b37d18047?t=1796225452827",
+   "page_url": "https://www.ucobank.com/job-opportunities",
+   "org": "UCO Bank",
+   "source_id": "uco",
    "sector": "Bank",
    "state": "All India",
-   "type": "admit_card",
-   "last_seen": "2026-12-02T20:17:23+05:30",
-   "tls_ok": true,
+   "type": "recruitment",
+   "last_seen": "2026-12-02T20:47:40+05:30",
+   "tls_ok": false,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-02",
+   "posted": "2026-12-03",
    "opens": null,
    "closes": null,
    "education": [],
    "categories_mentioned": [],
    "age": {},
    "advt_no": null
+  },
+  {
+   "id": "29bd9319e52a",
+   "title": "IOCL Pipelines Division Apprentice Recruitment 2026",
+   "url": "https://iocl.com/admin/img/Apprenticeships/Files/d62a002fe06b4457a9e8fa03fb97f991.pdf",
+   "page_url": "https://iocl.com/",
+   "apply_url": null,
+   "org": "Indian Oil (IOCL)",
+   "source_id": "iocl",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T20:47:40+05:30",
+   "last_seen": "2026-12-02T20:47:40+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-02",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 24
+    },
+    "advt_no": "PL/HR/ESTB/APPR (2026))",
+    "total": 500
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-05",
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "PL/HR/ESTB/APPR (2026)",
+   "verified_via": "direct"
+  },
+  {
+   "id": "f5b971579f41",
+   "title": "APPSC DIET Lecturer Recruitment 2026",
+   "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/DIET_302026.pdf",
+   "page_url": "https://psc.ap.gov.in",
+   "apply_url": "https://otpr-psc.ap.gov.in/(S(jicr5ev1fhxdhxg0kvxexrhy))/OTPRForms/OTPRLandingPage",
+   "org": "APPSC",
+   "source_id": "appsc",
+   "sector": "State PSC",
+   "state": "Andhra Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T20:47:40+05:30",
+   "last_seen": "2026-12-02T20:47:40+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-11-18",
+    "closes": "2026-12-08",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "age": {
+     "min": 18,
+     "max": 44
+    },
+    "advt_no": "30/2026)",
+    "total": 428
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {
+    "min": 18,
+    "max": 44
+   },
+   "advt_no": "30/2026)",
+   "opens": "2026-11-18",
+   "closes": "2026-12-08",
+   "total": 428,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
