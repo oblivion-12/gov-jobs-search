@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-02T21:17:57+05:30",
+ "updated_at": "2026-12-02T21:48:19+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-02T21:17:57+05:30",
+   "first_seen": "2026-12-02T21:48:19+05:30",
    "baseline": false,
-   "id": "4ca07a97f2dc",
-   "title": "Click here to view/download Provisional Merit List of Employees Qualified For Document Verification - Junior Engineer (TMC) - Uploaded on 20-11-2026",
-   "url": "https://www.rrc-wr.com/rrwc/Files/38549f28-f51d-44cd-ae29-23060198a6af.pdf",
-   "page_url": "https://www.rrc-wr.com/",
-   "org": "RRC Western Railway",
-   "source_id": "rrcwr",
-   "sector": "Railway",
+   "id": "62bf4b3602c9",
+   "title": "Acts and Policies Long term leasing policy for hiring accommodation for office purpose in Department of Posts (opens in a new tab)",
+   "url": "https://www.indiapost.gov.in/api/documents/file/103ohng0wc920b8k900geb0iqrq37mfy0sjtd3mo23063if09un13piiu0fgub",
+   "page_url": "https://www.indiapost.gov.in/",
+   "org": "India Post",
+   "source_id": "indiapost",
+   "sector": "Postal",
    "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-02T21:17:57+05:30",
+   "type": "recruitment",
+   "last_seen": "2026-12-02T21:48:19+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-11-20",
+   "posted": null,
    "opens": null,
    "closes": null,
    "education": [],
@@ -26,68 +26,130 @@
    "advt_no": null
   },
   {
-   "id": "85711cd927ba",
-   "title": "DRDO NSTL Apprentice Recruitment 2026",
-   "url": "https://drdo.gov.in/drdo/sites/default/files/vacancy/advtNSTL02122026.pdf",
-   "page_url": "https://www.drdo.gov.in",
-   "apply_url": null,
-   "org": "DRDO",
-   "source_id": "drdo",
-   "sector": "Research",
-   "state": "All India",
+   "id": "690439c4b63d",
+   "title": "Bihar BPSC Associate Professors AP Recruitment 2026 Apply Online for 12 Post",
+   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+   "page_url": "https://bpsc.bihar.gov.in/",
+   "apply_url": "https://bpsconline.bihar.gov.in/candidate/login",
+   "org": "BPSC",
+   "source_id": "bpsc",
+   "sector": "State PSC",
+   "state": "Bihar",
    "type": "recruitment",
-   "first_seen": "2026-12-02T21:17:57+05:30",
-   "last_seen": "2026-12-02T21:17:57+05:30",
+   "first_seen": "2026-12-02T21:48:19+05:30",
+   "last_seen": "2026-12-02T21:48:19+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
    "reported_by": [
-    "GovtJobGuru"
+    "SarkariResult"
    ],
    "reported": {
-    "closes": "2026-12-02",
+    "opens": "2026-12-22",
+    "closes": "2027-01-21",
     "education": [
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical",
-     "B.Ed/Teaching",
-     "Post Graduate"
+     "Post Graduate",
+     "PhD"
     ],
     "categories_mentioned": [
-     "OBC",
+     "EWS",
      "SC",
      "ST"
     ],
-    "advt_no": "NSTL/ESTT/GAD/003/APPREN/OCT/2026 )",
-    "total": 500
+    "age": {
+     "max": 65
+    },
+    "advt_no": "23-25/2026"
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
-    "B.Ed/Teaching",
-    "Post Graduate"
+    "Post Graduate",
+    "PhD"
    ],
    "categories_mentioned": [
-    "OBC",
+    "EWS",
     "SC",
     "ST"
    ],
-   "age": {},
-   "advt_no": "NSTL/ESTT/GAD/003/APPREN/OCT/2026 )",
-   "opens": null,
-   "closes": "2026-12-02",
-   "total": 500,
+   "age": {
+    "max": 65
+   },
+   "advt_no": "23-25/2026",
+   "opens": "2026-12-22",
+   "closes": "2027-01-21",
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "3479f879584e",
+   "title": "NTPC Finance Professional Recruitment 2026 - Apply Online for 40 Posts | Last Date 03-12-2026",
+   "url": "https://careers.ntpc.co.in/recruitment/login.php",
+   "page_url": "https://careers.ntpc.co.in/",
+   "apply_url": "https://careers.ntpc.co.in/recruitment/login.php",
+   "org": "NTPC",
+   "source_id": "ntpc",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-02T21:48:19+05:30",
+   "last_seen": "2026-12-02T21:48:19+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-03",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-11-19",
+    "closes": "2026-12-03",
+    "education": [
+     "B.Tech/BE",
+     "CA/CMA/CS"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 40,
+     "max": 42
+    },
+    "advt_no": "tification",
+    "total": 40
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "B.Tech/BE",
+    "CA/CMA/CS"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 40,
+    "max": 42
+   },
+   "advt_no": "tification",
+   "opens": "2026-11-19",
+   "closes": "2026-12-03",
+   "total": 40,
    "details_from": "portal",
    "verify_attempts": 1
   }
