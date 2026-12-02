@@ -1,59 +1,53 @@
 {
- "updated_at": "2026-12-02T18:46:46+05:30",
+ "updated_at": "2026-12-02T19:16:57+05:30",
  "jobs": [
   {
-   "id": "527c96c222b5",
-   "title": "UPSC CDS 1 2027 Notification Out",
-   "url": "https://www.upsc.gov.in/exam-notification/",
-   "page_url": "https://www.upsc.gov.in/",
-   "apply_url": null,
-   "org": "UPSC",
-   "source_id": "upsc",
+   "first_seen": "2026-12-02T19:16:57+05:30",
+   "baseline": false,
+   "id": "2d76c2dcb243",
+   "title": "Extension of Last Date for Submission of Online Application Form for Common Entrance Examination for Army Cadet College-January 2027-reg. Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261202191413.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
    "sector": "Central",
    "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-02T18:46:46+05:30",
-   "last_seen": "2026-12-02T18:46:46+05:30",
-   "baseline": false,
+   "type": "corrigendum",
+   "last_seen": "2026-12-02T19:16:57+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2027-01-01",
-   "reported_by": [
-    "FreeJobAlert"
-   ],
-   "reported": {
-    "opens": "2026-12-02",
-    "closes": "2026-12-22",
-    "education": [
-     "10th",
-     "12th",
-     "Graduate",
-     "B.Tech/BE"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 19,
-     "max": 25
-    },
-    "total": 451
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
    "opens": null,
-   "closes": "2026-12-02",
+   "closes": null,
    "education": [],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-02T19:16:57+05:30",
+   "baseline": false,
+   "id": "497c594059d1",
+   "title": "Extension of Registration Dates for the All India Sainik Schools Entrance Examination (AISSEE)–2027-reg. Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261202190130.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "corrigendum",
+   "last_seen": "2026-12-02T19:16:57+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
