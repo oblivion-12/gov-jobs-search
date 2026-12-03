@@ -1,61 +1,217 @@
 {
- "updated_at": "2026-12-03T10:40:48+05:30",
+ "updated_at": "2026-12-03T11:11:06+05:30",
  "jobs": [
   {
-   "id": "2fb2cba51c21",
-   "title": "IBPS CRP PO/ MT 16th Interview Letter 2026",
-   "url": "https://www.ibps.in/wp-content/uploads/ANNEXURE-I_updated_25.08.2026.pdf",
-   "page_url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
-   "apply_url": "https://ibpsreg.ibps.in/crppoxvijun26/",
-   "org": "IBPS",
-   "source_id": "ibps",
-   "sector": "Bank",
+   "id": "52345c733b27",
+   "title": "NHM South 24 Parganas Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2026/12/17962106656549.pdf",
+   "page_url": "https://www.wbhealth.gov.in",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Medical",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-03T10:40:48+05:30",
-   "last_seen": "2026-12-03T10:40:48+05:30",
+   "first_seen": "2026-12-03T11:11:06+05:30",
+   "last_seen": "2026-12-03T11:11:06+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-08-25",
+   "posted": "2026-01-01",
    "reported_by": [
-    "SarkariExam"
+    "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-07-01",
-    "closes": "2026-07-26",
+    "closes": "2026-12-15",
     "education": [
+     "Diploma",
      "Graduate",
-     "B.Tech/BE"
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "Post Graduate"
     ],
     "categories_mentioned": [
      "EWS",
      "OBC",
+     "PwBD",
      "SC",
      "ST"
     ],
     "age": {
-     "max": 30
+     "min": 21,
+     "max": 40
     },
-    "total": 7565,
+    "total": 153,
     "categories": {
-     "UR": 3017,
-     "SC": 1161,
-     "ST": 577,
-     "OBC": 2069,
-     "EWS": 741
+     "UR": 78,
+     "SC": 33,
+     "ST": 8,
+     "OBC": 12,
+     "EWS": 13
     }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-15",
+   "total": 153,
+   "categories": {
+    "UR": 78,
+    "SC": 33,
+    "ST": 8,
+    "OBC": 12,
+    "EWS": 13
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "717e6ca670fd",
+   "title": "JKSSB Recruitment 2027",
+   "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
+   "page_url": "https://jkssb.nic.in",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
+   "type": "recruitment",
+   "first_seen": "2026-12-03T11:11:06+05:30",
+   "last_seen": "2026-12-03T11:11:06+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-02-17",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "12 of 2026)"
    },
    "verification": "official_file",
    "hidden": false,
    "details_from": "official",
    "verify_attempts": 1,
-   "opens": null,
-   "closes": null,
-   "education": [],
+   "opens": "2027-01-19",
+   "closes": "2027-02-17",
+   "education": [
+    "B.Tech/BE",
+    "Nursing",
+    "LLB/Law"
+   ],
    "categories_mentioned": [
     "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "tification No. 12 of 2026",
+   "verified_via": "direct"
+  },
+  {
+   "id": "ff6a9073459e",
+   "title": "ASRB Technical Assistant Recruitment 2026",
+   "url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
+   "page_url": "https://asrb.gov.in",
+   "apply_url": null,
+   "org": "asrb.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-03T11:11:06+05:30",
+   "last_seen": "2026-12-03T11:11:06+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-17",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 30
+    },
+    "advt_no": "F. No. 2(2)/2025-Exam)",
+    "total": 1393
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-11-18",
+   "closes": "2026-12-17",
+   "education": [
+    "10th",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
     "OBC",
     "PwBD",
     "SC",
