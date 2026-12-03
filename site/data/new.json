@@ -1,31 +1,31 @@
 {
- "updated_at": "2026-12-03T10:10:40+05:30",
+ "updated_at": "2026-12-03T10:40:48+05:30",
  "jobs": [
   {
-   "id": "e4226b638c2f",
-   "title": "UPSC CDS 1 Notification 2027 - Apply Online for 451 Posts | Last Date 22-12-2026",
-   "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F43324bd6-9e30-5741-d75e-f451129d6397&response_type=code&scope=openid",
-   "page_url": "https://upsconline.nic.in",
-   "apply_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F43324bd6-9e30-5741-d75e-f451129d6397&response_type=code&scope=openid",
-   "org": "UPSC",
-   "source_id": "upsc",
-   "sector": "Central",
+   "id": "2fb2cba51c21",
+   "title": "IBPS CRP PO/ MT 16th Interview Letter 2026",
+   "url": "https://www.ibps.in/wp-content/uploads/ANNEXURE-I_updated_25.08.2026.pdf",
+   "page_url": "https://ibpsreg.ibps.in/crppoxvijun26/intcla_nove26/login.php?appid=df2c4d47a33e8a7ef438c4057fe33cc1",
+   "apply_url": "https://ibpsreg.ibps.in/crppoxvijun26/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-03T10:10:40+05:30",
-   "last_seen": "2026-12-03T10:10:40+05:30",
+   "first_seen": "2026-12-03T10:40:48+05:30",
+   "last_seen": "2026-12-03T10:40:48+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-22",
+   "posted": "2026-08-25",
    "reported_by": [
-    "IndGovtJobs"
+    "SarkariExam"
    ],
    "reported": {
-    "closes": "2026-12-22",
+    "opens": "2026-07-01",
+    "closes": "2026-07-26",
     "education": [
-     "12th",
      "Graduate",
      "B.Tech/BE"
     ],
@@ -36,35 +36,34 @@
      "ST"
     ],
     "age": {
-     "min": 19,
-     "max": 25
+     "max": 30
     },
-    "advt_no": "tification",
-    "total": 451
+    "total": 7565,
+    "categories": {
+     "UR": 3017,
+     "SC": 1161,
+     "ST": 577,
+     "OBC": 2069,
+     "EWS": 741
+    }
    },
-   "verification": "official_link",
+   "verification": "official_file",
    "hidden": false,
-   "education": [
-    "12th",
-    "Graduate",
-    "B.Tech/BE"
-   ],
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [],
    "categories_mentioned": [
     "EWS",
     "OBC",
+    "PwBD",
     "SC",
     "ST"
    ],
-   "age": {
-    "min": 19,
-    "max": 25
-   },
-   "advt_no": "tification",
-   "opens": null,
-   "closes": "2026-12-22",
-   "total": 451,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
