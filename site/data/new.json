@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-03T15:43:03+05:30",
- "jobs": []
+ "updated_at": "2026-12-03T16:13:14+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-03T16:13:14+05:30",
+   "baseline": false,
+   "id": "435b79596efd",
+   "title": "पदनाम-वाहन चालक(DRIVER)/प्रवर्तन चालक)Advt-75) की अभ्यर्थन निरस्तीकरण की सूची हेतु क्लिक करें",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/2026120332585193.pdf",
+   "page_url": "https://sssc.uk.gov.in/",
+   "org": "UKSSSC",
+   "source_id": "uksssc",
+   "sector": "State SSB",
+   "state": "Uttarakhand",
+   "type": "recruitment",
+   "last_seen": "2026-12-03T16:13:14+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
