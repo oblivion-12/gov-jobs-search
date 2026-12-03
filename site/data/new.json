@@ -1,4 +1,122 @@
 {
- "updated_at": "2026-12-04T01:26:58+05:30",
- "jobs": []
+ "updated_at": "2026-12-04T01:57:22+05:30",
+ "jobs": [
+  {
+   "id": "d0bd41c4715a",
+   "title": "Reserve Bank of India RBI Officers Grade A Recruitment 2026 Apply Online for 40 Post",
+   "url": "https://opportunities.rbi.org.in/scripts/vacancies.aspx",
+   "page_url": "https://rbi.org.in/",
+   "apply_url": "https://opportunities.rbi.org.in/scripts/vacancies.aspx",
+   "org": "Reserve Bank of India",
+   "source_id": "rbi",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-04T01:57:22+05:30",
+   "last_seen": "2026-12-04T01:57:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-24",
+    "education": [
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 32
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "archive"
+  },
+  {
+   "id": "b9c0296904d7",
+   "title": "DSHM Medical Officer, Pharmacist & MPHW Recruitment 2026: Apply Online Form for 800 Post",
+   "url": "https://dshm.delhi.gov.in/PDF/052026_PMABHIM.pdf",
+   "page_url": "https://dshm.delhi.gov.in/default.aspx",
+   "apply_url": "https://dshm.delhi.gov.in/mis/(S(texyzl0kwumx2v51molyjcm2))/VaccinationSite/RegistrationForm.aspx",
+   "org": "dshm.delhi.gov.in",
+   "source_id": "portal",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "first_seen": "2026-12-04T01:57:22+05:30",
+   "last_seen": "2026-12-04T01:57:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-02",
+    "closes": "2026-12-16",
+    "education": [
+     "12th",
+     "Diploma",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 45
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 45
+   },
+   "advt_no": null,
+   "opens": "2026-12-02",
+   "closes": "2026-12-16",
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
