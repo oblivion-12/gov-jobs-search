@@ -1,4 +1,80 @@
 {
- "updated_at": "2026-12-03T09:10:13+05:30",
- "jobs": []
+ "updated_at": "2026-12-03T09:40:23+05:30",
+ "jobs": [
+  {
+   "id": "efd961b0090b",
+   "title": "12th Pass Govt Jobs 2026: 25786 Vacancies – Apply Online",
+   "url": "https://www.echs.gov.in/assets/advertisement/ADVT1.pdf",
+   "page_url": "https://www.oil-india.com/download-advertisement-document?detail=NlVTeg==",
+   "apply_url": null,
+   "org": "echs.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-03T09:40:23+05:30",
+   "last_seen": "2026-12-03T09:40:23+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-22",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 25786
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-22",
+   "total": 25786,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
