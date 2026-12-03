@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-03T16:43:27+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-03T16:43:27+05:30",
-   "baseline": false,
-   "id": "451ff9878d89",
-   "title": "Click here to view Normalised Marks and Merit Index for the post of JE (TMC)",
-   "url": "https://rrc-wr.com/Home/GDCE2021JEMarks",
-   "page_url": "https://www.rrc-wr.com/",
-   "org": "RRC Western Railway",
-   "source_id": "rrcwr",
-   "sector": "Railway",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-03T16:43:27+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2021-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-03T17:13:42+05:30",
+ "jobs": []
 }
