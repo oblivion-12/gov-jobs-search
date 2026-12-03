@@ -1,19 +1,138 @@
 {
- "updated_at": "2026-12-03T11:11:06+05:30",
+ "updated_at": "2026-12-03T11:41:17+05:30",
  "jobs": [
   {
-   "id": "52345c733b27",
-   "title": "NHM South 24 Parganas Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s363dc7ed1010d3c3b8269faf0ba7491d4/uploads/2026/12/17962106656549.pdf",
-   "page_url": "https://www.wbhealth.gov.in",
+   "id": "04d9cea7b2ab",
+   "title": "CCUHM Specialist & NTEP Staff Recruitment 2026",
+   "url": "https://chennaicorporation.gov.in/gcc/pdf/Application_NTEP.pdf",
+   "page_url": "https://www.chennaicorporation.gov.in",
    "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
+   "org": "chennaicorporation.gov.in",
    "source_id": "portal",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-03T11:41:17+05:30",
+   "last_seen": "2026-12-03T11:41:17+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-15",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "total": 2500
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-15",
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
+  },
+  {
+   "id": "b064842c41e7",
+   "title": "TNRD Village Panchayat Secretary Recruitment 2026",
+   "url": "https://tnrd.tn.gov.in/pdf/Panchayat_Secretary_Notice_English.pdf",
+   "page_url": "https://tnrd.tn.gov.in",
+   "apply_url": null,
+   "org": "tnrd.tn.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Tamil Nadu",
+   "type": "recruitment",
+   "first_seen": "2026-12-03T11:41:17+05:30",
+   "last_seen": "2026-12-03T11:41:17+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-18",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "total": 2500
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-18",
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "total": 2060,
+   "verified_via": "direct"
+  },
+  {
+   "id": "f259c106bdc3",
+   "title": "ESIC Chennai Senior Resident Recruitment 2026 – Walk-in for 58 Posts",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_process_of_Senior_Residents_1796031598.pdf",
+   "page_url": "https://esic.gov.in",
+   "apply_url": null,
+   "org": "ESIC",
+   "source_id": "esic",
    "sector": "Medical",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-03T11:11:06+05:30",
-   "last_seen": "2026-12-03T11:11:06+05:30",
+   "first_seen": "2026-12-03T11:41:17+05:30",
+   "last_seen": "2026-12-03T11:41:17+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -23,164 +142,13 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-15",
+    "closes": "2026-12-22",
     "education": [
-     "Diploma",
      "Graduate",
      "B.Tech/BE",
      "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 21,
-     "max": 40
-    },
-    "total": 153,
-    "categories": {
-     "UR": 78,
-     "SC": 33,
-     "ST": 8,
-     "OBC": 12,
-     "EWS": 13
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Pharmacy",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 21,
-    "max": 40
-   },
-   "advt_no": null,
-   "opens": null,
-   "closes": "2026-12-15",
-   "total": 153,
-   "categories": {
-    "UR": 78,
-    "SC": 33,
-    "ST": 8,
-    "OBC": 12,
-    "EWS": 13
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "717e6ca670fd",
-   "title": "JKSSB Recruitment 2027",
-   "url": "https://jkssb.nic.in/Pdf/ADVT_12OF2026_02122026.pdf",
-   "page_url": "https://jkssb.nic.in",
-   "apply_url": null,
-   "org": "JKSSB",
-   "source_id": "jkssb",
-   "sector": "State SSB",
-   "state": "Jammu & Kashmir",
-   "type": "recruitment",
-   "first_seen": "2026-12-03T11:11:06+05:30",
-   "last_seen": "2026-12-03T11:11:06+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2027-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-02-17",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Nursing",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "12 of 2026)"
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2027-01-19",
-   "closes": "2027-02-17",
-   "education": [
-    "B.Tech/BE",
-    "Nursing",
-    "LLB/Law"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "tification No. 12 of 2026",
-   "verified_via": "direct"
-  },
-  {
-   "id": "ff6a9073459e",
-   "title": "ASRB Technical Assistant Recruitment 2026",
-   "url": "https://asrb.gov.in/UserDocs/__/__6dc859e6-6651-4187-b328-648e46bb5986_Notification%20of%20Centralized%20Examination2026%20for%20the%20posts%20of%20T3%20%20T4%20in%20ICAR.pdf",
-   "page_url": "https://asrb.gov.in",
-   "apply_url": null,
-   "org": "asrb.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-03T11:11:06+05:30",
-   "last_seen": "2026-12-03T11:11:06+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-17",
-    "education": [
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE"
+     "Post Graduate",
+     "PhD"
     ],
     "categories_mentioned": [
      "EWS",
@@ -191,29 +159,169 @@
      "ST"
     ],
     "age": {
-     "min": 21,
-     "max": 30
+     "max": 45
     },
-    "advt_no": "F. No. 2(2)/2025-Exam)",
-    "total": 1393
+    "total": 66,
+    "categories": {
+     "UR": 9,
+     "SC": 10,
+     "ST": 21,
+     "OBC": 7,
+     "EWS": 11
+    }
    },
-   "verification": "official_file",
+   "verification": "official_link",
    "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-11-18",
-   "closes": "2026-12-17",
    "education": [
-    "10th",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical"
+    "MBBS/Medical",
+    "Post Graduate",
+    "PhD"
    ],
    "categories_mentioned": [
     "EWS",
     "ExSM",
     "OBC",
     "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 45
+   },
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-22",
+   "total": 66,
+   "categories": {
+    "UR": 9,
+    "SC": 10,
+    "ST": 21,
+    "OBC": 7,
+    "EWS": 11
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "d97b0090ae22",
+   "title": "TNRD Krishnagiri Village Panchayat Secretary Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s37eacb532570ff6858afd2723755ff790/uploads/2026/12/17961017748652.pdf",
+   "page_url": "https://www.tnrd.tn.gov.in",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-03T11:41:17+05:30",
+   "last_seen": "2026-12-03T11:41:17+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-18",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "B.Ed/Teaching"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 35
+    },
+    "advt_no": "24817/2025/N3)",
+    "total": 2500
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
+  },
+  {
+   "id": "4bd666dad27f",
+   "title": "Kerala PSC Recruitment 2026",
+   "url": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026",
+   "page_url": "https://www.keralapsc.gov.in",
+   "apply_url": "https://thulasi.psc.kerala.gov.in/thulasi/",
+   "org": "Kerala PSC",
+   "source_id": "keralapsc",
+   "sector": "State PSC",
+   "state": "Kerala",
+   "type": "recruitment",
+   "first_seen": "2026-12-03T11:41:17+05:30",
+   "last_seen": "2026-12-03T11:41:17+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-30",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 22,
+     "max": 49
+    },
+    "advt_no": "193/2026 to 220/2026)",
+    "total": 2500
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-30",
+   "education": [
+    "Pharmacy"
+   ],
+   "categories_mentioned": [
+    "OBC",
     "SC",
     "ST"
    ],
