@@ -1,78 +1,68 @@
 {
- "updated_at": "2026-12-03T09:40:23+05:30",
+ "updated_at": "2026-12-03T10:10:40+05:30",
  "jobs": [
   {
-   "id": "efd961b0090b",
-   "title": "12th Pass Govt Jobs 2026: 25786 Vacancies – Apply Online",
-   "url": "https://www.echs.gov.in/assets/advertisement/ADVT1.pdf",
-   "page_url": "https://www.oil-india.com/download-advertisement-document?detail=NlVTeg==",
-   "apply_url": null,
-   "org": "echs.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "id": "e4226b638c2f",
+   "title": "UPSC CDS 1 Notification 2027 - Apply Online for 451 Posts | Last Date 22-12-2026",
+   "url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F43324bd6-9e30-5741-d75e-f451129d6397&response_type=code&scope=openid",
+   "page_url": "https://upsconline.nic.in",
+   "apply_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F43324bd6-9e30-5741-d75e-f451129d6397&response_type=code&scope=openid",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-03T09:40:23+05:30",
-   "last_seen": "2026-12-03T09:40:23+05:30",
+   "first_seen": "2026-12-03T10:10:40+05:30",
+   "last_seen": "2026-12-03T10:10:40+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
+   "posted": "2026-12-22",
    "reported_by": [
-    "GovtJobGuru"
+    "IndGovtJobs"
    ],
    "reported": {
     "closes": "2026-12-22",
     "education": [
-     "8th",
-     "10th",
      "12th",
-     "ITI",
-     "Diploma",
      "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "B.Ed/Teaching",
-     "LLB/Law",
-     "CA/CMA/CS",
-     "Post Graduate",
-     "PhD"
+     "B.Tech/BE"
     ],
     "categories_mentioned": [
-     "SC"
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
     ],
-    "total": 25786
+    "age": {
+     "min": 19,
+     "max": 25
+    },
+    "advt_no": "tification",
+    "total": 451
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "8th",
-    "10th",
     "12th",
-    "ITI",
-    "Diploma",
     "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Pharmacy",
-    "B.Ed/Teaching",
-    "LLB/Law",
-    "CA/CMA/CS",
-    "Post Graduate",
-    "PhD"
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
-    "SC"
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
    ],
-   "age": {},
-   "advt_no": null,
+   "age": {
+    "min": 19,
+    "max": 25
+   },
+   "advt_no": "tification",
    "opens": null,
    "closes": "2026-12-22",
-   "total": 25786,
+   "total": 451,
    "details_from": "portal",
    "verify_attempts": 1
   }
