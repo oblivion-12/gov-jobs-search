@@ -1,154 +1,62 @@
 {
- "updated_at": "2026-12-04T10:00:48+05:30",
+ "updated_at": "2026-12-04T10:30:59+05:30",
  "jobs": [
   {
-   "id": "1d39d144c096",
-   "title": "RRB Isolated Category Recruitment 2026",
-   "url": "https://www.rrbapply.gov.in/assets/forms/CEN_09_2026_IsolatedCategory.pdf",
-   "page_url": "https://rrb.indianrailways.gov.in",
-   "apply_url": null,
-   "org": "Railway Recruitment Boards",
-   "source_id": "rrbcdg",
-   "sector": "Railway",
+   "id": "0ad0d1a6818a",
+   "title": "UPSC Various Post Recruitment 2026",
+   "url": "https://www.upsc.gov.in/sites/default/files/AdvtNo-13-2026-Engl-131126_0.pdf",
+   "page_url": "https://upsc.gov.in/",
+   "apply_url": "https://upsconline.nic.in/candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fcandidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2Fb4460e0d-4d99-5f22-99b7-a473b15d8ddd&response_type=code&scope=openid",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-04T10:00:48+05:30",
-   "last_seen": "2026-12-04T10:00:48+05:30",
+   "first_seen": "2026-12-04T10:30:59+05:30",
+   "last_seen": "2026-12-04T10:30:59+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
    "reported_by": [
-    "GovtJobGuru"
+    "SarkariExam"
    ],
    "reported": {
-    "opens": "2026-11-05",
+    "opens": "2026-11-14",
     "closes": "2026-12-04",
     "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "LLB/Law",
-     "Post Graduate"
+     "MBBS/Medical"
     ],
     "categories_mentioned": [
      "EWS",
-     "ExSM",
      "OBC",
-     "PwBD",
      "SC",
      "ST"
     ],
-    "age": {
-     "min": 18,
-     "max": 40
-    },
-    "advt_no": "CEN No. 09/2026)",
-    "total": 2060
+    "advt_no": "13/2026",
+    "total": 13
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "LLB/Law",
-    "Post Graduate"
+    "MBBS/Medical"
    ],
    "categories_mentioned": [
     "EWS",
-    "ExSM",
     "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 40
-   },
-   "advt_no": "CEN No. 09/2026)",
-   "opens": "2026-11-05",
-   "closes": "2026-12-04",
-   "total": 2060,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "bbc0ca767a27",
-   "title": "APSRTC ITI Apprentice Recruitment 2026",
-   "url": "https://apsrtc.ap.gov.in/Tenders/APP.%20REGISTRATION%20&%20APPLYING191226.pdf",
-   "page_url": "https://apsrtc.ap.gov.in",
-   "apply_url": null,
-   "org": "apsrtc.ap.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Andhra Pradesh",
-   "type": "recruitment",
-   "first_seen": "2026-12-04T10:00:48+05:30",
-   "last_seen": "2026-12-04T10:00:48+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-05",
-    "closes": "2026-12-19",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "P1/20(01)/2026-ZSTC-VJA)",
-    "total": 2060
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing"
-   ],
-   "categories_mentioned": [
-    "ExSM",
     "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "P1/20(01)/2026-ZSTC-VJA)",
-   "opens": "2026-12-05",
-   "closes": "2026-12-19",
-   "total": 2060,
+   "advt_no": "13/2026",
+   "opens": "2026-11-14",
+   "closes": "2026-12-04",
+   "total": 13,
    "details_from": "portal",
    "verify_attempts": 1
   }
