@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-04T11:01:13+05:30",
- "jobs": []
+ "updated_at": "2026-12-04T11:31:21+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-04T11:31:21+05:30",
+   "baseline": false,
+   "id": "2d29f8a7dc1f",
+   "title": "Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026 in Reserve Bank of India (RBI)",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
+   "page_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "org": "Reserve Bank of India",
+   "source_id": "rbi",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-04T11:31:21+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
