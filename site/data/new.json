@@ -1,101 +1,29 @@
 {
- "updated_at": "2026-12-04T12:01:32+05:30",
+ "updated_at": "2026-12-04T12:31:44+05:30",
  "jobs": [
   {
-   "id": "f6aa13c7393a",
-   "title": "RBI Grade A Recruitment 2026",
-   "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
-   "page_url": "https://www.rbi.org.in",
-   "apply_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
-   "org": "Reserve Bank of India",
-   "source_id": "rbi",
-   "sector": "Bank",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-04T12:01:32+05:30",
-   "last_seen": "2026-12-04T12:01:32+05:30",
+   "first_seen": "2026-12-04T12:31:44+05:30",
    "baseline": false,
+   "id": "03b16cf1b95e",
+   "title": "प्रसूति एवं स्त्री रोग विभाग, एम्स में पद (प्रोजेक्ट रिसर्च साइंटिस्ट-I, मेडिकल) हेतु आवेदन आमंत्रित किए जाते है Applications are invited for post (Project Research Scientist-I, Medical) at Dept. of Obstetrics & Gynecology, AIIMS (Project Code I-2039)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25291",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-04T12:31:44+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-24",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 21,
-     "max": 28
-    },
-    "advt_no": "RBISB/DA/03/2026-27)",
-    "total": 2060,
-    "categories": {
-     "UR": 17,
-     "SC": 6,
-     "ST": 3,
-     "OBC": 10,
-     "EWS": 4
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 21,
-    "max": 28
-   },
-   "advt_no": "RBISB/DA/03/2026-27)",
-   "opens": "2026-12-04",
-   "closes": "2026-12-24",
-   "total": 2060,
-   "categories": {
-    "UR": 17,
-    "SC": 6,
-    "ST": 3,
-    "OBC": 10,
-    "EWS": 4
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
+   "posted": "2026-12-17",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
