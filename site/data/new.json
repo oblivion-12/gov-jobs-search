@@ -1,4 +1,73 @@
 {
- "updated_at": "2026-12-04T20:23:49+05:30",
- "jobs": []
+ "updated_at": "2026-12-04T20:54:02+05:30",
+ "jobs": [
+  {
+   "id": "565232c18f7a",
+   "title": "TNPSC CTSE Non Interview II Notification 2026",
+   "url": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+   "page_url": "https://tnpsc.gov.in/",
+   "apply_url": null,
+   "org": "TNPSC",
+   "source_id": "tnpsc",
+   "sector": "State PSC",
+   "state": "Tamil Nadu",
+   "type": "recruitment",
+   "first_seen": "2026-12-04T20:54:02+05:30",
+   "last_seen": "2026-12-04T20:54:02+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-08",
+    "closes": "2027-01-06",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC"
+    ],
+    "age": {
+     "max": 60
+    },
+    "advt_no": "14/2026)"
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-08",
+   "closes": "2027-01-06",
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "750",
+   "verified_via": "direct"
+  }
+ ]
 }
