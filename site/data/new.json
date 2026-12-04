@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-04T13:32:08+05:30",
+ "updated_at": "2026-12-04T14:02:22+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-04T13:32:08+05:30",
+   "first_seen": "2026-12-04T14:02:22+05:30",
    "baseline": false,
-   "id": "8ad4c326765a",
-   "title": "ENGAGEMENT OF JUNIOR CONSULTANTS IN INDIAN AVIATION ACADEMY (IAA) ON CONTRACT BASIS - ADVT. NO. 01/2026/IAA/JC 5 04-12-2026 Updated On 04-12-2026 Registration Link -- 04-12-2026",
-   "url": "https://www.aai.aero/en/recruitment/release/768296",
-   "page_url": "https://www.aai.aero/en/careers/recruitment",
-   "org": "Airports Authority of India",
-   "source_id": "aai",
-   "sector": "PSU",
+   "id": "0bad7c2f2891",
+   "title": "Vacancy Notice No. 46/2026 for the post of AGM (Security) at Ambala, DFCCIL on deputation basis.",
+   "url": "https://dfccil.com/upload/VN_46_2026_041226_E3HW.pdf",
+   "page_url": "https://dfccil.com/",
+   "org": "DFCCIL",
+   "source_id": "dfccil",
+   "sector": "Railway",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-04T13:32:08+05:30",
+   "last_seen": "2026-12-04T14:02:22+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
@@ -26,28 +26,70 @@
    "advt_no": null
   },
   {
-   "first_seen": "2026-12-04T13:32:08+05:30",
-   "baseline": false,
-   "id": "12d24eb309d0",
-   "title": "LATEST NOTICE: उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन ।",
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1- Application Form Vigyapti Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+   "id": "f743abf25976",
+   "title": "UP Police SI Recruitment 2026 Notification Out for 1668 Posts",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
    "page_url": "https://uppbpb.gov.in/",
+   "apply_url": null,
    "org": "UP Police Recruitment Board",
    "source_id": "upprpb",
    "sector": "Police/CAPF",
    "state": "Uttar Pradesh",
    "type": "recruitment",
-   "last_seen": "2026-12-04T13:32:08+05:30",
+   "first_seen": "2026-12-04T14:02:22+05:30",
+   "last_seen": "2026-12-04T14:02:22+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-12-04",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "reported_by": [
+    "FreeJobAlert",
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-12-05",
+    "closes": "2027-01-04",
+    "education": [
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 28
+    },
+    "total": 1668
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 28
+   },
+   "advt_no": null,
+   "opens": "2026-12-05",
+   "closes": "2027-01-04",
+   "total": 1668,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
