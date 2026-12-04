@@ -1,29 +1,101 @@
 {
- "updated_at": "2026-12-04T11:31:21+05:30",
+ "updated_at": "2026-12-04T12:01:32+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-04T11:31:21+05:30",
-   "baseline": false,
-   "id": "2d29f8a7dc1f",
-   "title": "Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026 in Reserve Bank of India (RBI)",
-   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5241",
-   "page_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "id": "f6aa13c7393a",
+   "title": "RBI Grade A Recruitment 2026",
+   "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
+   "page_url": "https://www.rbi.org.in",
+   "apply_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
    "org": "Reserve Bank of India",
    "source_id": "rbi",
    "sector": "Bank",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-04T11:31:21+05:30",
+   "first_seen": "2026-12-04T12:01:32+05:30",
+   "last_seen": "2026-12-04T12:01:32+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-24",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 28
+    },
+    "advt_no": "RBISB/DA/03/2026-27)",
+    "total": 2060,
+    "categories": {
+     "UR": 17,
+     "SC": 6,
+     "ST": 3,
+     "OBC": 10,
+     "EWS": 4
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 28
+   },
+   "advt_no": "RBISB/DA/03/2026-27)",
+   "opens": "2026-12-04",
+   "closes": "2026-12-24",
+   "total": 2060,
+   "categories": {
+    "UR": 17,
+    "SC": 6,
+    "ST": 3,
+    "OBC": 10,
+    "EWS": 4
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
