@@ -1,53 +1,70 @@
 {
- "updated_at": "2026-12-04T16:52:36+05:30",
+ "updated_at": "2026-12-04T17:22:39+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-04T16:52:36+05:30",
-   "baseline": false,
-   "id": "5deea5bb43ef",
-   "title": "उत्तराखण्ड के विभिन्न विभागों के पदनाम-वैयत्तिक सहायक(Advt-81)से सम्बंधित संशोधन हेतु क्लिक करें",
-   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204964131684.pdf",
-   "page_url": "https://sssc.uk.gov.in/",
-   "org": "UKSSSC",
-   "source_id": "uksssc",
-   "sector": "State SSB",
-   "state": "Uttarakhand",
+   "id": "91ada8bf7e8f",
+   "title": "UP Unnao ECCE Educator Recruitment 2026",
+   "url": "https://sewayojan.up.nic.in/IEP/Login.aspx?jobidvar=cXYuK9S6+pyOLuYJPHZORQ==",
+   "page_url": "https://sewayojan.up.nic.in/",
+   "apply_url": "https://sewayojan.up.nic.in/IEP/Login.aspx?jobidvar=cXYuK9S6+pyOLuYJPHZORQ==",
+   "org": "sewayojan.up.nic.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Uttar Pradesh",
    "type": "recruitment",
-   "last_seen": "2026-12-04T16:52:36+05:30",
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-04T16:52:36+05:30",
+   "first_seen": "2026-12-04T17:22:39+05:30",
+   "last_seen": "2026-12-04T17:22:39+05:30",
    "baseline": false,
-   "id": "8f3e949690ef",
-   "title": "उत्तराखण्ड के विभिन्न विभागों के अंतर्गत वर्दीधारी सिपाही के विज्ञापन में आयु(पदनाम-वन आरक्षी/स्पेशल टाइगर गॉर्डस)से सम्बंधित संशोधन हेतु क्लिक करें",
-   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf",
-   "page_url": "https://sssc.uk.gov.in/",
-   "org": "UKSSSC",
-   "source_id": "uksssc",
-   "sector": "State SSB",
-   "state": "Uttarakhand",
-   "type": "recruitment",
-   "last_seen": "2026-12-04T16:52:36+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-11-30",
+    "closes": "2026-12-08",
+    "education": [
+     "Diploma",
+     "B.Tech/BE",
+     "Nursing",
+     "B.Ed/Teaching"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "total": 160
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "B.Tech/BE",
+    "Nursing",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": "2026-11-30",
+   "closes": "2026-12-08",
+   "total": 160,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
