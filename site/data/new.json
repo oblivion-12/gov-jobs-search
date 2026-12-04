@@ -1,4 +1,235 @@
 {
- "updated_at": "2026-12-04T15:21:47+05:30",
- "jobs": []
+ "updated_at": "2026-12-04T15:51:59+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-04T15:51:59+05:30",
+   "baseline": false,
+   "id": "4b94a8d607dd",
+   "title": "एम्स नई दिल्ली में आईसीएमआर वित्त पोषित परियोजना में अनुबंधात्मक पद (प्रोजेक्ट रिसर्च सांइटिस्ट-I , गैर चिकित्सा) हेतु आवेदन आमंत्रित किए जाते है/Applications are invited for contractual post (Project Research Scientist-I, Non Medical) in Dept. of Neurology, AIIMS (Project Code - I-2026)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25292",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-04T15:51:59+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-21",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "4a4e55c1aaf0",
+   "title": "J&K Bank Apprentice Recruitment 2026 PDF OUT",
+   "url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+   "page_url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+   "apply_url": "https://www.apprenticeshipindia.gov.in/candidate-login",
+   "org": "Apprenticeship India",
+   "source_id": "apprentice",
+   "sector": "Central",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-04T15:51:59+05:30",
+   "last_seen": "2026-12-04T15:51:59+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-07",
+    "closes": "2026-12-26",
+    "education": [
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 20,
+     "max": 28
+    },
+    "total": 614
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 20,
+    "max": 28
+   },
+   "advt_no": null,
+   "opens": "2026-12-07",
+   "closes": "2026-12-26",
+   "total": 614,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "8d31bc04a499",
+   "title": "CRPF ASI Stenographer and Head Constable Ministerial Recruitment 2026",
+   "url": "https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf",
+   "page_url": "https://crpf.mha.gov.in/",
+   "apply_url": null,
+   "org": "CRPF",
+   "source_id": "crpf",
+   "sector": "Police/CAPF",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-04T15:51:59+05:30",
+   "last_seen": "2026-12-04T15:51:59+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-07",
+    "closes": "2027-01-07",
+    "education": [
+     "12th",
+     "Diploma",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 25
+    },
+    "total": 30
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 25
+   },
+   "advt_no": null,
+   "opens": "2026-12-07",
+   "closes": "2027-01-07",
+   "total": 30,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "f83f76a4955a",
+   "title": "IOCL Panipat Refinery Apprentice Recruitment 2026",
+   "url": "https://iocl.com/admin/img/Apprenticeships/Files/c69ecbd244a54f77af469dd89ac12bcd.pdf",
+   "page_url": "https://www.iocl.com/",
+   "apply_url": null,
+   "org": "Indian Oil (IOCL)",
+   "source_id": "iocl",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-04T15:51:59+05:30",
+   "last_seen": "2026-12-04T15:51:59+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-20",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 24
+    },
+    "total": 324
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-20",
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 24
+   },
+   "advt_no": "PR/P/Apprentice 61 (2026-27)",
+   "verified_via": "direct"
+  }
+ ]
 }
