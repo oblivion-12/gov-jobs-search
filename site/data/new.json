@@ -1,29 +1,113 @@
 {
- "updated_at": "2026-12-05T12:16:15+05:30",
+ "updated_at": "2026-12-05T12:46:26+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-05T12:16:15+05:30",
-   "baseline": false,
-   "id": "13fd51b677bf",
-   "title": "आईसीएमआर वित्त पोषित परियोजना मे संविदात्मक/अस्थायी पदो हेतु आवेदन आमंत्रित किए जाते है. न्यूरोलॉजी विभाग, एम्स/Applications are invited for temporary/contractual posts in ICMR funded project at Dept. of Neurology, AIIMS (Project Code - I-1812)",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25303",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
-   "state": "Delhi",
+   "id": "f132fe98528d",
+   "title": "Bihar Vidhan Sabha Junior Secretariat Assistant JSA Recruitment 2026",
+   "url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-01-2026%20(Junior%20Secretariat%20Assistant).pdf",
+   "page_url": "https://vidhansabha.bihar.gov.in/",
+   "apply_url": null,
+   "org": "vidhansabha.bihar.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Bihar",
    "type": "recruitment",
-   "last_seen": "2026-12-05T12:16:15+05:30",
+   "first_seen": "2026-12-05T12:46:26+05:30",
+   "last_seen": "2026-12-05T12:46:26+05:30",
+   "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-19",
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-11-07",
+    "closes": "2026-12-06",
+    "education": [
+     "12th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 37
+    },
+    "advt_no": "01/2026",
+    "total": 115
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
    "opens": null,
    "closes": null,
-   "education": [],
+   "education": [
+    "MBBS/Medical"
+   ],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": null
+   "advt_no": null,
+   "verified_via": "direct"
+  },
+  {
+   "id": "41727cccfb42",
+   "title": "Bihar Vidhan Sabha Office Attendant Recruitment 2026",
+   "url": "https://vidhansabha.bihar.gov.in/pdf/recruitment/2026/Advertisment/Advertisemnt%20No-02-2026%20(Office%20Attendent).pdf",
+   "page_url": "https://vidhansabha.bihar.gov.in/",
+   "apply_url": null,
+   "org": "vidhansabha.bihar.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Bihar",
+   "type": "recruitment",
+   "first_seen": "2026-12-05T12:46:26+05:30",
+   "last_seen": "2026-12-05T12:46:26+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-11-07",
+    "closes": "2026-12-06",
+    "education": [
+     "10th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 37
+    },
+    "advt_no": "02/2026",
+    "total": 5
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
