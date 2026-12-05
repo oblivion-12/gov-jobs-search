@@ -1,4 +1,79 @@
 {
- "updated_at": "2026-12-05T18:20:50+05:30",
- "jobs": []
+ "updated_at": "2026-12-05T18:51:02+05:30",
+ "jobs": [
+  {
+   "id": "75bff42b4418",
+   "title": "Heavy Water Board Recruitment 2027 - Apply Online for 15 Nurse & Scientific Officer Posts | Last Date 06-01-2027",
+   "url": "https://recruit.barc.gov.in/barcrecruit/",
+   "page_url": "https://hwb.gov.in/",
+   "apply_url": "https://recruit.barc.gov.in/barcrecruit/",
+   "org": "BARC",
+   "source_id": "barc",
+   "sector": "Research",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-05T18:51:02+05:30",
+   "last_seen": "2026-12-05T18:51:02+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-06",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-12-07",
+    "closes": "2027-01-06",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "B.Ed/Teaching"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 30
+    },
+    "advt_no": "tification",
+    "total": 15
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 30
+   },
+   "advt_no": "tification",
+   "opens": "2026-12-07",
+   "closes": "2027-01-06",
+   "total": 15,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
