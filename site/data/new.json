@@ -1,19 +1,43 @@
 {
- "updated_at": "2026-12-05T10:15:33+05:30",
+ "updated_at": "2026-12-05T10:45:44+05:30",
  "jobs": [
   {
-   "id": "3bd5a54b5ccc",
-   "title": "TNRD Thiruvarur Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3e46de7e1bcaaced9a54f1e9d0d2f800d/uploads/2026/12/17962843513009.pdf",
-   "page_url": "https://www.tnrd.tn.gov.in",
-   "apply_url": "https://www.tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
+   "first_seen": "2026-12-05T10:45:44+05:30",
+   "baseline": false,
+   "id": "22c6ba24bbf9",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (जैव प्रौद्योगिकी) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026120517.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-05T10:45:44+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "f99ca028fed7",
+   "title": "Collectorate Khagaria PDS Dealer Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3d61e4bbd6393c9111e6526ea173a7c8b/uploads/2026/12/17963850238259.pdf",
+   "page_url": "https://khagaria.nic.in",
+   "apply_url": null,
    "org": "cdn.s3waas.gov.in",
    "source_id": "portal",
    "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-05T10:15:33+05:30",
-   "last_seen": "2026-12-05T10:15:33+05:30",
+   "first_seen": "2026-12-05T10:45:44+05:30",
+   "last_seen": "2026-12-05T10:45:44+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
@@ -23,25 +47,26 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-18",
+    "closes": "2026-12-25",
     "education": [
-     "8th",
      "10th",
+     "12th",
+     "ITI",
+     "Diploma",
      "Graduate",
-     "B.Tech/BE"
+     "B.Tech/BE",
+     "CA/CMA/CS",
+     "Post Graduate"
     ],
     "categories_mentioned": [
-     "ExSM",
+     "EWS",
+     "OBC",
      "PwBD",
      "SC",
      "ST"
     ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "total": 55
+    "advt_no": "02/2026)",
+    "total": 2500
    },
    "verification": "official_file",
    "hidden": false,
@@ -50,103 +75,12 @@
    "opens": null,
    "closes": null,
    "education": [],
-   "categories_mentioned": [],
+   "categories_mentioned": [
+    "ST"
+   ],
    "age": {},
    "advt_no": null,
    "verified_via": "direct"
-  },
-  {
-   "id": "cfc714c52019",
-   "title": "NLC Nurse & Paramedics Recruitment 2026-27",
-   "url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99399",
-   "page_url": "https://www.nlcindia.in",
-   "apply_url": "https://www.nlcindia.in/website/en/careers/jobs/currentopenings.html",
-   "org": "NLC India",
-   "source_id": "nlc",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-05T10:15:33+05:30",
-   "last_seen": "2026-12-05T10:15:33+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-01-04",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Nursing",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "max": 57
-    },
-    "advt_no": "09/2026)",
-    "total": 2500,
-    "categories": {
-     "UR": 35,
-     "SC": 8,
-     "OBC": 10,
-     "EWS": 3,
-     "PwBD": 4
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Nursing",
-    "CA/CMA/CS",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 57
-   },
-   "advt_no": "09/2026)",
-   "opens": null,
-   "closes": "2027-01-04",
-   "total": 2500,
-   "categories": {
-    "UR": 35,
-    "SC": 8,
-    "OBC": 10,
-    "EWS": 3,
-    "PwBD": 4
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
   }
  ]
 }
