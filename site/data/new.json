@@ -1,4 +1,64 @@
 {
- "updated_at": "2026-12-05T08:45:05+05:30",
- "jobs": []
+ "updated_at": "2026-12-05T09:15:19+05:30",
+ "jobs": [
+  {
+   "id": "52123811a996",
+   "title": "Bank Jobs 2026: 1372 Vacancies – Apply Online",
+   "url": "https://www.gicre.in/images/2026/Detailed_Advertisement_-_Appointment_of_AA_-English_2026.pdf",
+   "page_url": "https://www.canarabank.bank.in/documents/d/guest/application-for-engaging-doctor-for-dispensary-at-canara-bank-ho-annex-ngv-koramangala",
+   "apply_url": null,
+   "org": "GIC Re",
+   "source_id": "gic",
+   "sector": "Insurance",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-05T09:15:19+05:30",
+   "last_seen": "2026-12-05T09:15:19+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-26",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 1372
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-02",
+   "closes": "2026-12-16",
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "total": 1372,
+   "verified_via": "direct"
+  }
+ ]
 }
