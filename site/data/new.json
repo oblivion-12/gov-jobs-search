@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-05T09:15:19+05:30",
+ "updated_at": "2026-12-05T09:45:23+05:30",
  "jobs": [
   {
-   "id": "52123811a996",
-   "title": "Bank Jobs 2026: 1372 Vacancies – Apply Online",
-   "url": "https://www.gicre.in/images/2026/Detailed_Advertisement_-_Appointment_of_AA_-English_2026.pdf",
-   "page_url": "https://www.canarabank.bank.in/documents/d/guest/application-for-engaging-doctor-for-dispensary-at-canara-bank-ho-annex-ngv-koramangala",
+   "id": "3f4d8d1a61ab",
+   "title": "DHFWS Purulia Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17963009378009.pdf",
+   "page_url": "https://wbhealth.gov.in",
    "apply_url": null,
-   "org": "GIC Re",
-   "source_id": "gic",
-   "sector": "Insurance",
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-05T09:15:19+05:30",
-   "last_seen": "2026-12-05T09:15:19+05:30",
+   "first_seen": "2026-12-05T09:45:23+05:30",
+   "last_seen": "2026-12-05T09:45:23+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
@@ -23,41 +23,220 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-26",
+    "opens": "2026-12-08",
+    "closes": "2026-12-23",
     "education": [
      "8th",
      "10th",
      "12th",
+     "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
      "MBBS/Medical",
-     "B.Ed/Teaching",
-     "LLB/Law",
+     "Nursing",
      "CA/CMA/CS",
-     "Post Graduate",
-     "PhD"
+     "Post Graduate"
     ],
     "categories_mentioned": [
-     "SC"
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
     ],
-    "total": 1372
+    "advt_no": "CMOH/Samiti/1105)",
+    "total": 2500,
+    "categories": {
+     "UR": 22,
+     "SC": 16,
+     "ST": 1,
+     "OBC": 3,
+     "EWS": 10,
+     "PwBD": 2
+    }
    },
    "verification": "official_file",
    "hidden": false,
    "details_from": "official",
    "verify_attempts": 1,
-   "opens": "2026-12-02",
-   "closes": "2026-12-16",
+   "opens": null,
+   "closes": null,
    "education": [
-    "B.Tech/BE"
+    "10th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate"
    ],
    "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
     "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": null,
+   "categories": {
+    "UR": 8,
+    "SC": 14,
+    "ST": 1,
+    "OBC": 3,
+    "EWS": 8
+   },
+   "verified_via": "direct"
+  },
+  {
+   "id": "cf2362352587",
+   "title": "DMHO Vikarabad Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3d3d9446802a44259755d38e6d163e820/uploads/2026/12/17962082786478.pdf",
+   "page_url": "https://vikarabad.telangana.gov.in",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-05T09:45:23+05:30",
+   "last_seen": "2026-12-05T09:45:23+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-03",
+    "closes": "2026-12-10",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "PwBD",
+     "SC"
+    ],
+    "total": 2500
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "PwBD",
+    "SC"
    ],
    "age": {},
    "advt_no": null,
-   "total": 1372,
+   "opens": "2026-12-03",
+   "closes": "2026-12-10",
+   "total": 2500,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "5e19e7503301",
+   "title": "GMC Mahabubabad Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3a3f390d88e4c41f2747bfa2f1b5f87db/uploads/2026/12/17962813863527.pdf",
+   "page_url": "https://cdn.s3waas.gov.in/",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-05T09:45:23+05:30",
+   "last_seen": "2026-12-05T09:45:23+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-10",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 44
+    },
+    "advt_no": "II/2026)",
+    "total": 126
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2027-03-31",
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "B.Ed/Teaching",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 18
+   },
+   "advt_no": "II/2026",
    "verified_via": "direct"
   }
  ]
