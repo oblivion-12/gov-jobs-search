@@ -1,4 +1,73 @@
 {
- "updated_at": "2026-12-06T08:21:01+05:30",
- "jobs": []
+ "updated_at": "2026-12-06T08:51:21+05:30",
+ "jobs": [
+  {
+   "id": "6c2285370193",
+   "title": "NLC India Paramedical Various Post Recruitment 2026 : Apply Online for 56 Post",
+   "url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99406",
+   "page_url": "https://www.nlcindia.in/website/en/",
+   "apply_url": "https://web.nlcindia.in/rec092026/index.php",
+   "org": "NLC India",
+   "source_id": "nlc",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-06T08:51:21+05:30",
+   "last_seen": "2026-12-06T08:51:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-05",
+    "closes": "2027-01-04",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 30,
+     "max": 35
+    },
+    "advt_no": "tification Examination 2026"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 30,
+    "max": 35
+   },
+   "advt_no": "tification Examination 2026",
+   "opens": "2026-12-05",
+   "closes": "2027-01-04",
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
