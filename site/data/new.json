@@ -1,70 +1,67 @@
 {
- "updated_at": "2026-12-07T20:04:14+05:30",
+ "updated_at": "2026-12-07T20:16:19+05:30",
  "jobs": [
   {
-   "id": "71e18d7e57c3",
-   "title": "APSRTC ITI Apprentice Recruitment 2026",
-   "url": "https://apsrtc.ap.gov.in/Tenders/ITI%20Apprenti-NLR281226.pdf",
-   "page_url": "https://apsrtc.ap.gov.in",
-   "apply_url": null,
-   "org": "apsrtc.ap.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Andhra Pradesh",
+   "id": "7ea9a1663ab7",
+   "title": "WBPSC Livestock Development Assistant Recruitment 2026 - Apply Online for 270 Posts | Last Date 27-12-2026",
+   "url": "https://psc.wb.gov.in/index.jsp",
+   "page_url": "https://psc.wb.gov.in/",
+   "apply_url": "https://psc.wb.gov.in/index.jsp",
+   "org": "WBPSC",
+   "source_id": "wbpsc",
+   "sector": "State PSC",
+   "state": "West Bengal",
    "type": "recruitment",
-   "first_seen": "2026-12-07T20:04:14+05:30",
-   "last_seen": "2026-12-07T20:04:14+05:30",
+   "first_seen": "2026-12-07T20:16:19+05:30",
+   "last_seen": "2026-12-07T20:16:19+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
+   "posted": "2026-12-27",
    "reported_by": [
-    "GovtJobGuru"
+    "IndGovtJobs"
    ],
    "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-28",
+    "opens": "2026-12-07",
+    "closes": "2026-12-27",
     "education": [
+     "10th",
      "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Nursing",
-     "Post Graduate"
+     "B.Tech/BE"
     ],
     "categories_mentioned": [
-     "ExSM",
+     "EWS",
+     "OBC",
+     "PwBD",
      "SC",
      "ST"
     ],
-    "advt_no": "E1/20(1)/2026-ZSTC-NLR)",
-    "total": 2357
+    "age": {
+     "min": 18,
+     "max": 45
+    },
+    "advt_no": "tification",
+    "total": 270
    },
-   "verification": "official_link",
+   "verification": "official_file",
    "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-27",
    "education": [
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
     "B.Tech/BE",
-    "Nursing",
-    "Post Graduate"
+    "Pharmacy",
+    "LLB/Law"
    ],
    "categories_mentioned": [
-    "ExSM",
-    "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "E1/20(1)/2026-ZSTC-NLR)",
-   "opens": "2026-12-04",
-   "closes": "2026-12-28",
-   "total": 2357,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": "11/2023)",
+   "total": 270,
+   "verified_via": "archive"
   }
  ]
 }
