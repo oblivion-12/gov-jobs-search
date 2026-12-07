@@ -1,67 +1,148 @@
 {
- "updated_at": "2026-12-07T20:16:19+05:30",
+ "updated_at": "2026-12-07T20:46:26+05:30",
  "jobs": [
   {
-   "id": "7ea9a1663ab7",
-   "title": "WBPSC Livestock Development Assistant Recruitment 2026 - Apply Online for 270 Posts | Last Date 27-12-2026",
-   "url": "https://psc.wb.gov.in/index.jsp",
-   "page_url": "https://psc.wb.gov.in/",
-   "apply_url": "https://psc.wb.gov.in/index.jsp",
-   "org": "WBPSC",
-   "source_id": "wbpsc",
-   "sector": "State PSC",
-   "state": "West Bengal",
+   "id": "1483f2ae6247",
+   "title": "LNH Senior Resident Recruitment 2026 – Walk-in for 52 Posts",
+   "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wlnh_9.pdf",
+   "page_url": "https://health.delhi.gov.in",
+   "apply_url": null,
+   "org": "health.delhi.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Delhi",
    "type": "recruitment",
-   "first_seen": "2026-12-07T20:16:19+05:30",
-   "last_seen": "2026-12-07T20:16:19+05:30",
+   "first_seen": "2026-12-07T20:46:26+05:30",
+   "last_seen": "2026-12-07T20:46:26+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-27",
+   "posted": "2026-01-01",
    "reported_by": [
-    "IndGovtJobs"
+    "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-07",
-    "closes": "2026-12-27",
+    "closes": "2026-12-08",
     "education": [
-     "10th",
      "12th",
-     "B.Tech/BE"
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC"
+    ],
+    "total": 614
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-08",
+   "total": 614,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "2998e992c2c1",
+   "title": "ESIC Kolhapur Specialist & Senior Resident Recruitment 2026 – Walk-in for 22 Posts",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/WALK_IN_INTERVIEW_ON_16TH_DECEMBER_2026_FOR_THE_POST_OF_FULL_TIME_PART_TIME_CONTRACTUAL_SPECIALISTSAT_AND_CONTRACTUAL_SENIOR_RESIDENT_3_YEARS_1_YEAR_TENURE_ESIC_HOSPITAL_MAHARASHTRA_416003_1796617968.pdf",
+   "page_url": "https://esic.gov.in",
+   "apply_url": null,
+   "org": "ESIC",
+   "source_id": "esic",
+   "sector": "Medical",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-07T20:46:26+05:30",
+   "last_seen": "2026-12-07T20:46:26+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-16",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Post Graduate"
     ],
     "categories_mentioned": [
      "EWS",
+     "ExSM",
      "OBC",
      "PwBD",
      "SC",
      "ST"
     ],
-    "age": {
-     "min": 18,
-     "max": 45
-    },
-    "advt_no": "tification",
-    "total": 270
+    "advt_no": "Advertisement No 03/2026)",
+    "total": 58,
+    "categories": {
+     "UR": 16,
+     "SC": 1,
+     "ST": 1,
+     "OBC": 1,
+     "EWS": 3
+    }
    },
-   "verification": "official_file",
+   "verification": "official_link",
    "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": null,
-   "closes": "2026-12-27",
    "education": [
+    "Diploma",
+    "Graduate",
     "B.Tech/BE",
-    "Pharmacy",
-    "LLB/Law"
+    "MBBS/Medical",
+    "Post Graduate"
    ],
    "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "11/2023)",
-   "total": 270,
-   "verified_via": "archive"
+   "advt_no": "Advertisement No 03/2026)",
+   "opens": null,
+   "closes": "2026-12-16",
+   "total": 58,
+   "categories": {
+    "UR": 16,
+    "SC": 1,
+    "ST": 1,
+    "OBC": 1,
+    "EWS": 3
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
