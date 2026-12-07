@@ -1,4 +1,70 @@
 {
- "updated_at": "2026-12-07T19:34:06+05:30",
- "jobs": []
+ "updated_at": "2026-12-07T20:04:14+05:30",
+ "jobs": [
+  {
+   "id": "71e18d7e57c3",
+   "title": "APSRTC ITI Apprentice Recruitment 2026",
+   "url": "https://apsrtc.ap.gov.in/Tenders/ITI%20Apprenti-NLR281226.pdf",
+   "page_url": "https://apsrtc.ap.gov.in",
+   "apply_url": null,
+   "org": "apsrtc.ap.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Andhra Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-07T20:04:14+05:30",
+   "last_seen": "2026-12-07T20:04:14+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-28",
+    "education": [
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "E1/20(1)/2026-ZSTC-NLR)",
+    "total": 2357
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "E1/20(1)/2026-ZSTC-NLR)",
+   "opens": "2026-12-04",
+   "closes": "2026-12-28",
+   "total": 2357,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
