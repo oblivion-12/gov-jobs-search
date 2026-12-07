@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-07T23:47:35+05:30",
- "jobs": []
+ "updated_at": "2026-12-08T00:17:45+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-08T00:17:45+05:30",
+   "baseline": false,
+   "id": "06084aa33549",
+   "title": "Other Ongoing Recruitments View All",
+   "url": "https://www.ibps.in/recruitment/",
+   "page_url": "https://www.ibps.in/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-08T00:17:45+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-08T00:17:45+05:30",
+   "baseline": false,
+   "id": "af2394a55650",
+   "title": "Personnel Selection Services for Recruitment, Promotion and Placement",
+   "url": "https://www.ibps.in/services/",
+   "page_url": "https://www.ibps.in/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-08T00:17:45+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
