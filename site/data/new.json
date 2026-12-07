@@ -1,317 +1,60 @@
 {
- "updated_at": "2026-12-07T09:00:53+05:30",
+ "updated_at": "2026-12-07T09:30:10+05:30",
  "jobs": [
   {
-   "id": "8d27a00fdcf3",
-   "title": "Orissa High Court Junior Stenographer Recruitment 2026",
-   "url": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794456055.pdf",
-   "page_url": "https://www.orissahighcourt.nic.in",
+   "id": "96bb4894de4e",
+   "title": "GPSC Superintending Engineer, Class 1 Recruitment 2026",
+   "url": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/NA-05122026.pdf",
+   "page_url": "https://gpsc-ojas.gujarat.gov.in",
    "apply_url": null,
-   "org": "orissahighcourt.nic.in",
-   "source_id": "portal",
-   "sector": "Judiciary",
-   "state": "All India",
+   "org": "GPSC",
+   "source_id": "gpsc",
+   "sector": "State PSC",
+   "state": "Gujarat",
    "type": "recruitment",
-   "first_seen": "2026-12-07T09:00:53+05:30",
-   "last_seen": "2026-12-07T09:00:53+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-11-13",
-    "closes": "2026-12-07",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "LLB/Law",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 21,
-     "max": 42
-    },
-    "advt_no": "06/2026)",
-    "total": 2500
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": null,
-   "closes": "2026-12-07",
-   "education": [
-    "10th",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
-  },
-  {
-   "id": "dae0dba27d24",
-   "title": "Orissa High Court Junior Grade Typist/DEO Recruitment 2026",
-   "url": "https://orissahighcourt.nic.in/uploads/recruitment/recruitment-1794455893.pdf",
-   "page_url": "https://orissahighcourt.nic.in/",
-   "apply_url": null,
-   "org": "orissahighcourt.nic.in",
-   "source_id": "portal",
-   "sector": "Judiciary",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-07T09:00:53+05:30",
-   "last_seen": "2026-12-07T09:00:53+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-11-13",
-    "closes": "2026-12-07",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "LLB/Law",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 21,
-     "max": 42
-    },
-    "advt_no": "07/2026)",
-    "total": 2500,
-    "categories": {
-     "UR": 7,
-     "SC": 7,
-     "ST": 11
-    }
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": null,
-   "closes": "2026-12-07",
-   "education": [
-    "10th",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "07/2026",
-   "verified_via": "direct"
-  },
-  {
-   "id": "94a7fdfac7e5",
-   "title": "BHEL Project Supervisor Recruitment 2026",
-   "url": "https://ednnet.bhel.in/FTARecruitment/FTA2027.pdf",
-   "page_url": "https://edn.bhel.com",
-   "apply_url": "https://ednnet.bhel.in/FTARecruitment/",
-   "org": "BHEL",
-   "source_id": "bhel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-07T09:00:53+05:30",
-   "last_seen": "2026-12-07T09:00:53+05:30",
+   "first_seen": "2026-12-07T09:30:10+05:30",
+   "last_seen": "2026-12-07T09:30:10+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-01",
+   "posted": "2026-01-01",
    "reported_by": [
-    "GovtJobGuru"
+    "FreeJobAlert"
    ],
    "reported": {
-    "opens": "2026-11-23",
-    "closes": "2026-12-07",
+    "opens": "2026-12-06",
+    "closes": "2026-12-15",
     "education": [
-     "10th",
-     "12th",
      "Diploma",
-     "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical",
-     "CA/CMA/CS",
      "Post Graduate"
     ],
     "categories_mentioned": [
      "EWS",
      "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
+     "SC"
     ],
-    "advt_no": "FTA 02/2026)",
-    "total": 2060,
-    "categories": {
-     "UR": 26,
-     "SC": 11,
-     "ST": 5,
-     "OBC": 16,
-     "EWS": 6
-    }
+    "advt_no": "and post name",
+    "total": 2026
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "10th",
-    "12th",
     "Diploma",
-    "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
-    "CA/CMA/CS",
     "Post Graduate"
    ],
    "categories_mentioned": [
     "EWS",
     "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
+    "SC"
    ],
    "age": {},
-   "advt_no": "FTA 02/2026)",
-   "opens": "2026-11-23",
-   "closes": "2026-12-07",
-   "total": 2060,
-   "categories": {
-    "UR": 26,
-    "SC": 11,
-    "ST": 5,
-    "OBC": 16,
-    "EWS": 6
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "2104227e2eb7",
-   "title": "APPSC AEE Recruitment 2026",
-   "url": "https://psc.ap.gov.in/Documents/NotificationDocuments/Notifications_Extension_Webnote_20112026.pdf",
-   "page_url": "https://psc.ap.gov.in",
-   "apply_url": null,
-   "org": "APPSC",
-   "source_id": "appsc",
-   "sector": "State PSC",
-   "state": "Andhra Pradesh",
-   "type": "recruitment",
-   "first_seen": "2026-12-07T09:00:53+05:30",
-   "last_seen": "2026-12-07T09:00:53+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-11-02",
-    "closes": "2026-11-21",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "B.Ed/Teaching",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 44
-    },
-    "advt_no": "27/2026)",
-    "total": 2500
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "B.Ed/Teaching",
-    "CA/CMA/CS",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 44
-   },
-   "advt_no": "27/2026)",
-   "opens": "2026-11-02",
-   "closes": "2026-11-21",
-   "total": 2500,
+   "advt_no": "and post name",
+   "opens": "2026-12-06",
+   "closes": "2026-12-15",
+   "total": 2026,
    "details_from": "portal",
    "verify_attempts": 1
   }
