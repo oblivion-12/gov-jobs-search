@@ -1,62 +1,31 @@
 {
- "updated_at": "2026-12-07T09:30:10+05:30",
+ "updated_at": "2026-12-07T10:00:18+05:30",
  "jobs": [
   {
-   "id": "96bb4894de4e",
-   "title": "GPSC Superintending Engineer, Class 1 Recruitment 2026",
-   "url": "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/NA-05122026.pdf",
-   "page_url": "https://gpsc-ojas.gujarat.gov.in",
-   "apply_url": null,
-   "org": "GPSC",
-   "source_id": "gpsc",
-   "sector": "State PSC",
-   "state": "Gujarat",
-   "type": "recruitment",
-   "first_seen": "2026-12-07T09:30:10+05:30",
-   "last_seen": "2026-12-07T09:30:10+05:30",
+   "first_seen": "2026-12-07T10:00:18+05:30",
    "baseline": false,
+   "id": "583511d0b2df",
+   "title": "Click here to download call letter for Personal Interaction for Engagement of Young Professionals at Bokaro Steel Plant against Advertisement No. BSL/R-YP/2026-01 dated 09.06.2026",
+   "url": "http://sailcareers.com/sail2026ypbokaro/SAIL2026YPBokaroIntCallLetter.aspx",
+   "page_url": "https://sailcareers.com/",
+   "org": "SAIL",
+   "source_id": "sail",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-07T10:00:18+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "FreeJobAlert"
-   ],
-   "reported": {
-    "opens": "2026-12-06",
-    "closes": "2026-12-15",
-    "education": [
-     "Diploma",
-     "B.Tech/BE",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "SC"
-    ],
-    "advt_no": "and post name",
-    "total": 2026
-   },
-   "verification": "official_link",
-   "hidden": false,
+   "posted": "2026-12-20",
+   "opens": null,
+   "closes": null,
    "education": [
-    "Diploma",
-    "B.Tech/BE",
-    "Post Graduate"
+    "B.Tech/BE"
    ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "SC"
-   ],
+   "categories_mentioned": [],
    "age": {},
-   "advt_no": "and post name",
-   "opens": "2026-12-06",
-   "closes": "2026-12-15",
-   "total": 2026,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": "BSL/R-YP/2026-01"
   }
  ]
 }
