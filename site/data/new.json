@@ -1,31 +1,244 @@
 {
- "updated_at": "2026-12-07T10:00:18+05:30",
+ "updated_at": "2026-12-07T10:30:43+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-07T10:00:18+05:30",
-   "baseline": false,
-   "id": "583511d0b2df",
-   "title": "Click here to download call letter for Personal Interaction for Engagement of Young Professionals at Bokaro Steel Plant against Advertisement No. BSL/R-YP/2026-01 dated 09.06.2026",
-   "url": "http://sailcareers.com/sail2026ypbokaro/SAIL2026YPBokaroIntCallLetter.aspx",
-   "page_url": "https://sailcareers.com/",
-   "org": "SAIL",
-   "source_id": "sail",
-   "sector": "PSU",
+   "id": "42ca63277287",
+   "title": "TNRD Cuddalore Panchayat Secretary Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2026/12/17963728738465.pdf",
+   "page_url": "https://www.tnrd.tn.gov.in",
+   "apply_url": "https://www.tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
    "state": "All India",
-   "type": "admit_card",
-   "last_seen": "2026-12-07T10:00:18+05:30",
+   "type": "recruitment",
+   "first_seen": "2026-12-07T10:30:43+05:30",
+   "last_seen": "2026-12-07T10:30:43+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-20",
-   "opens": null,
-   "closes": null,
-   "education": [
-    "B.Tech/BE"
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
    ],
-   "categories_mentioned": [],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-18",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 35
+    },
+    "advt_no": "3511/2026)",
+    "total": 2357
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 35
+   },
+   "advt_no": "3511/2026)",
+   "opens": "2026-12-04",
+   "closes": "2026-12-18",
+   "total": 2357,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "fbaa64d99f72",
+   "title": "WBPSC Audit and Accounts Service Notification 2026",
+   "url": "https://psc.wb.gov.in/Download?param1=An_20261202124856_DetailedAdvtWBAAS2302.pdf¶m2=advertisement",
+   "page_url": "https://psc.wb.gov.in",
+   "apply_url": null,
+   "org": "WBPSC",
+   "source_id": "wbpsc",
+   "sector": "State PSC",
+   "state": "West Bengal",
+   "type": "recruitment",
+   "first_seen": "2026-12-07T10:30:43+05:30",
+   "last_seen": "2026-12-07T10:30:43+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-02",
+    "closes": "2026-12-22",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "18/2023)",
+    "total": 2357,
+    "categories": {
+     "UR": 9,
+     "SC": 4,
+     "ST": 2,
+     "OBC": 2,
+     "EWS": 3
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
    "age": {},
-   "advt_no": "BSL/R-YP/2026-01"
+   "advt_no": "18/2023)",
+   "opens": "2026-12-02",
+   "closes": "2026-12-22",
+   "total": 2357,
+   "categories": {
+    "UR": 9,
+    "SC": 4,
+    "ST": 2,
+    "OBC": 2,
+    "EWS": 3
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "0c4e913c702f",
+   "title": "MHRB Assam Lecturer Recruitment 2026",
+   "url": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job224-doc-1.pdf",
+   "page_url": "https://nhmssd.assam.gov.in",
+   "apply_url": null,
+   "org": "nhmssd.assam.gov.in",
+   "source_id": "portal",
+   "sector": "Teaching",
+   "state": "Assam",
+   "type": "recruitment",
+   "first_seen": "2026-12-07T10:30:43+05:30",
+   "last_seen": "2026-12-07T10:30:43+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-02",
+    "closes": "2026-12-16",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 38
+    },
+    "advt_no": "MHRB/74/Lecturer/2026/5164)",
+    "total": 2357
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 38
+   },
+   "advt_no": "MHRB/74/Lecturer/2026/5164)",
+   "opens": "2026-12-02",
+   "closes": "2026-12-16",
+   "total": 2357,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
