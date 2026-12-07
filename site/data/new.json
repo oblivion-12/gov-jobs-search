@@ -1,19 +1,188 @@
 {
- "updated_at": "2026-12-07T10:30:43+05:30",
+ "updated_at": "2026-12-07T11:00:45+05:30",
  "jobs": [
   {
-   "id": "42ca63277287",
-   "title": "TNRD Cuddalore Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3a96b65a721e561e1e3de768ac819ffbb/uploads/2026/12/17963728738465.pdf",
-   "page_url": "https://www.tnrd.tn.gov.in",
-   "apply_url": "https://www.tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "baseline": false,
+   "id": "a969d65d5af5",
+   "title": "Notification: Shortlisted candidates for PhD Interviews under AcSIR ICMR Faculty of Medical Research January 2027 Session",
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf",
+   "page_url": "https://www.icmr.gov.in/jobs",
+   "org": "ICMR",
+   "source_id": "icmr",
+   "sector": "Research",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-07T11:00:45+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-10",
+   "opens": null,
+   "closes": "2026-12-10",
+   "education": [
+    "PhD"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "baseline": false,
+   "id": "d1195ccdaa2d",
+   "title": "Compendium: Research in Action & Impact in Practice, 25 stories of change",
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf",
+   "page_url": "https://www.icmr.gov.in/jobs",
+   "org": "ICMR",
+   "source_id": "icmr",
+   "sector": "Research",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-07T11:00:45+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-10",
+   "opens": null,
+   "closes": "2026-12-10",
+   "education": [
+    "PhD"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "baseline": false,
+   "id": "02af87782212",
+   "title": "Inviting public comments on Indian TPP for Open RT-PCR for Tuberculosis Last Date: December 10, 2026",
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1795608190_indiantppforopenrt-pcrfortuberculosis_forpubliccomments.pdf",
+   "page_url": "https://www.icmr.gov.in/jobs",
+   "org": "ICMR",
+   "source_id": "icmr",
+   "sector": "Research",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-07T11:00:45+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-10",
+   "opens": null,
+   "closes": "2026-12-10",
+   "education": [
+    "PhD"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "baseline": false,
+   "id": "f0b7d3ab9d1c",
+   "title": "Public Notice for inviting suggestions on RCT on stem cell therapy for autism spectrum disorders",
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1793943861_publicnoticeforinvitingsuggestionsonasdrct.pdf",
+   "page_url": "https://www.icmr.gov.in/jobs",
+   "org": "ICMR",
+   "source_id": "icmr",
+   "sector": "Research",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-07T11:00:45+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-10",
+   "opens": null,
+   "closes": "2026-12-10",
+   "education": [
+    "PhD"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "baseline": false,
+   "id": "c5996858c400",
+   "title": "Workshop on Systematic Review and Networking Support in Health- Saransh 2.0. at ICMR-NIRT, Chennai (Date: September 1, 2025- March 31, 2026) (PDF File Size - 853.01 KB)",
+   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf",
+   "page_url": "https://www.icmr.gov.in/jobs",
+   "org": "ICMR",
+   "source_id": "icmr",
+   "sector": "Research",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-07T11:00:45+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-10",
+   "opens": null,
+   "closes": "2026-12-10",
+   "education": [
+    "PhD"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "baseline": false,
+   "id": "f715c184d5b7",
+   "title": "Click here to view detailed advertisement - [pdf, 391.08 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-07T11:00:45+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 25
+   },
+   "advt_no": null
+  },
+  {
+   "id": "e9a81bace2e1",
+   "title": "TNRD Virudhunagar Village Panchayat Secretary Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3c86a7ee3d8ef0b551ed58e354a836f2b/uploads/2026/12/17963696269939.pdf",
+   "page_url": "https://tnrd.tn.gov.in",
+   "apply_url": "https://tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
    "org": "cdn.s3waas.gov.in",
    "source_id": "portal",
    "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-07T10:30:43+05:30",
-   "last_seen": "2026-12-07T10:30:43+05:30",
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "last_seen": "2026-12-07T11:00:45+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -32,7 +201,6 @@
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical",
      "Nursing",
      "CA/CMA/CS",
      "Post Graduate"
@@ -46,7 +214,6 @@
      "min": 18,
      "max": 35
     },
-    "advt_no": "3511/2026)",
     "total": 2357
    },
    "verification": "official_link",
@@ -58,7 +225,6 @@
     "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
     "Nursing",
     "CA/CMA/CS",
     "Post Graduate"
@@ -72,7 +238,7 @@
     "min": 18,
     "max": 35
    },
-   "advt_no": "3511/2026)",
+   "advt_no": null,
    "opens": "2026-12-04",
    "closes": "2026-12-18",
    "total": 2357,
@@ -80,18 +246,18 @@
    "verify_attempts": 1
   },
   {
-   "id": "fbaa64d99f72",
-   "title": "WBPSC Audit and Accounts Service Notification 2026",
-   "url": "https://psc.wb.gov.in/Download?param1=An_20261202124856_DetailedAdvtWBAAS2302.pdf¶m2=advertisement",
-   "page_url": "https://psc.wb.gov.in",
+   "id": "ab9e229492db",
+   "title": "Hindu Rao Hospital Senior Resident Recruitment 2026 – Walk-in for 67 Posts",
+   "url": "https://mcdonline.nic.in/portal/downloadFile/cci03122026_0001_2612051034561256.pdf",
+   "page_url": "https://www.mcdonline.nic.in",
    "apply_url": null,
-   "org": "WBPSC",
-   "source_id": "wbpsc",
-   "sector": "State PSC",
-   "state": "West Bengal",
+   "org": "mcdonline.nic.in",
+   "source_id": "portal",
+   "sector": "Medical",
+   "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-07T10:30:43+05:30",
-   "last_seen": "2026-12-07T10:30:43+05:30",
+   "first_seen": "2026-12-07T11:00:45+05:30",
+   "last_seen": "2026-12-07T11:00:45+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -101,16 +267,11 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-02",
-    "closes": "2026-12-22",
+    "closes": "2026-12-17",
     "education": [
-     "12th",
      "Diploma",
-     "Graduate",
      "B.Tech/BE",
-     "Nursing",
-     "CA/CMA/CS",
-     "Post Graduate"
+     "MBBS/Medical"
     ],
     "categories_mentioned": [
      "EWS",
@@ -119,26 +280,22 @@
      "SC",
      "ST"
     ],
-    "advt_no": "18/2023)",
-    "total": 2357,
+    "advt_no": "9568/HRH/2026)",
+    "total": 67,
     "categories": {
-     "UR": 9,
-     "SC": 4,
-     "ST": 2,
-     "OBC": 2,
-     "EWS": 3
+     "UR": 20,
+     "SC": 10,
+     "ST": 7,
+     "OBC": 21,
+     "EWS": 9
     }
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "12th",
     "Diploma",
-    "Graduate",
     "B.Tech/BE",
-    "Nursing",
-    "CA/CMA/CS",
-    "Post Graduate"
+    "MBBS/Medical"
    ],
    "categories_mentioned": [
     "EWS",
@@ -148,95 +305,17 @@
     "ST"
    ],
    "age": {},
-   "advt_no": "18/2023)",
-   "opens": "2026-12-02",
-   "closes": "2026-12-22",
-   "total": 2357,
+   "advt_no": "9568/HRH/2026)",
+   "opens": null,
+   "closes": "2026-12-17",
+   "total": 67,
    "categories": {
-    "UR": 9,
-    "SC": 4,
-    "ST": 2,
-    "OBC": 2,
-    "EWS": 3
+    "UR": 20,
+    "SC": 10,
+    "ST": 7,
+    "OBC": 21,
+    "EWS": 9
    },
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "0c4e913c702f",
-   "title": "MHRB Assam Lecturer Recruitment 2026",
-   "url": "https://nhmssd.assam.gov.in/eHRMIS_latest/uploadAdmin/uploads/job224-doc-1.pdf",
-   "page_url": "https://nhmssd.assam.gov.in",
-   "apply_url": null,
-   "org": "nhmssd.assam.gov.in",
-   "source_id": "portal",
-   "sector": "Teaching",
-   "state": "Assam",
-   "type": "recruitment",
-   "first_seen": "2026-12-07T10:30:43+05:30",
-   "last_seen": "2026-12-07T10:30:43+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-02",
-    "closes": "2026-12-16",
-    "education": [
-     "12th",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Nursing",
-     "Pharmacy",
-     "B.Ed/Teaching",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 21,
-     "max": 38
-    },
-    "advt_no": "MHRB/74/Lecturer/2026/5164)",
-    "total": 2357
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "12th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Nursing",
-    "Pharmacy",
-    "B.Ed/Teaching",
-    "CA/CMA/CS",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 21,
-    "max": 38
-   },
-   "advt_no": "MHRB/74/Lecturer/2026/5164)",
-   "opens": "2026-12-02",
-   "closes": "2026-12-16",
-   "total": 2357,
    "details_from": "portal",
    "verify_attempts": 1
   }
