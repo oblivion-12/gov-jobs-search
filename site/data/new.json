@@ -1,188 +1,89 @@
 {
- "updated_at": "2026-12-07T11:00:45+05:30",
+ "updated_at": "2026-12-07T11:30:58+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "baseline": false,
-   "id": "a969d65d5af5",
-   "title": "Notification: Shortlisted candidates for PhD Interviews under AcSIR ICMR Faculty of Medical Research January 2027 Session",
-   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1796619742_shortlistingresultjan-2027session-finaltoupload.pdf",
-   "page_url": "https://www.icmr.gov.in/jobs",
-   "org": "ICMR",
-   "source_id": "icmr",
-   "sector": "Research",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-07T11:00:45+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-10",
-   "opens": null,
-   "closes": "2026-12-10",
-   "education": [
-    "PhD"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "baseline": false,
-   "id": "d1195ccdaa2d",
-   "title": "Compendium: Research in Action & Impact in Practice, 25 stories of change",
-   "url": "https://www.icmr.gov.in/icmrobject/uploads/books/1796120766_icmrcompendium2026_final_digitalcopy.pdf",
-   "page_url": "https://www.icmr.gov.in/jobs",
-   "org": "ICMR",
-   "source_id": "icmr",
-   "sector": "Research",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-07T11:00:45+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-10",
-   "opens": null,
-   "closes": "2026-12-10",
-   "education": [
-    "PhD"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "baseline": false,
-   "id": "02af87782212",
-   "title": "Inviting public comments on Indian TPP for Open RT-PCR for Tuberculosis Last Date: December 10, 2026",
-   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1795608190_indiantppforopenrt-pcrfortuberculosis_forpubliccomments.pdf",
-   "page_url": "https://www.icmr.gov.in/jobs",
-   "org": "ICMR",
-   "source_id": "icmr",
-   "sector": "Research",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-07T11:00:45+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-10",
-   "opens": null,
-   "closes": "2026-12-10",
-   "education": [
-    "PhD"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "baseline": false,
-   "id": "f0b7d3ab9d1c",
-   "title": "Public Notice for inviting suggestions on RCT on stem cell therapy for autism spectrum disorders",
-   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1793943861_publicnoticeforinvitingsuggestionsonasdrct.pdf",
-   "page_url": "https://www.icmr.gov.in/jobs",
-   "org": "ICMR",
-   "source_id": "icmr",
-   "sector": "Research",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-07T11:00:45+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-10",
-   "opens": null,
-   "closes": "2026-12-10",
-   "education": [
-    "PhD"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "baseline": false,
-   "id": "c5996858c400",
-   "title": "Workshop on Systematic Review and Networking Support in Health- Saransh 2.0. at ICMR-NIRT, Chennai (Date: September 1, 2025- March 31, 2026) (PDF File Size - 853.01 KB)",
-   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1753860443_saransh20metabrochure.pdf",
-   "page_url": "https://www.icmr.gov.in/jobs",
-   "org": "ICMR",
-   "source_id": "icmr",
-   "sector": "Research",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-07T11:00:45+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-10",
-   "opens": null,
-   "closes": "2026-12-10",
-   "education": [
-    "PhD"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "baseline": false,
-   "id": "f715c184d5b7",
-   "title": "Click here to view detailed advertisement - [pdf, 391.08 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
+   "id": "f4adcbc1f9e0",
+   "title": "JKSSB JE Recruitment 2026 Notification Out",
+   "url": "https://jkssb.nic.in/Pdf/Advt_notification_10OF2026_21102026.pdf",
+   "page_url": "https://www.jkssb.nic.in",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
    "type": "recruitment",
-   "last_seen": "2026-12-07T11:00:45+05:30",
-   "tls_ok": false,
+   "first_seen": "2026-12-07T11:30:58+05:30",
+   "last_seen": "2026-12-07T11:30:58+05:30",
+   "baseline": false,
+   "tls_ok": true,
    "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-11-23",
+    "closes": "2026-12-22",
+    "education": [
+     "10th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "advt_no": "tification No. 10 of 2026 by its notice",
+    "total": 127
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-11-16",
+   "closes": "2026-12-15",
    "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE"
+    "B.Tech/BE",
+    "Nursing",
+    "LLB/Law"
    ],
    "categories_mentioned": [
     "EWS",
+    "ExSM",
     "OBC",
     "PwBD",
     "SC",
     "ST"
    ],
-   "age": {
-    "max": 25
-   },
-   "advt_no": null
+   "age": {},
+   "advt_no": "tification No. 10 of 2026",
+   "verified_via": "direct"
   },
   {
-   "id": "e9a81bace2e1",
-   "title": "TNRD Virudhunagar Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3c86a7ee3d8ef0b551ed58e354a836f2b/uploads/2026/12/17963696269939.pdf",
-   "page_url": "https://tnrd.tn.gov.in",
-   "apply_url": "https://tnrd.tn.gov.in/project/recruitment/Application_form_ps_Display.php",
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "id": "3a32f7fe9cc9",
+   "title": "ESIC ChennaiTeaching Faculty Recruitment 2026 – Walk-in for 48 Posts",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/Recruitment_process_of_Teaching_Faculty_1796031566.pdf",
+   "page_url": "https://esic.gov.in",
+   "apply_url": null,
+   "org": "ESIC",
+   "source_id": "esic",
+   "sector": "Medical",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "last_seen": "2026-12-07T11:00:45+05:30",
+   "first_seen": "2026-12-07T11:30:58+05:30",
+   "last_seen": "2026-12-07T11:30:58+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -192,10 +93,80 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-18",
+    "closes": "2026-12-21",
     "education": [
-     "8th",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Pharmacy"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "total": 48,
+    "categories": {
+     "UR": 4,
+     "SC": 12,
+     "ST": 14,
+     "OBC": 11,
+     "EWS": 6
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Pharmacy"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-21",
+   "total": 48,
+   "categories": {
+    "UR": 4,
+    "SC": 12,
+    "ST": 14,
+    "OBC": 11,
+    "EWS": 6
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "338d1bc3f624",
+   "title": "DM Khagaria Public Distribution System Dealer Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3d61e4bbd6393c9111e6526ea173a7c8b/uploads/2026/12/17963857777692.pdf",
+   "page_url": "https://khagaria.nic.in",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-07T11:30:58+05:30",
+   "last_seen": "2026-12-07T11:30:58+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-11",
+    "closes": "2026-12-25",
+    "education": [
      "10th",
      "12th",
      "Diploma",
@@ -206,118 +177,40 @@
      "Post Graduate"
     ],
     "categories_mentioned": [
-     "ExSM",
+     "EWS",
+     "OBC",
      "SC",
      "ST"
     ],
     "age": {
      "min": 18,
-     "max": 35
+     "max": 45
     },
-    "total": 2357
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "8th",
-    "10th",
-    "12th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Nursing",
-    "CA/CMA/CS",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 35
-   },
-   "advt_no": null,
-   "opens": "2026-12-04",
-   "closes": "2026-12-18",
-   "total": 2357,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "ab9e229492db",
-   "title": "Hindu Rao Hospital Senior Resident Recruitment 2026 – Walk-in for 67 Posts",
-   "url": "https://mcdonline.nic.in/portal/downloadFile/cci03122026_0001_2612051034561256.pdf",
-   "page_url": "https://www.mcdonline.nic.in",
-   "apply_url": null,
-   "org": "mcdonline.nic.in",
-   "source_id": "portal",
-   "sector": "Medical",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-07T11:00:45+05:30",
-   "last_seen": "2026-12-07T11:00:45+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-17",
-    "education": [
-     "Diploma",
-     "B.Tech/BE",
-     "MBBS/Medical"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "9568/HRH/2026)",
-    "total": 67,
+    "advt_no": "01/2026)",
+    "total": 2357,
     "categories": {
-     "UR": 20,
-     "SC": 10,
-     "ST": 7,
-     "OBC": 21,
-     "EWS": 9
+     "UR": 2,
+     "SC": 4,
+     "ST": 5,
+     "OBC": 4
     }
    },
-   "verification": "official_link",
+   "verification": "official_file",
    "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
    "education": [
-    "Diploma",
-    "B.Tech/BE",
-    "MBBS/Medical"
+    "Nursing"
    ],
    "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
     "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "9568/HRH/2026)",
-   "opens": null,
-   "closes": "2026-12-17",
-   "total": 67,
-   "categories": {
-    "UR": 20,
-    "SC": 10,
-    "ST": 7,
-    "OBC": 21,
-    "EWS": 9
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
