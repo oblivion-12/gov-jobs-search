@@ -1,4 +1,75 @@
 {
- "updated_at": "2026-12-08T10:52:18+05:30",
- "jobs": []
+ "updated_at": "2026-12-08T11:22:28+05:30",
+ "jobs": [
+  {
+   "id": "be38f69b5c28",
+   "title": "ESIC Sanathnagar Faculty Recruitment 2026",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Walk_in_Interview_for_Recruitment_of_Teaching_Faculty_on_Contractual_Basis_English_1796031780.pdf",
+   "page_url": "https://esic.gov.in",
+   "apply_url": null,
+   "org": "ESIC",
+   "source_id": "esic",
+   "sector": "Medical",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-08T11:22:28+05:30",
+   "last_seen": "2026-12-08T11:22:28+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2026-12-16",
+    "education": [
+     "10th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "04/2026",
+    "total": 5
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "04/2026",
+   "opens": null,
+   "closes": "2026-12-16",
+   "total": 5,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
