@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-08T14:53:42+05:30",
- "jobs": []
+ "updated_at": "2026-12-08T15:23:51+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-08T15:23:51+05:30",
+   "baseline": false,
+   "id": "202ce3bd1774",
+   "title": "NEW UGC NET Dec 2026 Admit Card Released! Know More → | NEW RMSs CET 2026 Admit Card Released! Know More → | NEW SHRESHTA (NETS) 2027 Portal Re-opens Know More → | NEW SWAYAM Admit Card is live! Know More → | NEW CC/Scribe/Invigilator Empanelment is live! Know More → | NEW Joint CSIR-UGC NET Decembe",
+   "url": "https://exams.nta.nic.in/rmscet/",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-08T15:23:51+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-08T15:23:51+05:30",
+   "baseline": false,
+   "id": "a4c9c49cdcdb",
+   "title": "Release of Admit Cards for Rashtriya Military Schools Common Entrance Test(RMSs CET)-2026-Reg Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261208150038.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-08T15:23:51+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
