@@ -1,29 +1,74 @@
 {
- "updated_at": "2026-12-08T17:54:51+05:30",
+ "updated_at": "2026-12-08T18:25:02+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-08T17:54:51+05:30",
-   "baseline": false,
-   "id": "d8432f7d9ad9",
-   "title": "Answer keys for Objective Type Test (Multiple Choice Questions) for the post of Senior Personal Assistant held on 07.12.2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026120824.pdf",
-   "page_url": "https://www.sci.gov.in/recruitments/",
-   "org": "Supreme Court of India",
-   "source_id": "sci",
-   "sector": "Judiciary",
+   "id": "aac8c8d9f60c",
+   "title": "DNHDD Samagra Shiksha Teacher Recruitment 2026",
+   "url": "https://cdnbbsr.s3waas.gov.in/s371e09b16e21f7b6919bbfc43f6a5b2f0/uploads/2026/12/20261208338484894.pdf",
+   "page_url": "https://ddd.gov.in/",
+   "apply_url": null,
+   "org": "cdnbbsr.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Teaching",
    "state": "All India",
-   "type": "answer_key",
-   "last_seen": "2026-12-08T17:54:51+05:30",
+   "type": "recruitment",
+   "first_seen": "2026-12-08T18:25:02+05:30",
+   "last_seen": "2026-12-08T18:25:02+05:30",
+   "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2026-12-26",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2026-12-21",
+    "education": [
+     "8th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 30
+    },
+    "total": 2026
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
    "opens": null,
    "closes": null,
-   "education": [],
-   "categories_mentioned": [],
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
    "age": {},
-   "advt_no": null
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
