@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-08T16:24:13+05:30",
- "jobs": []
+ "updated_at": "2026-12-08T16:54:24+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-08T16:54:24+05:30",
+   "baseline": false,
+   "id": "325d83456db4",
+   "title": "Advertisements Access currently active advertisements. search Advertisement Number Date of Upload Size Apply Online Document(s) Advertisement No. - 14 - 2026 27/11/2026 792.00 KB Apply Now open_in_new View visibility Archives arrow_right_alt",
+   "url": "https://www.upsc.gov.in/archived-advertisements/",
+   "page_url": "https://www.upsc.gov.in/advertisements/",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-08T16:54:24+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-11-27",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
