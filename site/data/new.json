@@ -1,75 +1,53 @@
 {
- "updated_at": "2026-12-08T11:22:28+05:30",
+ "updated_at": "2026-12-08T11:52:42+05:30",
  "jobs": [
   {
-   "id": "be38f69b5c28",
-   "title": "ESIC Sanathnagar Faculty Recruitment 2026",
-   "url": "https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Walk_in_Interview_for_Recruitment_of_Teaching_Faculty_on_Contractual_Basis_English_1796031780.pdf",
-   "page_url": "https://esic.gov.in",
-   "apply_url": null,
-   "org": "ESIC",
-   "source_id": "esic",
-   "sector": "Medical",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-08T11:22:28+05:30",
-   "last_seen": "2026-12-08T11:22:28+05:30",
+   "first_seen": "2026-12-08T11:52:42+05:30",
    "baseline": false,
+   "id": "9d91cd7dd325",
+   "title": "Release of Admit Card for UGC-NET December 2026-reg. Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261208114953.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-08T11:52:42+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "reported_by": [
-    "FreeJobAlert"
-   ],
-   "reported": {
-    "closes": "2026-12-16",
-    "education": [
-     "10th",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "LLB/Law",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "04/2026",
-    "total": 5
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Pharmacy",
-    "LLB/Law",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "04/2026",
    "opens": null,
-   "closes": "2026-12-16",
-   "total": 5,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-08T11:52:42+05:30",
+   "baseline": false,
+   "id": "0d2752fa2b3b",
+   "title": "एम्स, नई दिल्ली में प्रतिनियुक्ति आधार पर चिकित्सा अधीक्षक के पद को भरने हेतु रिक्ति सूचना/Vacancy notice for filling up the posts of Medical Superintendent on Deputation Basis at the AIIMS, New Delhi",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25313",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-08T11:52:42+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-07",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
