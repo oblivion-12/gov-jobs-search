@@ -1,4 +1,74 @@
 {
- "updated_at": "2026-12-09T21:00:57+05:30",
- "jobs": []
+ "updated_at": "2026-12-09T21:31:08+05:30",
+ "jobs": [
+  {
+   "id": "73c8651ff204",
+   "title": "STDD Kerala ST Promoter / Health Promoter Recruitment 2026",
+   "url": "https://stdd.kerala.gov.in/images/pdf/notification/notification.pdf",
+   "page_url": "https://stdd.kerala.gov.in",
+   "apply_url": null,
+   "org": "stdd.kerala.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Kerala",
+   "type": "recruitment",
+   "first_seen": "2026-12-09T21:31:08+05:30",
+   "last_seen": "2026-12-09T21:31:08+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-15",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 45
+    },
+    "advt_no": "STDD/3286/2026-E3)",
+    "total": 2967
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 45
+   },
+   "advt_no": "STDD/3286/2026-E3)",
+   "opens": null,
+   "closes": "2026-12-15",
+   "total": 2967,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
