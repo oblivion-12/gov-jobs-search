@@ -1,4 +1,105 @@
 {
- "updated_at": "2026-12-10T18:00:48+05:30",
- "jobs": []
+ "updated_at": "2026-12-10T18:30:57+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-10T18:30:57+05:30",
+   "baseline": false,
+   "id": "5e987889e4d5",
+   "title": "Click here to view detailed advertisement - [pdf, 346.4 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Deputy_Engineers_Manager_Supply_chain-FTE-2026-web-advertisement_last_date_extended_30.12.2026.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-10T18:30:57+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-30",
+   "opens": null,
+   "closes": "2026-12-30",
+   "education": [
+    "10th",
+    "12th",
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "10006/BTSL/HR/2026/FTE/02",
+   "categories": {
+    "UR": 5,
+    "SC": 1,
+    "OBC": 3,
+    "EWS": 1
+   }
+  },
+  {
+   "id": "2fccde3c4584",
+   "title": "CRPF Recruitment 2026",
+   "url": "https://rect.crpf.gov.in/Upload/Recruitment/Corrigendum_Addendum_Walk-in_Interview_for_Appointment_of_Specialist_Medical_Officers_in_CRPF-594.pdf",
+   "page_url": "https://rect.crpf.gov.in",
+   "apply_url": null,
+   "org": "CRPF",
+   "source_id": "crpf",
+   "sector": "Police/CAPF",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-10T18:30:57+05:30",
+   "last_seen": "2026-12-10T18:30:57+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2026-12-15",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 19
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-15",
+   "total": 19,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
