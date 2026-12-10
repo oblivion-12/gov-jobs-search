@@ -1,4 +1,137 @@
 {
- "updated_at": "2026-12-10T09:57:49+05:30",
- "jobs": []
+ "updated_at": "2026-12-10T10:27:48+05:30",
+ "jobs": [
+  {
+   "id": "2a64f848653c",
+   "title": "DPCC Recruitment 2026-27",
+   "url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling%27_0001.pdf",
+   "page_url": "http://dpcc.delhigovt.nic.in",
+   "apply_url": null,
+   "org": "dpcc.delhi.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Delhi",
+   "type": "recruitment",
+   "first_seen": "2026-12-10T10:27:48+05:30",
+   "last_seen": "2026-12-10T10:27:48+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-31",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ST"
+    ],
+    "total": 2967
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2027-01-31",
+   "total": 2967,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "0ca3bc93175b",
+   "title": "ARDE Graduate & Diploma Apprentice Recruitment 2026",
+   "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
+   "page_url": "https://www.drdo.gov.in",
+   "apply_url": null,
+   "org": "DRDO",
+   "source_id": "drdo",
+   "sector": "Research",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-10T10:27:48+05:30",
+   "last_seen": "2026-12-10T10:27:48+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-10",
+    "closes": "2027-01-01",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "ARDE/HRD/NATS/2027/01)",
+    "total": 2967
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "ARDE/HRD/NATS/2027/01)",
+   "opens": "2026-12-10",
+   "closes": "2027-01-01",
+   "total": 2967,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
