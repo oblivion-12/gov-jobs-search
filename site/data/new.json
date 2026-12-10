@@ -1,4 +1,105 @@
 {
- "updated_at": "2026-12-10T12:58:39+05:30",
- "jobs": []
+ "updated_at": "2026-12-10T13:28:49+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-10T13:28:49+05:30",
+   "baseline": false,
+   "id": "e9ddf8a7f708",
+   "title": "LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के सम्बन्ध में सूचना / विज्ञप्ति",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+   "page_url": "https://uppbpb.gov.in/",
+   "org": "UP Police Recruitment Board",
+   "source_id": "upprpb",
+   "sector": "Police/CAPF",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "last_seen": "2026-12-10T13:28:49+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-04",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "6b23d546cdec",
+   "title": "UP Police Constable Recruitment 2026",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20VIGGYAPTI%2016-11-2026e9f869c6-bb93-4210-acb5-e17dabd0d0c4.pdf",
+   "page_url": "https://uppbpb.gov.in/Home/Index",
+   "apply_url": null,
+   "org": "UP Police Recruitment Board",
+   "source_id": "upprpb",
+   "sector": "Police/CAPF",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-10T13:28:49+05:30",
+   "last_seen": "2026-12-10T13:28:49+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-11-16",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-12-11",
+    "closes": "2027-01-10",
+    "education": [
+     "12th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 25
+    },
+    "advt_no": "PRPB-B 18/2026",
+    "total": 32679,
+    "categories": {
+     "UR": 13093,
+     "SC": 7177,
+     "ST": 954,
+     "OBC": 8818,
+     "EWS": 3264
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 25
+   },
+   "advt_no": "PRPB-B 18/2026",
+   "opens": "2026-12-11",
+   "closes": "2027-01-10",
+   "total": 32679,
+   "categories": {
+    "UR": 13093,
+    "SC": 7177,
+    "ST": 954,
+    "OBC": 8818,
+    "EWS": 3264
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
