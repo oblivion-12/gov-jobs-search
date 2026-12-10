@@ -1,4 +1,103 @@
 {
- "updated_at": "2026-12-10T16:29:59+05:30",
- "jobs": []
+ "updated_at": "2026-12-10T17:00:22+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-10T17:00:22+05:30",
+   "baseline": false,
+   "id": "fb829211803f",
+   "title": "Syllabus for the post of Court Assistant (Technical Assistant-cum-Programmer)",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121079.pdf",
+   "page_url": "https://www.sci.gov.in/recruitments/",
+   "org": "Supreme Court of India",
+   "source_id": "sci",
+   "sector": "Judiciary",
+   "state": "All India",
+   "type": "syllabus",
+   "last_seen": "2026-12-10T17:00:22+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "ceaa8ca314a6",
+   "title": "BHEL Engineer Executive Trainee Recruitment 2027 - Apply Online 200 Posts | Last Date 28-12-2026",
+   "url": "https://careers.bhel.in/et_st_2027/ET%20Detailed%20AD%202026.pdf",
+   "page_url": "https://careers.bhel.in/",
+   "apply_url": "https://careers.bhel.in/index.jsp",
+   "org": "BHEL",
+   "source_id": "bhel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-10T17:00:22+05:30",
+   "last_seen": "2026-12-10T17:00:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-28",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-11-25",
+    "closes": "2026-12-28",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 27,
+     "max": 29
+    },
+    "advt_no": "tification",
+    "total": 200
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 27,
+    "max": 29
+   },
+   "advt_no": "tification",
+   "opens": "2026-11-25",
+   "closes": "2026-12-28",
+   "total": 200,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
