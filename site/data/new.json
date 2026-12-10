@@ -1,198 +1,225 @@
 {
- "updated_at": "2026-12-10T10:57:58+05:30",
+ "updated_at": "2026-12-10T11:28:08+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-10T10:57:58+05:30",
-   "baseline": false,
-   "id": "ac4c37f0bbf5",
-   "title": "Click here to view detailed advertisement - [pdf, 331.03 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/DETAIL-ADVERTISEMENT-1.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
+   "id": "8211595b3763",
+   "title": "TNRD Namakkal Village Panchayat Secretary Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3b9228e0962a78b84f3d5d92f4faa000b/uploads/2026/12/17961045905732.pdf",
+   "page_url": "https://www.tnrd.tn.gov.in",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-10T10:57:58+05:30",
-   "tls_ok": false,
+   "first_seen": "2026-12-10T11:28:08+05:30",
+   "last_seen": "2026-12-10T11:28:08+05:30",
+   "baseline": false,
+   "tls_ok": true,
    "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": "2026-12-10",
-   "closes": "2026-12-10",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-18",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "total": 2967
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-04",
+   "closes": "2026-12-18",
    "education": [
+    "8th",
     "10th",
-    "12th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "12949/HR/GAD/TE/09",
-   "categories": {
-    "UR": 20,
-    "SC": 25,
-    "ST": 22,
-    "EWS": 38
-   }
-  },
-  {
-   "first_seen": "2026-12-10T10:57:58+05:30",
-   "baseline": false,
-   "id": "65a0bbd49eba",
-   "title": "Prescribed SC/ST Certificate format - [pdf, 70.7 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/SC-ST-certificate-4-compressed.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-10T10:57:58+05:30",
-   "tls_ok": false,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [
-    "EWS",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-10T10:57:58+05:30",
-   "baseline": false,
-   "id": "bff5e21ffdc7",
-   "title": "Prescribed Other Backward Class Certificate format - [pdf, 408.8 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/OBC-category-certificate-2.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-10T10:57:58+05:30",
-   "tls_ok": false,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [
-    "EWS",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-10T10:57:58+05:30",
-   "baseline": false,
-   "id": "97135fd65017",
-   "title": "Prescribed EWS Certificate format - [pdf, 67.59 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/EWS-Certificate-2.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-10T10:57:58+05:30",
-   "tls_ok": false,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [
-    "B.Tech/BE"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-10T10:57:58+05:30",
-   "baseline": false,
-   "id": "d9de903f77dc",
-   "title": "Prescribed PwBD Certificate format - [pdf, 158.44 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/PwBD-Certificate-Format-5.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-10T10:57:58+05:30",
-   "tls_ok": false,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [
     "B.Tech/BE",
     "MBBS/Medical"
    ],
    "categories_mentioned": [
-    "EWS",
-    "PwBD",
+    "ExSM",
     "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "489"
+   "advt_no": null,
+   "total": 44,
+   "verified_via": "direct"
   },
   {
-   "first_seen": "2026-12-10T10:57:58+05:30",
-   "baseline": false,
-   "id": "e9c5abac64ba",
-   "title": "Instructions for making payment through SBI Collect - [docx, 644.5 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/FEE-PAYMENT.doc",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
+   "id": "55daa21aeb60",
+   "title": "TNRD Ariyalur Village Panchayat Secretary Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s319f3cd308f1455b3fa09a282e0d496f4/uploads/2026/12/17963639891414.pdf",
+   "page_url": "https://www.tnrd.tn.gov.in",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-10T10:57:58+05:30",
-   "tls_ok": false,
+   "first_seen": "2026-12-10T11:28:08+05:30",
+   "last_seen": "2026-12-10T11:28:08+05:30",
+   "baseline": false,
+   "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-04",
+    "closes": "2026-12-18",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 35
+    },
+    "total": 2967
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
    "categories_mentioned": [
-    "EWS",
-    "PwBD",
+    "ExSM",
     "SC",
     "ST"
    ],
-   "age": {},
-   "advt_no": null
+   "age": {
+    "min": 18,
+    "max": 35
+   },
+   "advt_no": null,
+   "opens": "2026-12-04",
+   "closes": "2026-12-18",
+   "total": 2967,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "4e6e85c5a1ce",
+   "title": "Meghalaya PSC Recruitment 2026-27",
+   "url": "https://mpsc.meghalaya.gov.in/advt/Advt09Dec2026.pdf",
+   "page_url": "https://mpsc.meghalaya.gov.in",
+   "apply_url": "https://rpa.meghalaya.gov.in/rpaonline/login",
+   "org": "mpsc.meghalaya.gov.in",
+   "source_id": "portal",
+   "sector": "State PSC",
+   "state": "Meghalaya",
+   "type": "recruitment",
+   "first_seen": "2026-12-10T11:28:08+05:30",
+   "last_seen": "2026-12-10T11:28:08+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-09",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-10",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 32
+    },
+    "advt_no": "01/2026-2027)",
+    "total": 2967
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 32
+   },
+   "advt_no": "01/2026-2027)",
+   "opens": null,
+   "closes": "2026-12-10",
+   "total": 2967,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
