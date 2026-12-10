@@ -1,139 +1,48 @@
 {
- "updated_at": "2026-12-10T11:58:23+05:30",
+ "updated_at": "2026-12-10T12:28:30+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-10T11:58:23+05:30",
+   "first_seen": "2026-12-10T12:28:30+05:30",
    "baseline": false,
-   "id": "a88e9ada8e61",
-   "title": "Click here to view detailed advertisement. - [pdf, 732 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/WEB_Advt_UP112_23Posts-Extended-compressed.pdf",
+   "id": "ca2edfc9c1b4",
+   "title": "Click here to view detailed advertisement - [pdf, 399.19 KB] Prescribed SC/ST Certificate - [pdf, 71.49 KB] Prescribed Other Backward Class Certificate - [pdf, 408.8 KB] Prescribed PwBD Certificate - [pdf, 158.44 KB] Prescribed EWS Certificate - [pdf, 67.59 KB] Click here to download offline applica",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Medical-Officer-E-II-1.pdf",
    "page_url": "https://bel-india.in/job-notifications/",
    "org": "Bharat Electronics (BEL)",
    "source_id": "bel",
    "sector": "PSU",
    "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-10T11:58:23+05:30",
+   "type": "corrigendum",
+   "last_seen": "2026-12-10T12:28:30+05:30",
    "tls_ok": false,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": "2026-11-24",
-   "closes": "2026-12-19",
-   "education": [
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Post Graduate"
-   ],
+   "opens": null,
+   "closes": null,
+   "education": [],
    "categories_mentioned": [
     "EWS",
-    "OBC",
     "PwBD",
     "SC",
     "ST"
    ],
-   "age": {
-    "max": 45
-   },
-   "advt_no": null,
-   "categories": {
-    "UR": 7,
-    "SC": 4,
-    "OBC": 6,
-    "EWS": 3
-   }
+   "age": {},
+   "advt_no": null
   },
   {
-   "id": "31d03580b475",
-   "title": "TNRD Kanyakumari Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s38fe0093bb30d6f8c31474bd0764e6ac0/uploads/2026/12/17962912643954.pdf",
-   "page_url": "https://tnrd.tn.gov.in/",
+   "id": "b9b298bd84c0",
+   "title": "IIH Recruitment 2026",
+   "url": "https://nmi.gov.in/downloads/Vacancy_Notice_Project_Interns_NM.pdf",
+   "page_url": "https://nmi.gov.in",
    "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
+   "org": "nmi.gov.in",
    "source_id": "portal",
    "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-10T11:58:23+05:30",
-   "last_seen": "2026-12-10T11:58:23+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-18",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "B.Ed/Teaching",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "total": 2967
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "B.Ed/Teaching",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 35
-   },
-   "advt_no": null,
-   "opens": "2026-12-04",
-   "closes": "2026-12-18",
-   "total": 2967,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "eab55c613037",
-   "title": "TNRD Thoothukudi Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3019d385eb67632a7e958e23f24bd07d7/uploads/2026/12/17961301429037.pdf",
-   "page_url": "https://www.tnrd.tn.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-10T11:58:23+05:30",
-   "last_seen": "2026-12-10T11:58:23+05:30",
+   "first_seen": "2026-12-10T12:28:30+05:30",
+   "last_seen": "2026-12-10T12:28:30+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
@@ -143,184 +52,7 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-18",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "B.Ed/Teaching",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "advt_no": "RDTUT/1040/2025-V16)",
-    "total": 2967
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
-  },
-  {
-   "id": "5af3a148947c",
-   "title": "TNRD Erode Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3bca82e41ee7b0833588399b1fcd177c7/uploads/2026/12/17963005217618.pdf",
-   "page_url": "https://www.tnrd.tn.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-10T11:58:23+05:30",
-   "last_seen": "2026-12-10T11:58:23+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-04",
-    "closes": "2026-12-18",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Nursing",
-     "B.Ed/Teaching",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "total": 2967
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-12-04",
-   "closes": "2026-12-18",
-   "education": [
-    "8th",
-    "10th",
-    "Graduate",
-    "B.Tech/BE"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null,
-   "total": 40,
-   "verified_via": "direct"
-  },
-  {
-   "id": "2f95cf07c869",
-   "title": "GMC Doda Faculty Recruitment 2026",
-   "url": "https://gmcdoda.jk.gov.in/pdf/xcuiyt.pdf",
-   "page_url": "https://gmcdoda.jk.gov.in",
-   "apply_url": null,
-   "org": "gmcdoda.jk.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Jammu & Kashmir",
-   "type": "recruitment",
-   "first_seen": "2026-12-10T11:58:23+05:30",
-   "last_seen": "2026-12-10T11:58:23+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-31",
-    "education": [
-     "Graduate",
-     "MBBS/Medical",
-     "Pharmacy",
-     "Post Graduate"
-    ],
-    "advt_no": "10-GMCD of 2026)"
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "Graduate",
-    "MBBS/Medical",
-    "Pharmacy",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": "10-GMCD of 2026)",
-   "opens": null,
-   "closes": "2026-12-31",
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "76a1025c6fe7",
-   "title": "DCPU Katihar Support Person Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3b5b41fac0361d157d9673ecb926af5ae/uploads/2026/12/17967226178043.pdf",
-   "page_url": "https://katihar.nic.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-10T11:58:23+05:30",
-   "last_seen": "2026-12-10T11:58:23+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-01-05",
+    "closes": "2026-12-28",
     "education": [
      "10th",
      "12th",
@@ -330,15 +62,13 @@
      "B.Tech/BE",
      "Nursing",
      "B.Ed/Teaching",
-     "LLB/Law",
-     "Post Graduate"
+     "Post Graduate",
+     "PhD"
     ],
     "categories_mentioned": [
-     "OBC",
-     "SC",
      "ST"
     ],
-    "advt_no": "05/2026)",
+    "advt_no": "F. 17(3)/2026-IIH)",
     "total": 2967
    },
    "verification": "official_file",
@@ -348,140 +78,18 @@
    "opens": null,
    "closes": null,
    "education": [
-    "Graduate",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
-  },
-  {
-   "id": "3ce01a6e2a75",
-   "title": "TNRD Tenkasi Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s37cbbc409ec990f19c78c75bd1e06f215/uploads/2026/12/17961259199788.pdf",
-   "page_url": "https://www.tnrd.tn.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-10T11:58:23+05:30",
-   "last_seen": "2026-12-10T11:58:23+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-18",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "B.Ed/Teaching",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "total": 2967
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "8th",
     "10th",
-    "12th",
-    "ITI",
-    "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "B.Ed/Teaching",
-    "Post Graduate"
+    "Post Graduate",
+    "PhD"
    ],
    "categories_mentioned": [
-    "ExSM",
-    "SC",
     "ST"
    ],
-   "age": {
-    "min": 18,
-    "max": 35
-   },
-   "advt_no": null,
-   "opens": null,
-   "closes": "2026-12-18",
-   "total": 2967,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "34331f698050",
-   "title": "DUSIB Recruitment 2026",
-   "url": "https://delhi.gov.in/sites/default/files/documents/document.pdf",
-   "page_url": "https://delhi.gov.in/",
-   "apply_url": null,
-   "org": "delhi.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Delhi",
-   "type": "recruitment",
-   "first_seen": "2026-12-10T11:58:23+05:30",
-   "last_seen": "2026-12-10T11:58:23+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-21",
-    "education": [
-     "10th",
-     "ITI",
-     "Graduate",
-     "B.Tech/BE"
-    ],
-    "advt_no": "GA/1076/10/Admn/Misc/2024/D-855)",
-    "total": 42
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "ITI",
-    "Graduate",
-    "B.Tech/BE"
-   ],
-   "categories_mentioned": [],
    "age": {},
-   "advt_no": "GA/1076/10/Admn/Misc/2024/D-855)",
-   "opens": null,
-   "closes": "2026-12-21",
-   "total": 42,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": "F. 17(3)/2026-IIH",
+   "verified_via": "direct"
   }
  ]
 }
