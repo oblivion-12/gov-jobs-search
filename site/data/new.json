@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-11T15:48:55+05:30",
- "jobs": []
+ "updated_at": "2026-12-11T16:18:57+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-11T16:18:57+05:30",
+   "baseline": false,
+   "id": "203526234603",
+   "title": "Public Notice w.r.t Transgender persons are eligible to apply for the posts advertised vide Advertisement No. 06/2026 dated 06.11.2026 Date: 11-12-2026 View",
+   "url": "https://dsssb.delhi.gov.in/dsssb/public-notice-wrt-transgender-persons-are-eligible-apply-posts-advertised-vide-advertisement",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-11T16:18:57+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-11",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "06/2026"
+  },
+  {
+   "first_seen": "2026-12-11T16:18:57+05:30",
+   "baseline": false,
+   "id": "8a520676839c",
+   "title": "NOTICE NO. 214 :- Releasing of marks of Tier-Il examination and calling of e-dossiers for the post of Junior Engineer (Electrical/Mechanical) in Delhi Jal Board under Post Code 15/21. Date: 11-12-2026 | 612.48 KB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result_15_21_0.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "result",
+   "last_seen": "2026-12-11T16:18:57+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-11",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
