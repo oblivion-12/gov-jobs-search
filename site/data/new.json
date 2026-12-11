@@ -1,43 +1,4 @@
 {
- "updated_at": "2026-12-11T14:12:38+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-11T14:12:38+05:30",
-   "baseline": false,
-   "id": "cd31f7e96e64",
-   "title": "Detailed Advertisement for the Post of Apprenticeship Trainee -Click Here - [pdf, 148.76 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/APPPRENTICESHIP-TRAINING-MBA-BBA-B-TECH.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-11T14:12:38+05:30",
-   "tls_ok": false,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 25
-   },
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-11T14:42:39+05:30",
+ "jobs": []
 }
