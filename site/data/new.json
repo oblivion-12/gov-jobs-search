@@ -1,79 +1,65 @@
 {
- "updated_at": "2026-12-11T09:40:52+05:30",
+ "updated_at": "2026-12-11T10:11:08+05:30",
  "jobs": [
   {
-   "id": "599b2b7c21b2",
-   "title": "IOCL Eastern Region Apprentice Recruitment 2026 - Apply Online for 393 ITI, Diploma & Graduate Posts | Last Date 12-12-2026",
-   "url": "https://iocl.com/admin/img/Apprenticeships/Files/63db2afaa13e47c28e10030d5da6b525.pdf",
-   "page_url": "https://www.apprenticeshipindia.gov.in/",
-   "apply_url": "https://nats.education.gov.in/student_register.php",
-   "org": "Indian Oil (IOCL)",
-   "source_id": "iocl",
-   "sector": "PSU",
+   "id": "ede89d125271",
+   "title": "Deendayal Port Authority Engineer Recruitment 2026 - Apply Online for 05 Posts | Last Date 04-01-2027",
+   "url": "https://www.deendayalport.gov.in/uploads/Detailed_Advertisement_6ff95483cb.pdf",
+   "page_url": "https://www.deendayalport.gov.in/",
+   "apply_url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+   "org": "deendayalport.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-11T09:40:52+05:30",
-   "last_seen": "2026-12-11T09:40:52+05:30",
+   "first_seen": "2026-12-11T10:11:08+05:30",
+   "last_seen": "2026-12-11T10:11:08+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-12",
+   "posted": "2027-01-04",
    "reported_by": [
     "IndGovtJobs"
    ],
    "reported": {
-    "closes": "2026-12-12",
+    "opens": "2026-12-05",
+    "closes": "2027-01-04",
     "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
      "Graduate",
-     "B.Tech/BE",
-     "CA/CMA/CS",
-     "Post Graduate"
+     "B.Tech/BE"
     ],
     "categories_mentioned": [
+     "ExSM",
      "OBC",
-     "PwBD",
-     "SC",
-     "ST"
+     "PwBD"
     ],
     "age": {
-     "min": 18,
-     "max": 24
+     "max": 30
     },
-    "advt_no": "tification"
+    "advt_no": "tification",
+    "total": 5
    },
-   "verification": "official_file",
+   "verification": "official_link",
    "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": null,
-   "closes": "2026-12-12",
    "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
     "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "LLB/Law",
-    "CA/CMA/CS",
-    "Post Graduate"
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
-    "EWS",
+    "ExSM",
     "OBC",
-    "PwBD",
-    "SC",
-    "ST"
+    "PwBD"
    ],
-   "age": {},
-   "advt_no": "IOCL/MKTG/ER/APPR/2026-27",
-   "verified_via": "direct"
+   "age": {
+    "max": 30
+   },
+   "advt_no": "tification",
+   "opens": "2026-12-05",
+   "closes": "2027-01-04",
+   "total": 5,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
