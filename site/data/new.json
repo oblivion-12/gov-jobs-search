@@ -1,67 +1,76 @@
 {
- "updated_at": "2026-12-11T11:11:22+05:30",
+ "updated_at": "2026-12-11T11:41:33+05:30",
  "jobs": [
   {
-   "id": "7c72c123458b",
-   "title": "IPA ALHW Junior Engineer Recruitment 2027 - Apply Online for 28 Posts | Last Date 07-01-2027",
-   "url": "https://www.deendayalport.gov.in/uploads/Microsoft_Word_Final_ALHW_93b8692889.pdf",
-   "page_url": "https://www.deendayalport.gov.in/",
+   "id": "a895f664f678",
+   "title": "Assam Govt Jobs 2026: 2005 Vacancies – Apply Online",
+   "url": "https://biswanath.assam.gov.in/sites/default/files/public_utility/Advertisement_4.pdf",
+   "page_url": "https://www.oil-india.com/download-advertisement-document?detail=NlVTKw==",
    "apply_url": null,
-   "org": "deendayalport.gov.in",
+   "org": "biswanath.assam.gov.in",
    "source_id": "portal",
    "sector": "Other",
-   "state": "All India",
+   "state": "Assam",
    "type": "recruitment",
-   "first_seen": "2026-12-11T11:11:22+05:30",
-   "last_seen": "2026-12-11T11:11:22+05:30",
+   "first_seen": "2026-12-11T11:41:33+05:30",
+   "last_seen": "2026-12-11T11:41:33+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-07",
+   "posted": "2026-01-01",
    "reported_by": [
-    "IndGovtJobs"
+    "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-07",
-    "closes": "2027-01-07",
+    "closes": "2026-12-19",
     "education": [
+     "10th",
+     "12th",
+     "ITI",
      "Diploma",
-     "B.Tech/BE"
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
     ],
     "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
+     "SC"
     ],
-    "age": {
-     "max": 30
-    },
-    "advt_no": "2026/ALHW/01",
-    "total": 28
+    "total": 2005
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
+    "10th",
+    "12th",
+    "ITI",
     "Diploma",
-    "B.Tech/BE"
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
    ],
    "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
+    "SC"
    ],
-   "age": {
-    "max": 30
-   },
-   "advt_no": "2026/ALHW/01",
-   "opens": "2026-12-07",
-   "closes": "2027-01-07",
-   "total": 28,
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-19",
+   "total": 2005,
    "details_from": "portal",
    "verify_attempts": 1
   }
