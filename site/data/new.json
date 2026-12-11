@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-11T20:20:24+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-11T20:20:24+05:30",
-   "baseline": false,
-   "id": "fcba5b1b8f65",
-   "title": "NOTICE TO THE CANDIDATES FOR PROVISIONAL PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD AGAINST ADVERTISEMENT NO. 04/2026 OF FOREST DEPARTMENT",
-   "url": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-65909ded0025/result",
-   "page_url": "https://www.hssc.gov.in/",
-   "org": "HSSC",
-   "source_id": "hssc",
-   "sector": "State SSB",
-   "state": "Haryana",
-   "type": "result",
-   "last_seen": "2026-12-11T20:20:24+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": "04/2026 OF FOREST DEPARTMENT"
-  }
- ]
+ "updated_at": "2026-12-11T20:50:36+05:30",
+ "jobs": []
 }
