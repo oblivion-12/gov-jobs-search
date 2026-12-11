@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-11T18:49:53+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-11T18:49:53+05:30",
-   "baseline": false,
-   "id": "16a3e1f3df69",
-   "title": "Release of Admit Card for Joint CSIR-UGC NET December 2026 Examination Read More",
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261211184016.pdf",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "admit_card",
-   "last_seen": "2026-12-11T18:49:53+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-11T19:19:59+05:30",
+ "jobs": []
 }
