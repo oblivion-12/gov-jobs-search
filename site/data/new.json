@@ -1,4 +1,69 @@
 {
- "updated_at": "2026-12-11T10:41:12+05:30",
- "jobs": []
+ "updated_at": "2026-12-11T11:11:22+05:30",
+ "jobs": [
+  {
+   "id": "7c72c123458b",
+   "title": "IPA ALHW Junior Engineer Recruitment 2027 - Apply Online for 28 Posts | Last Date 07-01-2027",
+   "url": "https://www.deendayalport.gov.in/uploads/Microsoft_Word_Final_ALHW_93b8692889.pdf",
+   "page_url": "https://www.deendayalport.gov.in/",
+   "apply_url": null,
+   "org": "deendayalport.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-11T11:11:22+05:30",
+   "last_seen": "2026-12-11T11:11:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-07",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-12-07",
+    "closes": "2027-01-07",
+    "education": [
+     "Diploma",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 30
+    },
+    "advt_no": "2026/ALHW/01",
+    "total": 28
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 30
+   },
+   "advt_no": "2026/ALHW/01",
+   "opens": "2026-12-07",
+   "closes": "2027-01-07",
+   "total": 28,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
