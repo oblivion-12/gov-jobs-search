@@ -1,78 +1,29 @@
 {
- "updated_at": "2026-12-11T11:41:33+05:30",
+ "updated_at": "2026-12-11T12:11:46+05:30",
  "jobs": [
   {
-   "id": "a895f664f678",
-   "title": "Assam Govt Jobs 2026: 2005 Vacancies – Apply Online",
-   "url": "https://biswanath.assam.gov.in/sites/default/files/public_utility/Advertisement_4.pdf",
-   "page_url": "https://www.oil-india.com/download-advertisement-document?detail=NlVTKw==",
-   "apply_url": null,
-   "org": "biswanath.assam.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Assam",
-   "type": "recruitment",
-   "first_seen": "2026-12-11T11:41:33+05:30",
-   "last_seen": "2026-12-11T11:41:33+05:30",
+   "first_seen": "2026-12-11T12:11:46+05:30",
    "baseline": false,
+   "id": "353506bfcf97",
+   "title": "List of provisionally Shortlisted candidates for the Post of Engineer (Gr II)-T&C Rolling Stock (Electrical & Mechanical)",
+   "url": "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/WBShortlisted101226.pdf",
+   "page_url": "https://www.bemlindia.in/careers/",
+   "org": "BEML",
+   "source_id": "beml",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-11T12:11:46+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-19",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "B.Ed/Teaching",
-     "LLB/Law",
-     "CA/CMA/CS",
-     "Post Graduate",
-     "PhD"
-    ],
-    "categories_mentioned": [
-     "SC"
-    ],
-    "total": 2005
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Pharmacy",
-    "B.Ed/Teaching",
-    "LLB/Law",
-    "CA/CMA/CS",
-    "Post Graduate",
-    "PhD"
-   ],
-   "categories_mentioned": [
-    "SC"
-   ],
-   "age": {},
-   "advt_no": null,
+   "posted": null,
    "opens": null,
-   "closes": "2026-12-19",
-   "total": 2005,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
