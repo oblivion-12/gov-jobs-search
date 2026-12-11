@@ -1,4 +1,157 @@
 {
- "updated_at": "2026-12-11T13:12:14+05:30",
- "jobs": []
+ "updated_at": "2026-12-11T13:42:21+05:30",
+ "jobs": [
+  {
+   "id": "a4ce08e95836",
+   "title": "Manipur SSC Special Primary Teacher Recruitment 2026",
+   "url": "https://manipurssc.mn.gov.in/PDF/SPT1.PDF",
+   "page_url": "https://manipurssc.mn.gov.in/",
+   "apply_url": null,
+   "org": "manipurssc.mn.gov.in",
+   "source_id": "portal",
+   "sector": "Teaching",
+   "state": "Manipur",
+   "type": "recruitment",
+   "first_seen": "2026-12-11T13:42:21+05:30",
+   "last_seen": "2026-12-11T13:42:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-07-31",
+    "closes": "2026-12-31",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "total": 7299,
+    "categories": {
+     "UR": 42,
+     "SC": 1,
+     "ST": 24
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": "2026-07-31",
+   "closes": "2026-12-31",
+   "total": 7299,
+   "categories": {
+    "UR": 42,
+    "SC": 1,
+    "ST": 24
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "d808a219801e",
+   "title": "RITES Assistant Manager Electrical Recruitment 2026 - Apply Online for 20 Posts | Last Date 22-12-2026",
+   "url": "https://rites.com/Upload/Career/Final_Advertisement_-_AM_Elect_(1)_pdf-2026-Nov-26-16-0-59.pdf",
+   "page_url": "https://www.rites.com/",
+   "apply_url": "https://recruit.rites.com/frmRegistration.aspx",
+   "org": "RITES",
+   "source_id": "rites",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-11T13:42:21+05:30",
+   "last_seen": "2026-12-11T13:42:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-22",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-11-26",
+    "closes": "2026-12-22",
+    "education": [
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 32
+    },
+    "advt_no": "tification",
+    "total": 20
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-11-26",
+   "closes": "2026-12-22",
+   "education": [
+    "8th",
+    "10th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "total": 20,
+   "verified_via": "direct"
+  }
+ ]
 }
