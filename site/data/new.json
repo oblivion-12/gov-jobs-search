@@ -1,4 +1,51 @@
 {
- "updated_at": "2026-12-13T00:35:26+05:30",
- "jobs": []
+ "updated_at": "2026-12-13T01:05:42+05:30",
+ "jobs": [
+  {
+   "id": "c0607b520eaf",
+   "title": "Sainik Bank Junior Officer Recruitment 2026 Apply Online for 43 Post",
+   "url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "page_url": "https://ibpsreg.ibps.in/",
+   "apply_url": "https://ibpsreg.ibps.in/crnssbloct26/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-13T01:05:42+05:30",
+   "last_seen": "2026-12-13T01:05:42+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-12",
+    "closes": "2026-12-31",
+    "education": [
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "age": {
+     "max": 35
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-12",
+   "closes": "2027-01-15",
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
+  }
+ ]
 }
