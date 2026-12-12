@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-12T12:59:03+05:30",
- "jobs": []
+ "updated_at": "2026-12-12T13:29:01+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-12T13:29:01+05:30",
+   "baseline": false,
+   "id": "53a89717be12",
+   "title": "आईसीएमआर वित्त पोषित परियोजना में निम्मलिखित पदों हेतु आवेदन आमंत्रित किए जाते है,दंत चिकित्सा शिक्षा अनुसंधान केंद्र,एम्स/Applications are invited for posts funded by ICMR at Division of Conservative Dentistry & Endodontics, CDER, AIIMS",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25401",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-12T13:29:01+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-27",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
