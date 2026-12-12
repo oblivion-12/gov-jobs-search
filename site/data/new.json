@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-12T09:27:33+05:30",
- "jobs": []
+ "updated_at": "2026-12-12T09:57:42+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-12T09:57:42+05:30",
+   "baseline": false,
+   "id": "1f2f890f3bd5",
+   "title": "आईसीएमआर वित्त पोषित परियोजना में सविदात्मक पद (परियोजना टेक्निकल सपोर्ट-III) हेतु आवेदन आमंत्रित किए जाते है,शरीर क्रिया विज्ञान विभाग, एम्स/Applications are invited for Contractual Post (Project Technical support-III) funded by ICMR at Dept. of Physiology, AIIMS (Project Code-I-1805)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25391",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-12T09:57:42+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-12T09:57:42+05:30",
+   "baseline": false,
+   "id": "6edb1a441bdc",
+   "title": "आईसीएमआर वित्त पोषित परियोजना में पद ( परियोजना तकनीकी सहायता-II) हेतु आवेदन आमंत्रित किए जाते है, प्रयोगशाला चिकित्सा प्रभाग, जे.पी.एन.ए.टी.सी. एम्स/Applications are invited for post (Project Technical support-II) funded by ICMR at Trauma Laboratory Medicine, JPNATC, AIIMS",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25389",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-12T09:57:42+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-27",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
