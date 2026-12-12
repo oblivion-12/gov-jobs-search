@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-12T09:57:42+05:30",
+ "updated_at": "2026-12-12T10:28:01+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-12T09:57:42+05:30",
+   "first_seen": "2026-12-12T10:28:01+05:30",
    "baseline": false,
-   "id": "1f2f890f3bd5",
-   "title": "आईसीएमआर वित्त पोषित परियोजना में सविदात्मक पद (परियोजना टेक्निकल सपोर्ट-III) हेतु आवेदन आमंत्रित किए जाते है,शरीर क्रिया विज्ञान विभाग, एम्स/Applications are invited for Contractual Post (Project Technical support-III) funded by ICMR at Dept. of Physiology, AIIMS (Project Code-I-1805)",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25391",
+   "id": "fb8098512da7",
+   "title": "मनोचिकित्सा विभाग, एम्स में पद (प्रोजेक्ट रिसर्च साइंटिस्ट, ऩॉन मेडिकल) हेतु आवेदन आमंत्रित किए जाते है/Advertisement for post ( Project Research Scientist, Non Medical) at Dept. of Psychiatry, AIIMS (Project Code-I-1945)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25397",
    "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
    "org": "AIIMS New Delhi",
    "source_id": "aiimsdelhi",
    "sector": "Medical",
    "state": "Delhi",
    "type": "recruitment",
-   "last_seen": "2026-12-12T09:57:42+05:30",
+   "last_seen": "2026-12-12T10:28:01+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
@@ -26,28 +26,129 @@
    "advt_no": null
   },
   {
-   "first_seen": "2026-12-12T09:57:42+05:30",
-   "baseline": false,
-   "id": "6edb1a441bdc",
-   "title": "आईसीएमआर वित्त पोषित परियोजना में पद ( परियोजना तकनीकी सहायता-II) हेतु आवेदन आमंत्रित किए जाते है, प्रयोगशाला चिकित्सा प्रभाग, जे.पी.एन.ए.टी.सी. एम्स/Applications are invited for post (Project Technical support-II) funded by ICMR at Trauma Laboratory Medicine, JPNATC, AIIMS",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25389",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
-   "state": "Delhi",
+   "id": "edc96c8e77d5",
+   "title": "MRVC Additional General Manager/Joint General Manager/Deputy General Manager Recruitment 2026",
+   "url": "https://mrvc.indianrailways.gov.in/uploads/VN%2028_2026%20AGM_JGM_DGM%2013_11_2026(2).pdf",
+   "page_url": "https://mrvc.indianrailways.gov.in",
+   "apply_url": null,
+   "org": "Indian Railways (Railway Board)",
+   "source_id": "indianrailways",
+   "sector": "Railway",
+   "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-12T09:57:42+05:30",
+   "first_seen": "2026-12-12T10:28:01+05:30",
+   "last_seen": "2026-12-12T10:28:01+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-27",
-   "opens": null,
-   "closes": null,
-   "education": [],
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2026-12-27",
+    "education": [
+     "10th",
+     "Diploma",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "Post Graduate",
+     "PhD"
+    ],
+    "total": 3
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "Diploma",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "Post Graduate",
+    "PhD"
+   ],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": null
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-27",
+   "total": 3,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "3436a17579f9",
+   "title": "Meghalaya PSC Recruitment 2026",
+   "url": "http://www.mpsc.meghalaya.gov.in/advt/Advt11Dec2026.pdf",
+   "page_url": "https://mpsc.meghalaya.gov.in/",
+   "apply_url": null,
+   "org": "mpsc.meghalaya.gov.in",
+   "source_id": "portal",
+   "sector": "State PSC",
+   "state": "Meghalaya",
+   "type": "recruitment",
+   "first_seen": "2026-12-12T10:28:01+05:30",
+   "last_seen": "2026-12-12T10:28:01+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-11",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2026-12-26",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 32
+    },
+    "advt_no": "01/2026-2027",
+    "total": 20
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 32
+   },
+   "advt_no": "01/2026-2027",
+   "opens": null,
+   "closes": "2026-12-26",
+   "total": 20,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
