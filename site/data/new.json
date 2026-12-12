@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-12T11:28:15+05:30",
- "jobs": []
+ "updated_at": "2026-12-12T11:58:25+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-12T11:58:25+05:30",
+   "baseline": false,
+   "id": "797abda0811b",
+   "title": "भर्ती अधिसूचना संख्या 01/25 के अंतर्गत के. वि. सं. (KVS) और एनवीएस (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (भौतिक विज्ञान, रसायन विज्ञान एवं जीव विज्ञान) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121220.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-12T11:58:25+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
