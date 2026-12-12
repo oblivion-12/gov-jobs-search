@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-12T18:00:37+05:30",
- "jobs": []
+ "updated_at": "2026-12-12T18:30:46+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-12T18:30:46+05:30",
+   "baseline": false,
+   "id": "2377ffc619b4",
+   "title": "CRP-SPL-XVI Posted on 12 Dec, 2026 Interview Call Letter for CRP-SPL-XVI",
+   "url": "http://ibpsreg.ibps.in/crpspxvimy26/intgcla_nove26/login.php?appid=48a41c41efd3752f87b2b53ff54c3f50",
+   "page_url": "https://www.ibps.in/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-12T18:30:46+05:30",
+   "tls_ok": false,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-12",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
