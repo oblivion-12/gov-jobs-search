@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-12T17:00:07+05:30",
- "jobs": []
+ "updated_at": "2026-12-12T17:30:26+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-12T17:30:26+05:30",
+   "baseline": false,
+   "id": "fe6b5ca2ced9",
+   "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "answer_key",
+   "last_seen": "2026-12-12T17:30:26+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-19",
+   "opens": null,
+   "closes": "2026-12-19",
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "A-1/E-1/2026"
+  },
+  {
+   "first_seen": "2026-12-12T17:30:26+05:30",
+   "baseline": false,
+   "id": "7fbf0390dca3",
+   "title": "1. NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER SUBORDINATE SERVICES (PRE.) EXAMINATION - 2026 Visible upto : 19/12/2026 More >>",
+   "url": "https://uppsc.up.nic.in/FooterPages/Notice",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "answer_key",
+   "last_seen": "2026-12-12T17:30:26+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-19",
+   "opens": null,
+   "closes": "2026-12-19",
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "A-1/E-1/2026"
+  }
+ ]
 }
