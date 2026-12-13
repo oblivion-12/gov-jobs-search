@@ -1,4 +1,88 @@
 {
- "updated_at": "2026-12-13T09:38:43+05:30",
- "jobs": []
+ "updated_at": "2026-12-13T10:08:43+05:30",
+ "jobs": [
+  {
+   "id": "1236870e3bcb",
+   "title": "IBPS Specialist Officer SO 16th Interview Letter 2026",
+   "url": "https://www.ibps.in/wp-content/uploads/SPL_Annexure-I_Updated_As-on-25.08.2026.pdf",
+   "page_url": "https://www.ibps.in/",
+   "apply_url": "https://ibpsreg.ibps.in/crpspxvimy26/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-13T10:08:43+05:30",
+   "last_seen": "2026-12-13T10:08:43+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-08-25",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-07-01",
+    "closes": "2026-07-26",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 30
+    },
+    "total": 1035,
+    "categories": {
+     "UR": 442,
+     "SC": 151,
+     "ST": 74,
+     "OBC": 273,
+     "EWS": 95
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 30
+   },
+   "advt_no": null,
+   "opens": "2026-07-01",
+   "closes": "2026-07-26",
+   "total": 1035,
+   "categories": {
+    "UR": 442,
+    "SC": 151,
+    "ST": 74,
+    "OBC": 273,
+    "EWS": 95
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
