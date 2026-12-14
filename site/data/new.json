@@ -1,284 +1,29 @@
 {
- "updated_at": "2026-12-14T11:01:04+05:30",
+ "updated_at": "2026-12-14T11:31:13+05:30",
  "jobs": [
   {
-   "id": "c50a0ec0f627",
-   "title": "NHAI Assistant Manager Administration Recruitment 2026 - Apply Online for 03 Posts | Last Date 11-01-2027",
-   "url": "https://nhai.gov.in/nhai/sites/default/files/vacancy_files/Detailed-Advertisement-Assistant-Manager-Administration-English.pdf",
-   "page_url": "https://nhai.gov.in/",
-   "apply_url": null,
-   "org": "NHAI",
-   "source_id": "nhai",
-   "sector": "Central",
+   "first_seen": "2026-12-14T11:31:13+05:30",
+   "baseline": false,
+   "id": "9afd5354919a",
+   "title": "Guideline Gazette Notification for refund of Postage - Notification No. S.O. 3891(E) dated 15.07.2026",
+   "url": "https://www.indiapost.gov.in/documents/guidelines",
+   "page_url": "https://www.indiapost.gov.in/",
+   "org": "India Post",
+   "source_id": "indiapost",
+   "sector": "Postal",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-14T11:01:04+05:30",
-   "last_seen": "2026-12-14T11:01:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2027-01-11",
-   "reported_by": [
-    "IndGovtJobs"
-   ],
-   "reported": {
-    "opens": "2026-11-27",
-    "closes": "2027-01-11",
-    "education": [
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "total": 3
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-11-27",
-   "closes": "2027-01-11",
-   "education": [
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Nursing",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "HR-I/DR/AM-A-03/2026",
-   "total": 3,
-   "verified_via": "direct"
-  },
-  {
-   "id": "e79bd8f74390",
-   "title": "AIIMS Bhubaneswar Senior Resident Recruitment 2026",
-   "url": "https://aiimsbhubaneswar.nic.in/wp-content/uploads/2026/12/SR-NON-ACAD-JANUARY-2027-ADVERTISMENT_0001.pdf",
-   "page_url": "https://aiimsbhubaneswar.nic.in",
-   "apply_url": null,
-   "org": "aiimsbhubaneswar.nic.in",
-   "source_id": "portal",
-   "sector": "Medical",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-14T11:01:04+05:30",
-   "last_seen": "2026-12-14T11:01:04+05:30",
-   "baseline": false,
+   "last_seen": "2026-12-14T11:31:13+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-21",
-    "closes": "2027-01-04",
-    "education": [
-     "B.Tech/BE",
-     "MBBS/Medical"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "max": 45
-    },
-    "advt_no": "DEANAC-25012/1/2023-DEAN ACADEMIC/7131)",
-    "total": 87
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "B.Tech/BE",
-    "MBBS/Medical"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 45
-   },
-   "advt_no": "DEANAC-25012/1/2023-DEAN ACADEMIC/7131)",
-   "opens": "2026-12-21",
-   "closes": "2027-01-04",
-   "total": 87,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "47ce19fbd9a9",
-   "title": "GSSSB Food Safety Officer Recruitment 2026",
-   "url": "https://ojas.gujarat.gov.in/ojas1/AdvtDetailFiles/GSSSB_202627_465.pdf",
-   "page_url": "https://gsssb.gujarat.gov.in",
-   "apply_url": null,
-   "org": "ojas.gujarat.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Gujarat",
-   "type": "recruitment",
-   "first_seen": "2026-12-14T11:01:04+05:30",
-   "last_seen": "2026-12-14T11:01:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-28",
-    "education": [
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Post Graduate",
-     "PhD"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 37
-    },
-    "advt_no": "s. 465/202627 (84 posts",
-    "total": 227,
-    "categories": {
-     "UR": 53,
-     "SC": 9,
-     "ST": 13,
-     "EWS": 10,
-     "ExSM": 8
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Post Graduate",
-    "PhD"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 37
-   },
-   "advt_no": "s. 465/202627 (84 posts",
-   "opens": null,
-   "closes": "2026-12-28",
-   "total": 227,
-   "categories": {
-    "UR": 53,
-    "SC": 9,
-    "ST": 13,
-    "EWS": 10,
-    "ExSM": 8
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "5f652f21cf6c",
-   "title": "DHS Coimbatore Recruitment 2026 – Apply for 99 ULB-UHN & Consultant Yoga & Other Posts",
-   "url": "https://cdn.s3waas.gov.in/s3d9fc5b73a8d78fad3d6dffe419384e70/uploads/2026/12/17968905386775.pdf",
-   "page_url": "https://coimbatore.nic.in/",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-14T11:01:04+05:30",
-   "last_seen": "2026-12-14T11:01:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-27",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "CA/CMA/CS",
-     "Post Graduate",
-     "PhD"
-    ],
-    "categories_mentioned": [
-     "SC"
-    ],
-    "total": 2954
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
+   "posted": "2026-07-15",
    "opens": null,
    "closes": null,
-   "education": [
-    "8th",
-    "10th",
-    "12th",
-    "Diploma",
-    "B.Tech/BE",
-    "Nursing",
-    "Pharmacy",
-    "Post Graduate"
-   ],
+   "education": [],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
+   "advt_no": "S.O. 3891(E)"
   }
  ]
 }
