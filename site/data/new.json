@@ -1,4 +1,56 @@
 {
- "updated_at": "2026-12-14T15:32:59+05:30",
- "jobs": []
+ "updated_at": "2026-12-14T15:57:32+05:30",
+ "jobs": [
+  {
+   "id": "35633e3ce1af",
+   "title": "DRDO ISSA JRF Recruitment 2026 - Apply for 02 Posts | Last Date 31-12-2026",
+   "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtISSA14122026.pdf",
+   "page_url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/AF_ISSA14122026.docx",
+   "apply_url": null,
+   "org": "DRDO",
+   "source_id": "drdo",
+   "sector": "Research",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-14T15:57:32+05:30",
+   "last_seen": "2026-12-14T15:57:32+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-31",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "closes": "2026-12-31",
+    "education": [
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "total": 2
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-31",
+   "total": 2,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
