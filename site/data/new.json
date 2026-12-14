@@ -1,4 +1,31 @@
 {
- "updated_at": "2026-12-15T00:00:39+05:30",
- "jobs": []
+ "updated_at": "2026-12-15T00:30:51+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-15T00:30:51+05:30",
+   "baseline": false,
+   "id": "baf8c551a304",
+   "title": "Engagement of AI/ML Advisor and Cyber Security Advisor on Contractual Basis>Advertisement No. HO/HRM/RECR/2026-27/COM-04",
+   "url": "https://www.ucobank.com/documents/20120/1243995/Advertisement+AI-ML+%26+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923",
+   "page_url": "https://www.ucobank.com/job-opportunities",
+   "org": "UCO Bank",
+   "source_id": "uco",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-15T00:30:51+05:30",
+   "tls_ok": false,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "HO/HRM/RECR/2026-27/COM-04"
+  }
+ ]
 }
