@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-14T09:00:15+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-14T09:00:15+05:30",
-   "baseline": false,
-   "id": "b349352ab1f5",
-   "title": "Click here to view/download Provisional Merit List of Employees Qualified for Document Verification for Junior Engineer (TMC) - Uploaded on 11-12-2026",
-   "url": "https://www.rrc-wr.com/rrwc/Files/bd1c11cb-0322-4149-8acb-6bfbf40ad904.pdf",
-   "page_url": "https://www.rrc-wr.com/",
-   "org": "RRC Western Railway",
-   "source_id": "rrcwr",
-   "sector": "Railway",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-14T09:00:15+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-11",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-14T09:30:26+05:30",
+ "jobs": []
 }
