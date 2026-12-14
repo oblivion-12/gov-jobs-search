@@ -1,27 +1,29 @@
 {
- "updated_at": "2026-12-14T16:27:41+05:30",
+ "updated_at": "2026-12-14T16:57:52+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-14T16:27:41+05:30",
+   "first_seen": "2026-12-14T16:57:52+05:30",
    "baseline": false,
-   "id": "b704cd8be6c2",
-   "title": "सीएसआईआर-एसईआरसी, चेन्नई; सीएसआईआर-सीसीएमबी, हैदराबाद; और सीएसआईआर-एनपीएल, नई ​​दिल्ली में निदेशक के पदों के लिए विज्ञापन [अंतिम तिथि: 31/01/2027]",
-   "url": "https://www.csir.res.in/hi/career-opportunities/recruitment/saiesaaiara-esaiarasai-caenanai-saiesaaiara-saisaiemabai",
-   "page_url": "https://www.csir.res.in/hi",
-   "org": "CSIR",
-   "source_id": "csir",
-   "sector": "Research",
+   "id": "61ab69542310",
+   "title": "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg. Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
    "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-14T16:27:41+05:30",
+   "type": "admit_card",
+   "last_seen": "2026-12-14T16:57:52+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-31",
+   "posted": "2027-01-01",
    "opens": null,
-   "closes": "2027-01-31",
+   "closes": null,
    "education": [],
-   "categories_mentioned": [],
+   "categories_mentioned": [
+    "ST"
+   ],
    "age": {},
    "advt_no": null
   }
