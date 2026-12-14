@@ -1,4 +1,70 @@
 {
- "updated_at": "2026-12-14T09:30:26+05:30",
- "jobs": []
+ "updated_at": "2026-12-14T10:00:36+05:30",
+ "jobs": [
+  {
+   "id": "8d8d0e693809",
+   "title": "Kerala Govt Jobs 2026: 2120 Vacancies – Apply Online",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec01dc6a7e655d7e5840e66733e9ee67/uploads/2026/12/2026121182.pdf",
+   "page_url": "https://asapkerala.gov.in/job/notification-for-graduate-intern-recruitment-state-waste-management-cell-thiruvananthapuram/",
+   "apply_url": null,
+   "org": "cdnbbsr.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Kerala",
+   "type": "recruitment",
+   "first_seen": "2026-12-14T10:00:36+05:30",
+   "last_seen": "2026-12-14T10:00:36+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-21",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "total": 2120
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "total": 2120,
+   "verified_via": "direct"
+  }
+ ]
 }
