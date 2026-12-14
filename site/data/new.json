@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-14T17:28:02+05:30",
- "jobs": []
+ "updated_at": "2026-12-14T17:58:14+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-14T17:58:14+05:30",
+   "baseline": false,
+   "id": "407209ae1fb4",
+   "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026. Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-14T17:58:14+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
