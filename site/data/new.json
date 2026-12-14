@@ -1,29 +1,187 @@
 {
- "updated_at": "2026-12-14T11:31:13+05:30",
+ "updated_at": "2026-12-14T12:01:36+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-14T11:31:13+05:30",
+   "first_seen": "2026-12-14T12:01:36+05:30",
    "baseline": false,
-   "id": "9afd5354919a",
-   "title": "Guideline Gazette Notification for refund of Postage - Notification No. S.O. 3891(E) dated 15.07.2026",
-   "url": "https://www.indiapost.gov.in/documents/guidelines",
-   "page_url": "https://www.indiapost.gov.in/",
-   "org": "India Post",
-   "source_id": "indiapost",
-   "sector": "Postal",
-   "state": "All India",
+   "id": "90a6a751dc40",
+   "title": "आईसीएमआर वित्त पोषित परियोजना में पद (प्रोजेक्ट रिसर्च साइंटिस्ट-III,मेडिकल) हेतु आवेदन आमंत्रित किए जाते है, सी.डी.ई.आर, एम्स/Applications are invited for post ( Project Research Scientist-III, Medical) under ICMR funded at CDER, AIIMS",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25410",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
    "type": "recruitment",
-   "last_seen": "2026-12-14T11:31:13+05:30",
+   "last_seen": "2026-12-14T12:01:36+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-07-15",
+   "posted": "2026-12-26",
    "opens": null,
    "closes": null,
    "education": [],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": "S.O. 3891(E)"
+   "advt_no": null
+  },
+  {
+   "id": "6bfd0f6e5b5b",
+   "title": "JSSH Senior Resident Recruitment 2026",
+   "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
+   "page_url": "https://health.delhi.gov.in/",
+   "apply_url": null,
+   "org": "health.delhi.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Delhi",
+   "type": "recruitment",
+   "first_seen": "2026-12-14T12:01:36+05:30",
+   "last_seen": "2026-12-14T12:01:36+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-14",
+    "education": [
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "F.1(1401)/JSSH/Estt./Regular SR/2026)",
+    "total": 70
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "F.1(1401)/JSSH/Estt./Regular SR/2026)",
+   "opens": null,
+   "closes": "2026-12-14",
+   "total": 70,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "0fb3fd218f2e",
+   "title": "ESIC Indore Faculty & Senior Resident Recruitment 2026 – Walk-in for 77 Posts",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1796876552.pdf",
+   "page_url": "https://esic.gov.in/",
+   "apply_url": null,
+   "org": "ESIC",
+   "source_id": "esic",
+   "sector": "Medical",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-14T12:01:36+05:30",
+   "last_seen": "2026-12-14T12:01:36+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-19",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "A-12016/3/2025-ADMN)",
+    "total": 871,
+    "categories": {
+     "UR": 22,
+     "SC": 14,
+     "ST": 12,
+     "OBC": 20,
+     "EWS": 9
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "A-12016/3/2025-ADMN)",
+   "opens": null,
+   "closes": "2026-12-19",
+   "total": 871,
+   "categories": {
+    "UR": 22,
+    "SC": 14,
+    "ST": 12,
+    "OBC": 20,
+    "EWS": 9
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
