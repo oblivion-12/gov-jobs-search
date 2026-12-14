@@ -1,96 +1,19 @@
 {
- "updated_at": "2026-12-14T20:29:11+05:30",
+ "updated_at": "2026-12-14T20:59:25+05:30",
  "jobs": [
   {
-   "id": "da4447a9c5b1",
-   "title": "NHPC Apprentice Recruitment 2026-27",
-   "url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797243920_8498.pdf",
-   "page_url": "https://www.nhpcindia.com",
+   "id": "a097d474e7e0",
+   "title": "MPRDC Recruitment 2026",
+   "url": "https://iforms.mponline.gov.in/Form/ViewDocs?rt=RuleBooks/293",
+   "page_url": "https://www.mprdc.gov.in",
    "apply_url": null,
-   "org": "NHPC",
-   "source_id": "nhpc",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-14T20:29:11+05:30",
-   "last_seen": "2026-12-14T20:29:11+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-15",
-    "closes": "2027-01-05",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Nursing",
-     "Pharmacy",
-     "LLB/Law",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 30
-    },
-    "advt_no": "NH/Rectt./06/2026)",
-    "total": 136
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-12-15",
-   "closes": "2027-01-05",
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Nursing",
-    "Pharmacy",
-    "LLB/Law",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 30
-   },
-   "advt_no": "NH/Rectt. /06/ 2026",
-   "verified_via": "direct"
-  },
-  {
-   "id": "5ab51629e807",
-   "title": "AEES PGT TGT Recruitment 2026",
-   "url": "https://www.aees.gov.in/DOCUMENTS/rv/PGT%20%20TGT%20promotion%20circular%20for%20vacancy%20year%202025.pdf",
-   "page_url": "https://www.aees.gov.in",
-   "apply_url": null,
-   "org": "aees.gov.in",
+   "org": "iforms.mponline.gov.in",
    "source_id": "portal",
-   "sector": "Teaching",
+   "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-14T20:29:11+05:30",
-   "last_seen": "2026-12-14T20:29:11+05:30",
+   "first_seen": "2026-12-14T20:59:25+05:30",
+   "last_seen": "2026-12-14T20:59:25+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -100,28 +23,33 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-17",
+    "closes": "2027-01-03",
     "education": [
      "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
      "MBBS/Medical",
-     "B.Ed/Teaching",
      "LLB/Law",
      "Post Graduate",
      "PhD"
     ],
     "categories_mentioned": [
+     "EWS",
+     "OBC",
      "PwBD",
      "SC",
      "ST"
     ],
-    "total": 183,
+    "advt_no": "MPRDC/HR/377/26)",
+    "total": 136,
     "categories": {
-     "UR": 57,
-     "SC": 9,
-     "ST": 4
+     "UR": 12,
+     "SC": 4,
+     "ST": 8,
+     "OBC": 6,
+     "EWS": 3,
+     "PwBD": 2
     }
    },
    "verification": "official_link",
@@ -132,25 +60,117 @@
     "Graduate",
     "B.Tech/BE",
     "MBBS/Medical",
+    "LLB/Law",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "MPRDC/HR/377/26)",
+   "opens": null,
+   "closes": "2027-01-03",
+   "total": 136,
+   "categories": {
+    "UR": 12,
+    "SC": 4,
+    "ST": 8,
+    "OBC": 6,
+    "EWS": 3,
+    "PwBD": 2
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "0f993cb0e722",
+   "title": "IHBAS Faculty Recruitment 2026",
+   "url": "https://ihbas.delhi.gov.in/sites/default/files/ihbas/circulars-orders/faculty_26.pdf",
+   "page_url": "https://ihbas.delhi.gov.in/",
+   "apply_url": null,
+   "org": "ihbas.delhi.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Delhi",
+   "type": "recruitment",
+   "first_seen": "2026-12-14T20:59:25+05:30",
+   "last_seen": "2026-12-14T20:59:25+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-10",
+    "education": [
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "Advt. No. 2/6198/26/Estt/IHBAS 11929)",
+    "total": 183,
+    "categories": {
+     "UR": 2,
+     "SC": 7,
+     "ST": 1,
+     "OBC": 8,
+     "EWS": 4
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Pharmacy",
     "B.Ed/Teaching",
     "LLB/Law",
     "Post Graduate",
     "PhD"
    ],
    "categories_mentioned": [
+    "EWS",
+    "OBC",
     "PwBD",
     "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": null,
+   "advt_no": "Advt. No. 2/6198/26/Estt/IHBAS 11929)",
    "opens": null,
-   "closes": "2026-12-17",
+   "closes": "2027-01-10",
    "total": 183,
    "categories": {
-    "UR": 57,
-    "SC": 9,
-    "ST": 4
+    "UR": 2,
+    "SC": 7,
+    "ST": 1,
+    "OBC": 8,
+    "EWS": 4
    },
    "details_from": "portal",
    "verify_attempts": 1
