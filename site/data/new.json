@@ -1,43 +1,19 @@
 {
- "updated_at": "2026-12-14T12:01:36+05:30",
+ "updated_at": "2026-12-14T12:31:37+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-14T12:01:36+05:30",
-   "baseline": false,
-   "id": "90a6a751dc40",
-   "title": "आईसीएमआर वित्त पोषित परियोजना में पद (प्रोजेक्ट रिसर्च साइंटिस्ट-III,मेडिकल) हेतु आवेदन आमंत्रित किए जाते है, सी.डी.ई.आर, एम्स/Applications are invited for post ( Project Research Scientist-III, Medical) under ICMR funded at CDER, AIIMS",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25410",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
-   "state": "Delhi",
+   "id": "d0eb3f83682d",
+   "title": "KEA Sericulture Group C Recruitment 2026",
+   "url": "https://cetonline.karnataka.gov.in/keawebentry456/dosrkk2026/SERICULTURE_GROUP_C_KK_2026_Notificationkannada.pdf",
+   "page_url": "https://cetonline.karnataka.gov.in",
+   "apply_url": "https://cetonline.karnataka.gov.in/kea/",
+   "org": "Karnataka Examinations Authority",
+   "source_id": "kea",
+   "sector": "State SSB",
+   "state": "Karnataka",
    "type": "recruitment",
-   "last_seen": "2026-12-14T12:01:36+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "id": "6bfd0f6e5b5b",
-   "title": "JSSH Senior Resident Recruitment 2026",
-   "url": "https://health.delhi.gov.in/sites/default/files/Health/circulars-orders/wjsshs_19.pdf",
-   "page_url": "https://health.delhi.gov.in/",
-   "apply_url": null,
-   "org": "health.delhi.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "Delhi",
-   "type": "recruitment",
-   "first_seen": "2026-12-14T12:01:36+05:30",
-   "last_seen": "2026-12-14T12:01:36+05:30",
+   "first_seen": "2026-12-14T12:31:37+05:30",
+   "last_seen": "2026-12-14T12:31:37+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -47,73 +23,8 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-14",
-    "education": [
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "F.1(1401)/JSSH/Estt./Regular SR/2026)",
-    "total": 70
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "F.1(1401)/JSSH/Estt./Regular SR/2026)",
-   "opens": null,
-   "closes": "2026-12-14",
-   "total": 70,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "0fb3fd218f2e",
-   "title": "ESIC Indore Faculty & Senior Resident Recruitment 2026 – Walk-in for 77 Posts",
-   "url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_interview_for_Recruitment_of_Teaching_Faculty_and_Senior_Residents_on_contract_basis_at_ESIC_Medical_College_amp_Hospital_Indore_M_P_1796876552.pdf",
-   "page_url": "https://esic.gov.in/",
-   "apply_url": null,
-   "org": "ESIC",
-   "source_id": "esic",
-   "sector": "Medical",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-14T12:01:36+05:30",
-   "last_seen": "2026-12-14T12:01:36+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-19",
+    "opens": "2026-12-30",
+    "closes": "2026-12-31",
     "education": [
      "10th",
      "ITI",
@@ -122,28 +33,21 @@
      "B.Tech/BE",
      "MBBS/Medical",
      "B.Ed/Teaching",
-     "LLB/Law",
      "CA/CMA/CS",
      "Post Graduate",
      "PhD"
     ],
     "categories_mentioned": [
-     "EWS",
      "ExSM",
      "OBC",
-     "PwBD",
      "SC",
      "ST"
     ],
-    "advt_no": "A-12016/3/2025-ADMN)",
-    "total": 871,
-    "categories": {
-     "UR": 22,
-     "SC": 14,
-     "ST": 12,
-     "OBC": 20,
-     "EWS": 9
-    }
+    "age": {
+     "min": 18,
+     "max": 35
+    },
+    "total": 354
    },
    "verification": "official_link",
    "hidden": false,
@@ -155,33 +59,103 @@
     "B.Tech/BE",
     "MBBS/Medical",
     "B.Ed/Teaching",
-    "LLB/Law",
     "CA/CMA/CS",
     "Post Graduate",
     "PhD"
    ],
    "categories_mentioned": [
-    "EWS",
     "ExSM",
     "OBC",
-    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 35
+   },
+   "advt_no": null,
+   "opens": "2026-12-30",
+   "closes": "2026-12-31",
+   "total": 354,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "2bbb18a58b97",
+   "title": "RML Hospital Assistant Professor Recruitment 2026 – Walk-in for 58 Posts",
+   "url": "https://rmlh.mohfw.gov.in/WriteReadData/LINKS/document%20(21)_removed71d8ac89-f740-4319-aadd-a1ecaee89cd9.pdf",
+   "page_url": "https://rmlh.mohfw.gov.in/",
+   "apply_url": null,
+   "org": "rmlh.mohfw.gov.in",
+   "source_id": "portal",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-14T12:31:37+05:30",
+   "last_seen": "2026-12-14T12:31:37+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-28",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "F.No. 11013.12/2026-ADMIN-ABVIMS/1(18))",
+    "total": 58,
+    "categories": {
+     "UR": 21,
+     "SC": 10,
+     "ST": 4,
+     "OBC": 17,
+     "EWS": 6
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
     "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "A-12016/3/2025-ADMN)",
-   "opens": null,
-   "closes": "2026-12-19",
-   "total": 871,
+   "advt_no": null,
+   "total": 58,
    "categories": {
-    "UR": 22,
-    "SC": 14,
-    "ST": 12,
-    "OBC": 20,
-    "EWS": 9
+    "UR": 60,
+    "SC": 28,
+    "ST": 31,
+    "OBC": 91,
+    "EWS": 31
    },
-   "details_from": "portal",
-   "verify_attempts": 1
+   "verified_via": "direct"
   }
  ]
 }
