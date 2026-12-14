@@ -1,29 +1,71 @@
 {
- "updated_at": "2026-12-14T17:58:14+05:30",
+ "updated_at": "2026-12-14T18:28:27+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-14T17:58:14+05:30",
+   "id": "4681487f7668",
+   "title": "HPPSC Assistant Professor Recruitment 2026",
+   "url": "https://hppsc.hp.gov.in/CommonControls/ViewCMSFile?qs=KI3gZ53zz1wSGo29lXLTBfw1DHezN8KfEg%2BrikZhi%2FLLqiZME0%2BQRfdkGlH8WWhtuxP6%2F4K2nOe%2BD%2B2Cv88D1lOGb1tuuJwdTVT%2Bqo3ITq4%3D",
+   "page_url": "http://www.hppsc.hp.gov.in/hppsc",
+   "apply_url": "http://www.hppsc.hp.gov.in/hppsc",
+   "org": "HPPSC",
+   "source_id": "hppsc",
+   "sector": "State PSC",
+   "state": "Himachal Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-14T18:28:27+05:30",
+   "last_seen": "2026-12-14T18:28:27+05:30",
    "baseline": false,
-   "id": "407209ae1fb4",
-   "title": "Re-opening of Correction Window for Category Correction for Eligible Candidates of Himachal Pradesh for Joint CSIR-UGC NET December 2026. Read More",
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261214174712.pdf",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "admit_card",
-   "last_seen": "2026-12-14T17:58:14+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2027-01-31",
+    "education": [
+     "10th",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "69/12-2026",
+    "total": 1
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "OBC",
+    "SC",
+    "ST"
+   ],
    "age": {},
-   "advt_no": null
+   "advt_no": "69/12-2026",
+   "opens": null,
+   "closes": "2027-01-31",
+   "total": 1,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
