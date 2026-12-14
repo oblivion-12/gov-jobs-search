@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-14T14:32:32+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-14T14:32:32+05:30",
-   "baseline": false,
-   "id": "62aa4a43314b",
-   "title": "Public notice regarding Delay in Delivery of International Mail to USA and Great Britain (opens in a new tab)",
-   "url": "https://www.indiapost.gov.in/api/documents/file/10048w60uwhx3h2c901udc04p3a07h3u0s5e80iqmj04nyd3ctfu3n3v83ct1c",
-   "page_url": "https://www.indiapost.gov.in/",
-   "org": "India Post",
-   "source_id": "indiapost",
-   "sector": "Postal",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-14T14:32:32+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-14T15:02:58+05:30",
+ "jobs": []
 }
