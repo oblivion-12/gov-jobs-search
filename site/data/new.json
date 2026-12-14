@@ -1,31 +1,4 @@
 {
- "updated_at": "2026-12-14T16:57:52+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-14T16:57:52+05:30",
-   "baseline": false,
-   "id": "61ab69542310",
-   "title": "Re-opening of Correction Window of NIFTEE-2027 for Category Correction for Eligible Scheduled Tribe(ST) Candidates of Himachal Pradesh-reg. Read More",
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261214165053.pdf",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "admit_card",
-   "last_seen": "2026-12-14T16:57:52+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2027-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-14T17:28:02+05:30",
+ "jobs": []
 }
