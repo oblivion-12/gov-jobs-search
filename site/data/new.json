@@ -1,4 +1,353 @@
 {
- "updated_at": "2026-12-15T21:24:26+05:30",
- "jobs": []
+ "updated_at": "2026-12-15T21:54:37+05:30",
+ "jobs": [
+  {
+   "id": "4dfa99819714",
+   "title": "KMSCL Recruitment 2026",
+   "url": "https://cmd.kerala.gov.in/wp-content/uploads/2026/12/KMSCL-Recruitment-Notification-Final.pdf",
+   "page_url": "https://www.cmd.kerala.gov.in",
+   "apply_url": null,
+   "org": "cmd.kerala.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Kerala",
+   "type": "recruitment",
+   "first_seen": "2026-12-15T21:54:37+05:30",
+   "last_seen": "2026-12-15T21:54:37+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-15",
+    "closes": "2026-12-22",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Pharmacy",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 20
+    },
+    "advt_no": "KMSCL/CMD/002/2026)",
+    "total": 108
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-15",
+   "closes": "2026-12-22",
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Pharmacy",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 20
+   },
+   "advt_no": null,
+   "verified_via": "direct"
+  },
+  {
+   "id": "9af99b1455d2",
+   "title": "CGSSB Sub Engineer Recruitment 2026-27",
+   "url": "https://cgssb.cgstate.gov.in/uploads/posts/1797330054286-407774679.pdf",
+   "page_url": "https://cgssb.cgstate.gov.in",
+   "apply_url": "https://vyapamprofile.cgstate.gov.in/online/",
+   "org": "cgssb.cgstate.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Chhattisgarh",
+   "type": "recruitment",
+   "first_seen": "2026-12-15T21:54:37+05:30",
+   "last_seen": "2026-12-15T21:54:37+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-15",
+    "closes": "2027-01-08",
+    "education": [
+     "Diploma",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "total": 260
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": "2026-12-15",
+   "closes": "2027-01-08",
+   "total": 260,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "61c7416c175a",
+   "title": "GSSC Group C Recruitment 2026-27",
+   "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+   "page_url": "https://gssc.goa.gov.in",
+   "apply_url": "https://cbes.goa.gov.in/advertisement",
+   "org": "gssc.goa.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Goa",
+   "type": "recruitment",
+   "first_seen": "2026-12-15T21:54:37+05:30",
+   "last_seen": "2026-12-15T21:54:37+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-14",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-04",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "No.1/198/2026-GSSC/1231)",
+    "categories": {
+     "UR": 372,
+     "SC": 11,
+     "ST": 76,
+     "OBC": 169,
+     "EWS": 48
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2027-01-04",
+   "education": [
+    "10th",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "5 OF YEAR 2026",
+   "total": 507,
+   "categories": {
+    "UR": 39,
+    "ST": 6,
+    "OBC": 17,
+    "EWS": 3
+   },
+   "verified_via": "direct"
+  },
+  {
+   "id": "c57288ef501a",
+   "title": "Samagra Shiksha Kalahandi SRP Recruitment 2026-27",
+   "url": "https://kalahandi.odisha.gov.in/sites/default/files/2026-12/3347%20Notification.pdf",
+   "page_url": "https://kalahandi.odisha.gov.in",
+   "apply_url": null,
+   "org": "kalahandi.odisha.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Odisha",
+   "type": "recruitment",
+   "first_seen": "2026-12-15T21:54:37+05:30",
+   "last_seen": "2026-12-15T21:54:37+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-15",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching",
+     "CA/CMA/CS"
+    ],
+    "advt_no": "552/PCD/26)",
+    "total": 3304
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
+  },
+  {
+   "id": "451b2755742a",
+   "title": "GSSC Veterinary Assistant Recruitment 2026-27",
+   "url": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
+   "page_url": "https://gssc.goa.gov.in",
+   "apply_url": "https://cbes.goa.gov.in/advertisement",
+   "org": "gssc.goa.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Goa",
+   "type": "recruitment",
+   "first_seen": "2026-12-15T21:54:37+05:30",
+   "last_seen": "2026-12-15T21:54:37+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-15",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-05",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 56
+    },
+    "advt_no": "6 OF YEAR 2026 / No.1/200/2026-GSSC/1233)",
+    "total": 3304,
+    "categories": {
+     "UR": 15,
+     "SC": 1,
+     "ST": 5,
+     "OBC": 9,
+     "EWS": 2
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2027-01-05",
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "6 OF YEAR 2026",
+   "total": 27,
+   "categories": {
+    "UR": 15,
+    "SC": 1,
+    "ST": 5,
+    "OBC": 9,
+    "EWS": 2
+   },
+   "verified_via": "direct"
+  }
+ ]
 }
