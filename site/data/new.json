@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-15T19:53:55+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-15T19:53:55+05:30",
-   "baseline": false,
-   "id": "e82dc561db78",
-   "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR VARIOUS POSTS AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01, 02 AND 03 OF POLICE DEPARTMENT, HARYANA",
-   "url": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-7a0502250030/result",
-   "page_url": "https://www.hssc.gov.in/",
-   "org": "HSSC",
-   "source_id": "hssc",
-   "sector": "State SSB",
-   "state": "Haryana",
-   "type": "result",
-   "last_seen": "2026-12-15T19:53:55+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": "01/2026"
-  }
- ]
+ "updated_at": "2026-12-15T20:24:05+05:30",
+ "jobs": []
 }
