@@ -1,4 +1,110 @@
 {
- "updated_at": "2026-12-15T14:21:51+05:30",
- "jobs": []
+ "updated_at": "2026-12-15T14:52:00+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-15T14:52:00+05:30",
+   "baseline": false,
+   "id": "b2f65691561d",
+   "title": "NOTICE in continuation of earlier notice dated 06.11.2026 for the post of Investigator, post code - 42/24. Date: 15-12-2026 | 352.3 KB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_12.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-15T14:52:00+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-15",
+   "opens": "2026-12-30",
+   "closes": "2026-12-30",
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "TICE in continuation of earlier notice"
+  },
+  {
+   "id": "980f582479dd",
+   "title": "BHEL Recruitment 2026",
+   "url": "https://careers.bhel.in/static/Advertisement%20SBD%2025112026.pdf",
+   "page_url": "https://careers.bhel.in",
+   "apply_url": null,
+   "org": "BHEL",
+   "source_id": "bhel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-15T14:52:00+05:30",
+   "last_seen": "2026-12-15T14:52:00+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-11-25",
+    "closes": "2026-12-23",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 32
+    },
+    "total": 6
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 32
+   },
+   "advt_no": null,
+   "opens": "2026-11-25",
+   "closes": "2026-12-23",
+   "total": 6,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
