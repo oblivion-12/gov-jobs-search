@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-15T15:52:23+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-15T15:52:23+05:30",
-   "baseline": false,
-   "id": "047c584d07d0",
-   "title": "PUBLIC NOTICE TO THE MALE ABSENTEE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR THE POST OF FOREST GUARD OF FOREST DEPARTMENT AGAINST ADVT. NO. 04/2026 | 2026-12-15",
-   "url": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-792461460028/publicNotice",
-   "page_url": "https://www.hssc.gov.in/",
-   "org": "HSSC",
-   "source_id": "hssc",
-   "sector": "State SSB",
-   "state": "Haryana",
-   "type": "calendar",
-   "last_seen": "2026-12-15T15:52:23+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2015-12-26",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": "12/2024"
-  }
- ]
+ "updated_at": "2026-12-15T16:22:38+05:30",
+ "jobs": []
 }
