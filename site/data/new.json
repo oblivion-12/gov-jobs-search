@@ -1,4 +1,74 @@
 {
- "updated_at": "2026-12-15T18:23:29+05:30",
- "jobs": []
+ "updated_at": "2026-12-15T18:53:35+05:30",
+ "jobs": [
+  {
+   "id": "150ff5921e27",
+   "title": "BSF SI LDCE Recruitment 2026 – Apply Online for 1167 Sub-Inspector Posts (Last Date Extended)",
+   "url": "https://rectt.bsf.gov.in/static/pdf/6c5388f1-8561-43f0-ac41-ae51432b3b8b.pdf?rel=2026-11-12",
+   "page_url": "https://bsf.mha.gov.in",
+   "apply_url": null,
+   "org": "BSF",
+   "source_id": "bsf",
+   "sector": "Police/CAPF",
+   "state": "All India",
+   "type": "corrigendum",
+   "first_seen": "2026-12-15T18:53:35+05:30",
+   "last_seen": "2026-12-15T18:53:35+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2012-11-26",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-11-12",
+    "closes": "2026-12-15",
+    "education": [
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 32
+    },
+    "total": 1167
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 32
+   },
+   "advt_no": null,
+   "opens": "2026-11-12",
+   "closes": "2026-12-15",
+   "total": 1167,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
