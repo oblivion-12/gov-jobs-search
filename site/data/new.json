@@ -1,91 +1,19 @@
 {
- "updated_at": "2026-12-16T21:10:28+05:30",
+ "updated_at": "2026-12-16T21:40:58+05:30",
  "jobs": [
   {
-   "id": "49744a9ec8a6",
-   "title": "Collector Office Palghar Revenue Servant Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3a9a1d5317a33ae8cef33961c34144f84/uploads/2026/12/17973981722855.pdf",
-   "page_url": "https://palghar.gov.in",
+   "id": "1027c3699c6c",
+   "title": "SJVN Apprentice Recruitment 2026",
+   "url": "https://www.sjvn.nic.in/sites/default/files/2026-12/Notice-Extension_0.pdf",
+   "page_url": "https://sjvn.nic.in",
    "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
+   "org": "sjvn.nic.in",
    "source_id": "portal",
    "sector": "Other",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-16T21:10:28+05:30",
-   "last_seen": "2026-12-16T21:10:28+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-31",
-    "education": [
-     "10th",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Pharmacy",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 41
-    },
-    "total": 1393
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Pharmacy",
-    "CA/CMA/CS",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 41
-   },
-   "advt_no": null,
-   "opens": null,
-   "closes": "2026-12-31",
-   "total": 1393,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "826f26a59dee",
-   "title": "Collector Office Nashik Revenue Servant Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3b3967a0e938dc2a6340e258630febd5a/uploads/2026/12/17972517274421.pdf",
-   "page_url": "https://nashik.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-16T21:10:28+05:30",
-   "last_seen": "2026-12-16T21:10:28+05:30",
+   "first_seen": "2026-12-16T21:40:58+05:30",
+   "last_seen": "2026-12-16T21:40:58+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
@@ -95,20 +23,26 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-31",
+    "opens": "2026-11-18",
+    "closes": "2026-12-16",
     "education": [
      "10th",
+     "12th",
+     "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "Pharmacy",
      "CA/CMA/CS",
      "Post Graduate"
     ],
     "categories_mentioned": [
-     "SC"
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
     ],
-    "advt_no": "02/2026)",
+    "advt_no": "128/2026)",
     "total": 1393
    },
    "verification": "official_file",
@@ -116,13 +50,11 @@
    "details_from": "official",
    "verify_attempts": 1,
    "opens": null,
-   "closes": null,
+   "closes": "2026-12-28",
    "education": [],
-   "categories_mentioned": [
-    "EWS"
-   ],
+   "categories_mentioned": [],
    "age": {},
-   "advt_no": null,
+   "advt_no": "128/2026",
    "verified_via": "direct"
   }
  ]
