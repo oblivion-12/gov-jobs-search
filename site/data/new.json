@@ -1,177 +1,79 @@
 {
- "updated_at": "2026-12-16T20:09:54+05:30",
+ "updated_at": "2026-12-16T20:40:07+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-16T20:09:54+05:30",
-   "baseline": false,
-   "id": "7a983fdd2ea2",
-   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (हिन्दी) के पद हेतु चयन पैनल। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/20261216100.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
+   "id": "f6dbe681047a",
+   "title": "MDL Apprentice Recruitment 2026-27",
+   "url": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+   "page_url": "https://mazagondock.in",
+   "apply_url": null,
+   "org": "Mazagon Dock",
+   "source_id": "mdl",
+   "sector": "PSU",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-16T20:09:54+05:30",
+   "first_seen": "2026-12-16T20:40:07+05:30",
+   "last_seen": "2026-12-16T20:40:07+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": "2023-05-02",
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-17",
+    "closes": "2027-01-06",
+    "education": [
+     "10th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Pharmacy",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 27
+    },
+    "advt_no": "ADVT/MDLATS/2/2026)",
+    "total": 1393
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-17",
+   "closes": "2027-01-06",
    "education": [
+    "12th",
+    "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "B.Ed/Teaching",
-    "Post Graduate"
+    "CA/CMA/CS"
    ],
    "categories_mentioned": [
     "EWS",
     "OBC",
+    "PwBD",
     "SC",
     "ST"
    ],
-   "age": {},
-   "advt_no": "01/2025"
-  },
-  {
-   "first_seen": "2026-12-16T20:09:54+05:30",
-   "baseline": false,
-   "id": "e72a1e567940",
-   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (इतिहास) के पद हेतु चयन पैनल। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121650.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-16T20:09:54+05:30",
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": "2023-05-02",
-   "education": [
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "B.Ed/Teaching",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "01/2025"
-  },
-  {
-   "first_seen": "2026-12-16T20:09:54+05:30",
-   "baseline": false,
-   "id": "96a479e289e3",
-   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (भूगोल) के पद हेतु चयन पैनल। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121647.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-16T20:09:54+05:30",
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": "2023-05-02",
-   "education": [
-    "Graduate",
-    "B.Tech/BE",
-    "B.Ed/Teaching",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "01/2025"
-  },
-  {
-   "first_seen": "2026-12-16T20:09:54+05:30",
-   "baseline": false,
-   "id": "c4db25678cdb",
-   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (अर्थशास्त्र) के पद हेतु चयन पैनल। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121634.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-16T20:09:54+05:30",
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": "2023-05-02",
-   "education": [
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "B.Ed/Teaching",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "01/2025"
-  },
-  {
-   "first_seen": "2026-12-16T20:09:54+05:30",
-   "baseline": false,
-   "id": "54fd4606c406",
-   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (वाणिज्य) के पद हेतु चयन पैनल। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121663.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-16T20:09:54+05:30",
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": "2023-05-02",
-   "education": [
-    "Graduate",
-    "B.Tech/BE",
-    "B.Ed/Teaching",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "01/2025"
+   "age": {
+    "min": 18,
+    "max": 27
+   },
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
