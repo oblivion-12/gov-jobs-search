@@ -1,4 +1,58 @@
 {
- "updated_at": "2026-12-16T19:20:57+05:30",
- "jobs": []
+ "updated_at": "2026-12-16T19:51:19+05:30",
+ "jobs": [
+  {
+   "id": "f782dae407e0",
+   "title": "UPSSSC One Time Registration OTR Online Form 2026",
+   "url": "https://upsssc.gov.in//ViewPdf.aspx?vQdfpvQO4+Tob0M4dJmvy9NBkmWbQ/siLnbNOKW2YU8=",
+   "page_url": "https://upsssc.gov.in/OTR/otr/OTRModifyLogin.aspx",
+   "apply_url": "https://upsssc.gov.in/otr/",
+   "org": "UPSSSC",
+   "source_id": "upsssc",
+   "sector": "State SSB",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-16T19:51:19+05:30",
+   "last_seen": "2026-12-16T19:51:19+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-07-14",
+    "education": [
+     "8th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ]
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": "2026-07-14",
+   "closes": null,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
