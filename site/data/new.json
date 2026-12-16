@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-16T16:20:02+05:30",
+ "updated_at": "2026-12-16T16:50:06+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-16T16:20:02+05:30",
+   "first_seen": "2026-12-16T16:50:06+05:30",
    "baseline": false,
-   "id": "0316e62f4d2e",
-   "title": "शल्य चिकित्सा विभाग, एम्स में अस्थायी पद हेतु आवेदन आमंत्रित किए जाते हैApplications are invited for temporary post (Project Research Scientist-III) in Dept. of Surgical Disciplines, AIIMS",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25433",
+   "id": "d78221aab628",
+   "title": "डॉ.बी.आर.ए.आई.आर.सी.एच, रेडियोडायग्रोसिस विभाग, एम्स में पद (डेटा एंट्री आंपेटर) हेतु आवेदन आमंत्रित किए जाते है/Applications are invited of post (D.E.O) at Dr-BRA-IRCH, Radiodiagnosis, AIIMS ( Project Code - T316)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25435",
    "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
    "org": "AIIMS New Delhi",
    "source_id": "aiimsdelhi",
    "sector": "Medical",
    "state": "Delhi",
    "type": "recruitment",
-   "last_seen": "2026-12-16T16:20:02+05:30",
+   "last_seen": "2026-12-16T16:50:06+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-19",
+   "posted": "2026-12-29",
    "opens": null,
    "closes": null,
    "education": [],
@@ -26,28 +26,85 @@
    "advt_no": null
   },
   {
-   "first_seen": "2026-12-16T16:20:02+05:30",
+   "first_seen": "2026-12-16T16:50:06+05:30",
    "baseline": false,
-   "id": "a35b23bd55e2",
-   "title": "Click here to view/downlaod Corrigendum to the cut-off marks published on 21.10.2026",
-   "url": "https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf",
-   "page_url": "https://www.rrc-wr.com/",
-   "org": "RRC Western Railway",
-   "source_id": "rrcwr",
-   "sector": "Railway",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-16T16:20:02+05:30",
+   "id": "ee0c35dd8b4c",
+   "title": "आईसीएमआर रिसर्च प्रोजेक्ट के तहत निम्मलिखित पदों हेतु आवेदन आमंत्रित किए जाते है/Applications are invited for following post under ICMR funded research project at Stem Cell Facility, AIIMS",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25439",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-16T16:50:06+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-10-21",
+   "posted": "2027-01-15",
    "opens": null,
    "closes": null,
    "education": [],
    "categories_mentioned": [],
    "age": {},
    "advt_no": null
+  },
+  {
+   "id": "ea1e5e11d065",
+   "title": "RBI Medical Consultant Recruitment 2026: Latest Vacancies, Notification, Application Form",
+   "url": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/BMCEP30112026_EN70260414704C4C6581A0B02680A3A563.PDF",
+   "page_url": "https://www.rbi.org.in/",
+   "apply_url": null,
+   "org": "Reserve Bank of India",
+   "source_id": "rbi",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-16T16:50:06+05:30",
+   "last_seen": "2026-12-16T16:50:06+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "closes": "2026-12-30",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC"
+    ],
+    "total": 2
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-30",
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Pharmacy",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
