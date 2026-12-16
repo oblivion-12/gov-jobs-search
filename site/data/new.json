@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-16T11:48:07+05:30",
- "jobs": []
+ "updated_at": "2026-12-16T12:18:20+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-16T12:18:20+05:30",
+   "baseline": false,
+   "id": "a4a07ced2472",
+   "title": "Download e-Admit card for the Posts code 813/24 for Second Tier PET/Skill Test",
+   "url": "https://dsssbonline.nic.in/AdmitCardEntry.aspx",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "admit_card",
+   "last_seen": "2026-12-16T12:18:20+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
