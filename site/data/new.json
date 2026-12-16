@@ -1,45 +1,30 @@
 {
- "updated_at": "2026-12-16T19:51:19+05:30",
+ "updated_at": "2026-12-16T20:09:54+05:30",
  "jobs": [
   {
-   "id": "f782dae407e0",
-   "title": "UPSSSC One Time Registration OTR Online Form 2026",
-   "url": "https://upsssc.gov.in//ViewPdf.aspx?vQdfpvQO4+Tob0M4dJmvy9NBkmWbQ/siLnbNOKW2YU8=",
-   "page_url": "https://upsssc.gov.in/OTR/otr/OTRModifyLogin.aspx",
-   "apply_url": "https://upsssc.gov.in/otr/",
-   "org": "UPSSSC",
-   "source_id": "upsssc",
-   "sector": "State SSB",
-   "state": "Uttar Pradesh",
-   "type": "recruitment",
-   "first_seen": "2026-12-16T19:51:19+05:30",
-   "last_seen": "2026-12-16T19:51:19+05:30",
+   "first_seen": "2026-12-16T20:09:54+05:30",
    "baseline": false,
+   "id": "7a983fdd2ea2",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (हिन्दी) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/20261216100.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-16T20:09:54+05:30",
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "SarkariResult"
-   ],
-   "reported": {
-    "opens": "2026-07-14",
-    "education": [
-     "8th",
-     "B.Tech/BE"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ]
-   },
-   "verification": "official_link",
-   "hidden": false,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": "2023-05-02",
    "education": [
-    "8th",
-    "B.Tech/BE"
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "Post Graduate"
    ],
    "categories_mentioned": [
     "EWS",
@@ -48,11 +33,145 @@
     "ST"
    ],
    "age": {},
-   "advt_no": null,
-   "opens": "2026-07-14",
-   "closes": null,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": "01/2025"
+  },
+  {
+   "first_seen": "2026-12-16T20:09:54+05:30",
+   "baseline": false,
+   "id": "e72a1e567940",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (इतिहास) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121650.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-16T20:09:54+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": "2023-05-02",
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "01/2025"
+  },
+  {
+   "first_seen": "2026-12-16T20:09:54+05:30",
+   "baseline": false,
+   "id": "96a479e289e3",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (भूगोल) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121647.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-16T20:09:54+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": "2023-05-02",
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "01/2025"
+  },
+  {
+   "first_seen": "2026-12-16T20:09:54+05:30",
+   "baseline": false,
+   "id": "c4db25678cdb",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (अर्थशास्त्र) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121634.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-16T20:09:54+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": "2023-05-02",
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "01/2025"
+  },
+  {
+   "first_seen": "2026-12-16T20:09:54+05:30",
+   "baseline": false,
+   "id": "54fd4606c406",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (वाणिज्य) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121663.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-16T20:09:54+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": "2023-05-02",
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "01/2025"
   }
  ]
 }
