@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-16T15:49:41+05:30",
- "jobs": []
+ "updated_at": "2026-12-16T16:20:02+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-16T16:20:02+05:30",
+   "baseline": false,
+   "id": "0316e62f4d2e",
+   "title": "शल्य चिकित्सा विभाग, एम्स में अस्थायी पद हेतु आवेदन आमंत्रित किए जाते हैApplications are invited for temporary post (Project Research Scientist-III) in Dept. of Surgical Disciplines, AIIMS",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25433",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-16T16:20:02+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-19",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-16T16:20:02+05:30",
+   "baseline": false,
+   "id": "a35b23bd55e2",
+   "title": "Click here to view/downlaod Corrigendum to the cut-off marks published on 21.10.2026",
+   "url": "https://www.rrc-wr.com/rrwc/Files/c204a68b-ca68-4ee2-96b2-bdf9b0d38d30.pdf",
+   "page_url": "https://www.rrc-wr.com/",
+   "org": "RRC Western Railway",
+   "source_id": "rrcwr",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-16T16:20:02+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-10-21",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
