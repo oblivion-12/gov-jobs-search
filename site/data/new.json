@@ -1,309 +1,19 @@
 {
- "updated_at": "2026-12-17T12:08:04+05:30",
+ "updated_at": "2026-12-17T12:38:10+05:30",
  "jobs": [
   {
-   "id": "9331c5745be4",
-   "title": "Kanchipuram District Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s31543843a4723ed2ab08e18053ae6dc5b/uploads/2026/12/17973990737137.pdf",
-   "page_url": "https://www.tnrd.tn.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-17T12:08:04+05:30",
-   "last_seen": "2026-12-17T12:08:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-12",
-    "closes": "2026-12-26",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "CA/CMA/CS"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "total": 3304
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "8th",
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "CA/CMA/CS"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 35
-   },
-   "advt_no": null,
-   "opens": "2026-12-12",
-   "closes": "2026-12-26",
-   "total": 3304,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "347f83751694",
-   "title": "TNRD Chengalpattu Village Panchayat Secretary Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17972437119124.pdf",
-   "page_url": "https://www.tnrd.tn.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-17T12:08:04+05:30",
-   "last_seen": "2026-12-17T12:08:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-26",
-    "education": [
-     "8th",
-     "10th",
-     "Graduate"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "total": 73
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": null,
-   "closes": null,
-   "education": [
-    "Graduate"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
-  },
-  {
-   "id": "0787d29d2f46",
-   "title": "Akola District Administration Mahasul Sevak Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3f0e52b27a7a5d6a1a87373dffa53dbe5/uploads/2026/12/17973373515646.pdf",
-   "page_url": "https://akola.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-17T12:08:04+05:30",
-   "last_seen": "2026-12-17T12:08:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-16",
-    "closes": "2026-12-31",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "CA/CMA/CS"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 41
-    },
-    "total": 3304
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "CA/CMA/CS"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 41
-   },
-   "advt_no": null,
-   "opens": "2026-12-16",
-   "closes": "2026-12-31",
-   "total": 3304,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "cda4cee94933",
-   "title": "ESIC Ludhiana Recruitment 2026",
-   "url": "https://esic.gov.in/attachments/recruitmentfile/ROLLING_ADVERTISEMENT_FOR_RECRUITMENT_OF_TEACHING_FACULTY_TUTORS_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1797407813.pdf",
-   "page_url": "https://www.mcludhiana.esic.gov.in",
-   "apply_url": null,
-   "org": "ESIC",
-   "source_id": "esic",
+   "id": "37dbc03dbf07",
+   "title": "AIIMS Delhi Junior Resident Recruitment 2026",
+   "url": "https://rrpdocuments.aiimsexams.ac.in/1797432885157-761401498.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261217%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T063034Z&X-Amz-Expires=604800&X-Amz-Signature=7504e6716958562be51b8cab7f92cef49cc3c19d12eebe82bbda6e3db32a64f6&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
+   "page_url": "https://www.aiimsexams.ac.in",
+   "apply_url": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
+   "org": "AIIMS (NORCET & recruitment)",
+   "source_id": "aiimsexams",
    "sector": "Medical",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-17T12:08:04+05:30",
-   "last_seen": "2026-12-17T12:08:04+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2026-12-20",
-    "education": [
-     "Diploma",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Pharmacy",
-     "B.Ed/Teaching"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "total": 871,
-    "categories": {
-     "UR": 9,
-     "SC": 6,
-     "ST": 3,
-     "OBC": 71,
-     "EWS": 58,
-     "PwBD": 40
-    }
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "Diploma",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Pharmacy",
-    "B.Ed/Teaching"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": null,
-   "opens": null,
-   "closes": "2026-12-20",
-   "total": 871,
-   "categories": {
-    "UR": 9,
-    "SC": 6,
-    "ST": 3,
-    "OBC": 71,
-    "EWS": 58,
-    "PwBD": 40
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "4989753892d7",
-   "title": "Revenue Department Ahilyanagar Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s345fbc6d3e05ebd93369ce542e8f2322d/uploads/2026/12/17974174114207.pdf",
-   "page_url": "https://ahilyanagar.maharashtra.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-17T12:08:04+05:30",
-   "last_seen": "2026-12-17T12:08:04+05:30",
+   "first_seen": "2026-12-17T12:38:10+05:30",
+   "last_seen": "2026-12-17T12:38:10+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
@@ -314,7 +24,7 @@
    ],
    "reported": {
     "opens": "2026-12-16",
-    "closes": "2026-12-31",
+    "closes": "2026-12-30",
     "education": [
      "Graduate",
      "B.Tech/BE",
@@ -322,33 +32,45 @@
     ],
     "categories_mentioned": [
      "EWS",
-     "ExSM",
      "OBC",
+     "PwBD",
      "SC",
      "ST"
     ],
-    "age": {
-     "min": 18,
-     "max": 41
-    },
-    "advt_no": "01/2026)",
-    "total": 109
+    "advt_no": "F.01/2027-AS/JR)",
+    "total": 220,
+    "categories": {
+     "UR": 90,
+     "SC": 36,
+     "ST": 16,
+     "OBC": 57,
+     "EWS": 21
+    }
    },
    "verification": "official_file",
    "hidden": false,
    "details_from": "official",
    "verify_attempts": 1,
-   "opens": null,
-   "closes": null,
-   "education": [],
+   "opens": "2026-12-31",
+   "closes": "2027-06-30",
+   "education": [
+    "10th",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate"
+   ],
    "categories_mentioned": [
     "EWS",
     "OBC",
+    "PwBD",
     "SC",
     "ST"
    ],
    "age": {},
    "advt_no": null,
+   "total": 212,
    "verified_via": "direct"
   }
  ]
