@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-17T10:37:36+05:30",
+ "updated_at": "2026-12-17T11:07:40+05:30",
  "jobs": [
   {
-   "id": "e470f9c471e2",
-   "title": "UPESSC TGT Recruitment 2026 Reopened",
-   "url": "https://upessc.up.gov.in/Notice/aec5-43c1-45ff-d26e-3fc3.pdf",
-   "page_url": "https://upessc.up.gov.in/",
+   "id": "71af316984fc",
+   "title": "NCCS Recruitment 2026",
+   "url": "https://nccs.gov.in/public/latest_updates/Deputation%20Vacancy%20Circular.pdf",
+   "page_url": "https://nccs.gov.in",
    "apply_url": null,
-   "org": "upessc.up.gov.in",
+   "org": "nccs.gov.in",
    "source_id": "portal",
-   "sector": "Teaching",
-   "state": "Uttar Pradesh",
+   "sector": "Other",
+   "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-17T10:37:36+05:30",
-   "last_seen": "2026-12-17T10:37:36+05:30",
+   "first_seen": "2026-12-17T11:07:40+05:30",
+   "last_seen": "2026-12-17T11:07:40+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -23,10 +23,8 @@
     "FreeJobAlert"
    ],
    "reported": {
-    "opens": "2026-12-18",
-    "closes": "2026-12-18",
+    "closes": "2026-12-31",
     "education": [
-     "10th",
      "12th",
      "Diploma",
      "Graduate",
@@ -35,23 +33,17 @@
      "Post Graduate"
     ],
     "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
+     "SC"
     ],
     "age": {
-     "min": 21,
-     "max": 62
+     "max": 56
     },
-    "advt_no": "07/2026 (TGT) to 28 November 2026",
-    "total": 17735
+    "advt_no": "NCCS/HQ/Establishment/2025-26-(Part-1)/53",
+    "total": 2026
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "10th",
     "12th",
     "Diploma",
     "Graduate",
@@ -60,22 +52,83 @@
     "Post Graduate"
    ],
    "categories_mentioned": [
+    "SC"
+   ],
+   "age": {
+    "max": 56
+   },
+   "advt_no": "NCCS/HQ/Establishment/2025-26-(Part-1)/53",
+   "opens": null,
+   "closes": "2026-12-31",
+   "total": 2026,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "3b953f5e1774",
+   "title": "Jammu and Kashmir Govt Jobs 2026: 2066 Vacancies – Apply Online",
+   "url": "https://cdn.s3waas.gov.in/s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17974008864681.pdf",
+   "page_url": "https://cdn.s3waas.gov.in/",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-17T11:07:40+05:30",
+   "last_seen": "2026-12-17T11:07:40+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-25",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 2066
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "12th",
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
     "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
     "ST"
    ],
    "age": {
-    "min": 21,
-    "max": 62
+    "min": 18,
+    "max": 37
    },
-   "advt_no": "07/2026 (TGT) to 28 November 2026",
-   "opens": "2026-12-18",
-   "closes": "2026-12-18",
-   "total": 17735,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": "TICE",
+   "total": 2066,
+   "verified_via": "direct"
   }
  ]
 }
