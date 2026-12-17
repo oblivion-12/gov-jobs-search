@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-17T14:59:18+05:30",
- "jobs": []
+ "updated_at": "2026-12-17T15:29:39+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-17T15:29:39+05:30",
+   "baseline": false,
+   "id": "86e358fe9557",
+   "title": "Advertisement No. 33/2026 regarding Walk-in Interview for Re-employment of Retired Government Employees (TWD) in Electrical Department of DFCCIL",
+   "url": "https://dfccil.com/upload/Advt-No-33_2026_GDFX.pdf",
+   "page_url": "https://dfccil.com/",
+   "org": "DFCCIL",
+   "source_id": "dfccil",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-17T15:29:39+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-17",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-17T15:29:39+05:30",
+   "baseline": false,
+   "id": "7b1bf4bf4a30",
+   "title": "Advertisement No. 32/2026 regarding Walk-in Interview for Re-employment of Retired Government Employees in Mechanical Department of DFCCIL",
+   "url": "https://dfccil.com/upload/Advt-No-32_2026_WKUS.pdf",
+   "page_url": "https://dfccil.com/",
+   "org": "DFCCIL",
+   "source_id": "dfccil",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-17T15:29:39+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-17",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
