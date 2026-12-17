@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-17T19:31:19+05:30",
+ "updated_at": "2026-12-17T20:01:30+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-17T19:31:19+05:30",
+   "first_seen": "2026-12-17T20:01:30+05:30",
    "baseline": false,
-   "id": "3d28959cf94a",
-   "title": "Link to view Score Card of Written Test for the posts of Assistant Director (Ex-cadre), Supreme Court Museum and Senior Court Assistant (Ex-cadre), Supreme Court Museum held on 27.10.2026",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739.pdf",
-   "page_url": "https://www.sci.gov.in/recruitments/",
-   "org": "Supreme Court of India",
-   "source_id": "sci",
-   "sector": "Judiciary",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-17T19:31:19+05:30",
+   "id": "9e79e8a37b51",
+   "title": "मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती 2025 के अन्तर्गत रिट याचिकाओं में पारित आदेशों के अनुपालन में अभ्यर्थियों की शारीरिक दक्षता परीक्षा के आयोजन के सम्बन्ध में सम्बन्ध में सूचना / विज्ञप्ति",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf",
+   "page_url": "https://uppbpb.gov.in/",
+   "org": "UP Police Recruitment Board",
+   "source_id": "upprpb",
+   "sector": "Police/CAPF",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "last_seen": "2026-12-17T20:01:30+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-26",
+   "posted": "2025-01-01",
    "opens": null,
    "closes": null,
    "education": [],
@@ -26,28 +26,48 @@
    "advt_no": null
   },
   {
-   "first_seen": "2026-12-17T19:31:19+05:30",
-   "baseline": false,
-   "id": "15ac9e98a66b",
-   "title": "Link to view Score Card for the posts of Junior Court Assistant-cum-Junior Programmer and Senior Court Assistant-cum-Senior Programmer held on 21.10.2026 and 02.11.2026, respectively",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121739-1.pdf",
-   "page_url": "https://www.sci.gov.in/recruitments/",
-   "org": "Supreme Court of India",
-   "source_id": "sci",
-   "sector": "Judiciary",
+   "id": "8d4e9334eed1",
+   "title": "NMDC Junior Engineer Recruitment 2027",
+   "url": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/f81e4243b87e4063a5fc026efab1b35c_20261217134456272.pdf",
+   "page_url": "https://www.nmdc.co.in/",
+   "apply_url": "https://www.nmdc.co.in/careers",
+   "org": "NMDC",
+   "source_id": "nmdc",
+   "sector": "PSU",
    "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-17T19:31:19+05:30",
+   "type": "recruitment",
+   "first_seen": "2026-12-17T20:01:30+05:30",
+   "last_seen": "2026-12-17T20:01:30+05:30",
+   "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-26",
+   "posted": "2027-01-01",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-12-24",
+    "education": [
+     "Diploma",
+     "B.Tech/BE"
+    ],
+    "total": 208
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
    "opens": null,
    "closes": null,
-   "education": [],
+   "education": [
+    "Diploma",
+    "B.Tech/BE"
+   ],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": null
+   "advt_no": "07/2026",
+   "verified_via": "direct"
   }
  ]
 }
