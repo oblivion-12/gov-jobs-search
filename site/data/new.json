@@ -1,58 +1,40 @@
 {
- "updated_at": "2026-12-17T20:01:30+05:30",
+ "updated_at": "2026-12-17T20:31:47+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-17T20:01:30+05:30",
-   "baseline": false,
-   "id": "9e79e8a37b51",
-   "title": "मा० उच्च न्यायालय, इलाहाबाद / मा० उच्च न्यायालय, लखनऊ खण्डपीठ, लखनऊ द्वारा उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती 2025 के अन्तर्गत रिट याचिकाओं में पारित आदेशों के अनुपालन में अभ्यर्थियों की शारीरिक दक्षता परीक्षा के आयोजन के सम्बन्ध में सम्बन्ध में सूचना / विज्ञप्ति",
-   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/C25f58a38de-4eb0-4670-84a7-ac983ef21001.pdf",
-   "page_url": "https://uppbpb.gov.in/",
-   "org": "UP Police Recruitment Board",
-   "source_id": "upprpb",
-   "sector": "Police/CAPF",
-   "state": "Uttar Pradesh",
-   "type": "recruitment",
-   "last_seen": "2026-12-17T20:01:30+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2025-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "id": "8d4e9334eed1",
-   "title": "NMDC Junior Engineer Recruitment 2027",
-   "url": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/f81e4243b87e4063a5fc026efab1b35c_20261217134456272.pdf",
-   "page_url": "https://www.nmdc.co.in/",
-   "apply_url": "https://www.nmdc.co.in/careers",
+   "id": "b785302eecad",
+   "title": "NMDC Maintenance Assistant Recruitment 2026-27",
+   "url": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/9f7a68a8ac514f5a820c0dd16ff6e89c_20261217134654593.pdf",
+   "page_url": "https://www.nmdc.co.in",
+   "apply_url": null,
    "org": "NMDC",
    "source_id": "nmdc",
    "sector": "PSU",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-17T20:01:30+05:30",
-   "last_seen": "2026-12-17T20:01:30+05:30",
+   "first_seen": "2026-12-17T20:31:47+05:30",
+   "last_seen": "2026-12-17T20:31:47+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2027-01-01",
+   "posted": "2026-01-01",
    "reported_by": [
-    "IndGovtJobs"
+    "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-24",
+    "closes": "2026-12-24",
     "education": [
+     "10th",
+     "ITI",
      "Diploma",
-     "B.Tech/BE"
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "CA/CMA/CS"
     ],
-    "total": 208
+    "advt_no": "06/2026)",
+    "total": 3304
    },
    "verification": "official_file",
    "hidden": false,
@@ -61,13 +43,68 @@
    "opens": null,
    "closes": null,
    "education": [
-    "Diploma",
-    "B.Tech/BE"
+    "ITI"
    ],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": "07/2026",
+   "advt_no": "06/2026",
    "verified_via": "direct"
+  },
+  {
+   "id": "e258cd490366",
+   "title": "Indian Navy 10+2 B.Tech Cadet Entry Recruitment 2026-27",
+   "url": "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf",
+   "page_url": "https://www.joinindiannavy.gov.in",
+   "apply_url": null,
+   "org": "Indian Navy",
+   "source_id": "navy",
+   "sector": "Defence",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-17T20:31:47+05:30",
+   "last_seen": "2026-12-17T20:31:47+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-11",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "CA/CMA/CS"
+    ],
+    "total": 3304
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "CA/CMA/CS"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2027-01-11",
+   "total": 3304,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
