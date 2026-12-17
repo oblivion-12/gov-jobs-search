@@ -1,4 +1,88 @@
 {
- "updated_at": "2026-12-17T21:02:20+05:30",
- "jobs": []
+ "updated_at": "2026-12-17T21:07:21+05:30",
+ "jobs": [
+  {
+   "id": "9f00ef48093e",
+   "title": "IOCL Haldia Apprentice Recruitment 2026",
+   "url": "https://iocl.com/admin/img/Apprenticeships/Files/30185c04a1c34c0e8737f06c2a6e168b.pdf",
+   "page_url": "https://iocl.com/",
+   "apply_url": null,
+   "org": "Indian Oil (IOCL)",
+   "source_id": "iocl",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-17T21:07:21+05:30",
+   "last_seen": "2026-12-17T21:07:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-31",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "HR/RECTT/01/2026-27(APP)-II)",
+    "total": 1393,
+    "categories": {
+     "UR": 26,
+     "SC": 19,
+     "ST": 4,
+     "OBC": 18,
+     "EWS": 8,
+     "PwBD": 3
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2026-12-31",
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 24
+   },
+   "advt_no": "s.- HR/RECTT/01/2026-27(APP) -II",
+   "verified_via": "direct"
+  }
+ ]
 }
