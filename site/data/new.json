@@ -1,77 +1,170 @@
 {
- "updated_at": "2026-12-17T12:38:10+05:30",
+ "updated_at": "2026-12-17T13:08:21+05:30",
  "jobs": [
   {
-   "id": "37dbc03dbf07",
-   "title": "AIIMS Delhi Junior Resident Recruitment 2026",
-   "url": "https://rrpdocuments.aiimsexams.ac.in/1797432885157-761401498.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVRUVRLXWMSLVSAP7%2F20261217%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20261217T063034Z&X-Amz-Expires=604800&X-Amz-Signature=7504e6716958562be51b8cab7f92cef49cc3c19d12eebe82bbda6e3db32a64f6&X-Amz-SignedHeaders=host&response-content-type=application%2Fpdf",
-   "page_url": "https://www.aiimsexams.ac.in",
-   "apply_url": "https://www.aiimsexams.ac.in/advertisement/6b1faea82d7ed01f5539d826",
-   "org": "AIIMS (NORCET & recruitment)",
-   "source_id": "aiimsexams",
-   "sector": "Medical",
-   "state": "All India",
+   "first_seen": "2026-12-17T13:08:21+05:30",
+   "baseline": false,
+   "id": "636b56bde161",
+   "title": "LATEST NOTICE: उत्तर प्रदेश पुलिस उपनिरीक्षक (गोपनीय), पुलिस सहायक उपनिरीक्षक (लिपिक) एवं पुलिस सहायक उपनिरीक्षक (लेखा) के पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन",
+   "url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
+   "page_url": "https://uppbpb.gov.in/",
+   "org": "UP Police Recruitment Board",
+   "source_id": "upprpb",
+   "sector": "Police/CAPF",
+   "state": "Uttar Pradesh",
    "type": "recruitment",
-   "first_seen": "2026-12-17T12:38:10+05:30",
-   "last_seen": "2026-12-17T12:38:10+05:30",
+   "last_seen": "2026-12-17T13:08:21+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-10",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "64e7a5364c9c",
+   "title": "RSSB Junior Engineer Recruitment 2026",
+   "url": "https://rssb.rajasthan.gov.in/storage/news_item/1794922507.pdf",
+   "page_url": "https://sso.rajasthan.gov.in/",
+   "apply_url": null,
+   "org": "Rajasthan Staff Selection Board",
+   "source_id": "rssb",
+   "sector": "State SSB",
+   "state": "Rajasthan",
+   "type": "recruitment",
+   "first_seen": "2026-12-17T13:08:21+05:30",
+   "last_seen": "2026-12-17T13:08:21+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-08-16",
+    "closes": "2026-12-17",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "advt_no": "10/2026",
+    "total": 1909
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": "10/2026",
+   "opens": "2026-08-16",
+   "closes": "2026-12-17",
+   "total": 1909,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "f763354d8997",
+   "title": "Mizoram PSC High School Teacher Recruitment 2026-27",
+   "url": "https://mpsc.mizoram.gov.in/uploads/attachments/2026/12/49c910efbe1121ac6a47eae0668de543/advertisement-no-27-of-2026-27-high-school-teacher-under-school-education.pdf",
+   "page_url": "https://mpsc.mizoram.gov.in",
+   "apply_url": null,
+   "org": "Mizoram PSC",
+   "source_id": "mizopsc",
+   "sector": "State PSC",
+   "state": "Mizoram",
+   "type": "recruitment",
+   "first_seen": "2026-12-17T13:08:21+05:30",
+   "last_seen": "2026-12-17T13:08:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
    "reported_by": [
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-16",
-    "closes": "2026-12-30",
+    "closes": "2027-02-04",
     "education": [
+     "10th",
+     "ITI",
+     "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical"
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "CA/CMA/CS"
     ],
     "categories_mentioned": [
-     "EWS",
+     "ExSM",
      "OBC",
      "PwBD",
      "SC",
      "ST"
     ],
-    "advt_no": "F.01/2027-AS/JR)",
-    "total": 220,
-    "categories": {
-     "UR": 90,
-     "SC": 36,
-     "ST": 16,
-     "OBC": 57,
-     "EWS": 21
-    }
+    "age": {
+     "min": 21,
+     "max": 35
+    },
+    "advt_no": "A.12026/10/2026-MPSC(PRE))",
+    "total": 3304
    },
-   "verification": "official_file",
+   "verification": "official_link",
    "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-12-31",
-   "closes": "2027-06-30",
    "education": [
     "10th",
+    "ITI",
+    "Diploma",
     "Graduate",
     "B.Tech/BE",
     "MBBS/Medical",
-    "Nursing",
-    "Post Graduate"
+    "B.Ed/Teaching",
+    "CA/CMA/CS"
    ],
    "categories_mentioned": [
-    "EWS",
+    "ExSM",
     "OBC",
     "PwBD",
     "SC",
     "ST"
    ],
-   "age": {},
-   "advt_no": null,
-   "total": 212,
-   "verified_via": "direct"
+   "age": {
+    "min": 21,
+    "max": 35
+   },
+   "advt_no": "A.12026/10/2026-MPSC(PRE))",
+   "opens": null,
+   "closes": "2027-02-04",
+   "total": 3304,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
