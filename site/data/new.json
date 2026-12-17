@@ -1,4 +1,81 @@
 {
- "updated_at": "2026-12-17T10:07:26+05:30",
- "jobs": []
+ "updated_at": "2026-12-17T10:37:36+05:30",
+ "jobs": [
+  {
+   "id": "e470f9c471e2",
+   "title": "UPESSC TGT Recruitment 2026 Reopened",
+   "url": "https://upessc.up.gov.in/Notice/aec5-43c1-45ff-d26e-3fc3.pdf",
+   "page_url": "https://upessc.up.gov.in/",
+   "apply_url": null,
+   "org": "upessc.up.gov.in",
+   "source_id": "portal",
+   "sector": "Teaching",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-17T10:37:36+05:30",
+   "last_seen": "2026-12-17T10:37:36+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-18",
+    "closes": "2026-12-18",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 62
+    },
+    "advt_no": "07/2026 (TGT) to 28 November 2026",
+    "total": 17735
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 62
+   },
+   "advt_no": "07/2026 (TGT) to 28 November 2026",
+   "opens": "2026-12-18",
+   "closes": "2026-12-18",
+   "total": 17735,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
