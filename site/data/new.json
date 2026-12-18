@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-18T18:29:27+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-18T18:29:27+05:30",
-   "baseline": false,
-   "id": "f66984a7a8a9",
-   "title": "Notice : Display of Draft Answer Keys for online computer based examination for various examinations. Date: 18-12-2026 View",
-   "url": "https://dsssb.delhi.gov.in/dsssb/notice-display-draft-answer-keys-online-computer-based-examination-various-examinations-3",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
-   "sector": "State SSB",
-   "state": "Delhi",
-   "type": "answer_key",
-   "last_seen": "2026-12-18T18:29:27+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-18",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-18T18:59:54+05:30",
+ "jobs": []
 }
