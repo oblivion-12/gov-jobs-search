@@ -1,4 +1,177 @@
 {
- "updated_at": "2026-12-19T00:32:13+05:30",
- "jobs": []
+ "updated_at": "2026-12-19T01:02:50+05:30",
+ "jobs": [
+  {
+   "id": "432747f43f61",
+   "title": "Bihar State Educational Infrastructure Development Corporation Ltd. Patna (BSEIDC) Assistant Engineer (Civil), Junior Engineer (Civil) Recruitment 2026 Apply Online for 264 Post",
+   "url": "https://bseidc.bihar.gov.in/media/public_content/homepage_notices/Requirement_JE_AE_Advt_04_2026.pdf",
+   "page_url": "https://bseidc.bihar.gov.in/",
+   "apply_url": null,
+   "org": "bseidc.bihar.gov.in",
+   "source_id": "portal",
+   "sector": "PSU",
+   "state": "Bihar",
+   "type": "recruitment",
+   "first_seen": "2026-12-19T01:02:50+05:30",
+   "last_seen": "2026-12-19T01:02:50+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-21",
+    "closes": "2026-12-31",
+    "education": [
+     "Diploma",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 37
+    },
+    "advt_no": "04/2026"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 37
+   },
+   "advt_no": "04/2026",
+   "opens": "2026-12-21",
+   "closes": "2026-12-31",
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "2c132be66c3b",
+   "title": "HPRCA Fireman & Sub Fire Officer Recruitment 2026 Apply Online for 232 Post",
+   "url": "https://hprca.hp.gov.in/homepage",
+   "page_url": "https://hprca.hp.gov.in/homepage",
+   "apply_url": "https://hprca.hp.gov.in/homepage",
+   "org": "HP Rajya Chayan Aayog",
+   "source_id": "hprca",
+   "sector": "State SSB",
+   "state": "Himachal Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-19T01:02:50+05:30",
+   "last_seen": "2026-12-19T01:02:50+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-21",
+    "closes": "2027-01-15",
+    "education": [
+     "12th",
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "age": {
+     "max": 45
+    },
+    "advt_no": "17/2026"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [],
+   "age": {
+    "max": 45
+   },
+   "advt_no": "17/2026",
+   "opens": "2026-12-21",
+   "closes": "2027-01-15",
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "19a346a2ad0f",
+   "title": "Goa GSSC Various Post Recruitment 2026 Apply for Various 708 Post",
+   "url": "https://cbes.goa.gov.in/advertisement",
+   "page_url": "https://cbes.goa.gov.in/landing",
+   "apply_url": "https://cbes.goa.gov.in/advertisement",
+   "org": "cbes.goa.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Goa",
+   "type": "recruitment",
+   "first_seen": "2026-12-19T01:02:50+05:30",
+   "last_seen": "2026-12-19T01:02:50+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-14",
+    "closes": "2027-01-04",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "05 of 2026"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "05 of 2026",
+   "opens": "2026-12-14",
+   "closes": "2027-01-04",
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
