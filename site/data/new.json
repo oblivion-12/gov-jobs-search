@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-19T00:02:00+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-19T00:02:00+05:30",
-   "baseline": false,
-   "id": "e917e563b6ab",
-   "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
-   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
-   "page_url": "https://uppsc.up.nic.in/",
-   "org": "UPPSC",
-   "source_id": "uppsc",
-   "sector": "State PSC",
-   "state": "Uttar Pradesh",
-   "type": "calendar",
-   "last_seen": "2026-12-19T00:02:00+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-31",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-19T00:32:13+05:30",
+ "jobs": []
 }
