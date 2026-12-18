@@ -1,31 +1,29 @@
 {
- "updated_at": "2026-12-18T23:31:42+05:30",
+ "updated_at": "2026-12-19T00:02:00+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-18T23:31:42+05:30",
+   "first_seen": "2026-12-19T00:02:00+05:30",
    "baseline": false,
-   "id": "09ffdd3ae480",
-   "title": "सीधी भर्ती के अंतर्गत चयनित अभ्यर्थियों द्वारा केंद्रीय विद्यालय / क्षेत्रीय कार्यालय के आवंटन हेतु वरीयता प्रस्तुत करने के संबंध में। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026121857.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-18T23:31:42+05:30",
+   "id": "e917e563b6ab",
+   "title": "31 Dec 2026 UPPSC Exam Calendar 2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagmIqec6cDg6Bagq4jCvO4Zt",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "calendar",
+   "last_seen": "2026-12-19T00:02:00+05:30",
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-26",
+   "posted": "2026-12-31",
    "opens": null,
    "closes": null,
-   "education": [
-    "B.Tech/BE"
-   ],
+   "education": [],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": "01/2025"
+   "advt_no": null
   }
  ]
 }
