@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-18T17:28:31+05:30",
- "jobs": []
+ "updated_at": "2026-12-18T17:58:49+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-18T17:58:49+05:30",
+   "baseline": false,
+   "id": "1e06afbc8eed",
+   "title": "Link to download Admit Card for the post of Court Assistant (Technical Assistant-cum-Programmer) Examination",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026121880.pdf",
+   "page_url": "https://www.sci.gov.in/recruitments/",
+   "org": "Supreme Court of India",
+   "source_id": "sci",
+   "sector": "Judiciary",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-18T17:58:49+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
