@@ -1,4 +1,81 @@
 {
- "updated_at": "2026-12-20T00:26:58+05:30",
- "jobs": []
+ "updated_at": "2026-12-20T00:57:21+05:30",
+ "jobs": [
+  {
+   "id": "ad0e9387d1f6",
+   "title": "NHPC National Hydroelectric Power Corporation of India Apprentice Recruitment 2026: Online Form for 136 Posts",
+   "url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf",
+   "page_url": "https://www.apprenticeshipindia.gov.in/",
+   "apply_url": null,
+   "org": "NHPC",
+   "source_id": "nhpc",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-20T00:57:21+05:30",
+   "last_seen": "2026-12-20T00:57:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-15",
+    "closes": "2027-01-05",
+    "education": [
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "Pharmacy",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 30
+    },
+    "advt_no": "NH/Rectt./06/2026",
+    "total": 136
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2026-12-15",
+   "closes": "2027-01-05",
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "Pharmacy",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 30
+   },
+   "advt_no": "NH/Rectt. /06/ 2026",
+   "total": 136,
+   "verified_via": "direct"
+  }
+ ]
 }
