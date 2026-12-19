@@ -1,4 +1,76 @@
 {
- "updated_at": "2026-12-19T09:21:28+05:30",
- "jobs": []
+ "updated_at": "2026-12-19T09:51:44+05:30",
+ "jobs": [
+  {
+   "id": "8aaf62779510",
+   "title": "MCA Pass Govt Jobs 2026: 2147 Vacancies – Apply Online",
+   "url": "https://cdn.s3waas.gov.in/s32421fcb1263b9530df88f7f002e78ea5/uploads/2026/12/17974003049813.pdf",
+   "page_url": "https://career.uidai.gov.in/en/opportunities/director-technology--19961",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-19T09:51:44+05:30",
+   "last_seen": "2026-12-19T09:51:44+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-28",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 2147
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-28",
+   "total": 2147,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
