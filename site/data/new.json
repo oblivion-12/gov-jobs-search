@@ -1,4 +1,146 @@
 {
- "updated_at": "2026-12-19T20:16:06+05:30",
- "jobs": []
+ "updated_at": "2026-12-19T20:46:22+05:30",
+ "jobs": [
+  {
+   "id": "33704844d0d1",
+   "title": "BAVMC Recruitment 2026 – Walk-in for 45 Senior Resident, Junior Resident & Tutor Posts",
+   "url": "https://webadmin.pmc.gov.in/sites/default/files/2026-12/bavmc-jahirat-vidyarthi%3Dpade-15-12-2026.pdf",
+   "page_url": "https://www.pmc.gov.in",
+   "apply_url": null,
+   "org": "webadmin.pmc.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-19T20:46:22+05:30",
+   "last_seen": "2026-12-19T20:46:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-15",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2025-06-30",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 1082
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2025-06-30",
+   "total": 1082,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "40574ccc4b26",
+   "title": "TMC Recruitment 2026",
+   "url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2791",
+   "page_url": "https://tmc.gov.in",
+   "apply_url": null,
+   "org": "tmc.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-19T20:46:22+05:30",
+   "last_seen": "2026-12-19T20:46:22+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-08",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Pharmacy",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "TMC/AD/191/2026)",
+    "categories": {
+     "UR": 31,
+     "SC": 4,
+     "ST": 5,
+     "OBC": 1,
+     "EWS": 2
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Pharmacy",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "TMC/AD/191/2026)",
+   "opens": null,
+   "closes": "2027-01-08",
+   "categories": {
+    "UR": 31,
+    "SC": 4,
+    "ST": 5,
+    "OBC": 1,
+    "EWS": 2
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
