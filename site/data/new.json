@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-20T15:57:23+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-20T15:57:23+05:30",
-   "baseline": false,
-   "id": "ffe56207c949",
-   "title": "Extension of last date for submission of Online Applications for Common Management Admission Test (CMAT)-2027-reg. Read More",
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261220153030.pdf",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "corrigendum",
-   "last_seen": "2026-12-20T15:57:23+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2027-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-20T16:27:37+05:30",
+ "jobs": []
 }
