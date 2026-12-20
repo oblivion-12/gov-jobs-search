@@ -1,4 +1,171 @@
 {
- "updated_at": "2026-12-20T10:54:23+05:30",
- "jobs": []
+ "updated_at": "2026-12-20T11:24:35+05:30",
+ "jobs": [
+  {
+   "id": "15e003a2f56d",
+   "title": "GSSSB Technical Assistant Recruitment 2026",
+   "url": "https://gsssb.gujarat.gov.in/ViewFile?fileName=gAAAAABrJ2axU1y7_ZTVqhZKLQvA_a9ZZG0stT_rmMZN-H8v7e7G_qo0EHc_673cxvXPbKolsbSg1JmsjWJi7VUnpqmjX0jbt8Ko1f-FZwo9MQdev34L0_KI62fWG5WzeWGFA1wcz7vf",
+   "page_url": "https://gsssb.gujarat.gov.in",
+   "apply_url": null,
+   "org": "GSSSB",
+   "source_id": "gsssb",
+   "sector": "State SSB",
+   "state": "Gujarat",
+   "type": "recruitment",
+   "first_seen": "2026-12-20T11:24:35+05:30",
+   "last_seen": "2026-12-20T11:24:35+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-16",
+    "closes": "2026-12-30",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 37
+    },
+    "advt_no": "456/202627)",
+    "total": 468,
+    "categories": {
+     "UR": 17,
+     "SC": 1,
+     "ST": 4,
+     "EWS": 2,
+     "PwBD": 1,
+     "ExSM": 2
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 37
+   },
+   "advt_no": "456/202627)",
+   "opens": "2026-12-16",
+   "closes": "2026-12-30",
+   "total": 468,
+   "categories": {
+    "UR": 17,
+    "SC": 1,
+    "ST": 4,
+    "EWS": 2,
+    "PwBD": 1,
+    "ExSM": 2
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "c8e4e60505d3",
+   "title": "HEMRL Paid Intern Recruitment 2026",
+   "url": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHEMRL17122026.pdf",
+   "page_url": "https://www.drdo.gov.in/",
+   "apply_url": null,
+   "org": "DRDO",
+   "source_id": "drdo",
+   "sector": "Research",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-20T11:24:35+05:30",
+   "last_seen": "2026-12-20T11:24:35+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2026-12-27",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "PwBD",
+     "SC"
+    ],
+    "advt_no": "HEMRL/HRD/PDINTERN/2026-27)",
+    "total": 468
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "PwBD",
+    "SC"
+   ],
+   "age": {},
+   "advt_no": "HEMRL/HRD/PDINTERN/2026-27)",
+   "opens": null,
+   "closes": "2026-12-27",
+   "total": 468,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
