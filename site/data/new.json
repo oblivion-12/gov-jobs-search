@@ -1,4 +1,64 @@
 {
- "updated_at": "2026-12-20T11:54:49+05:30",
- "jobs": []
+ "updated_at": "2026-12-20T12:25:08+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-20T12:25:08+05:30",
+   "baseline": false,
+   "id": "96f030b1c93b",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) एवं नवोदय विद्यालय समिति (NVS) में सीधी भर्ती के माध्यम से स्नातकोत्तर शिक्षक (कम्प्युटर विज्ञान) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122017.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-20T12:25:08+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-20T12:25:08+05:30",
+   "baseline": false,
+   "id": "9284b2851a2e",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से प्राथमिक शिक्षक (विशेष शिक्षक) के पद हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122076.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-20T12:25:08+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
