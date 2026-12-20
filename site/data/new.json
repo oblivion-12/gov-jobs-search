@@ -1,4 +1,318 @@
 {
- "updated_at": "2026-12-20T20:36:18+05:30",
- "jobs": []
+ "updated_at": "2026-12-20T21:19:13+05:30",
+ "jobs": [
+  {
+   "id": "33c7df574324",
+   "title": "ESIC Noida Senior Resident Recruitment 2027 – Walk-in for 32 Posts",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/Request_for_Senior_Resident_Interview_Advertisement_Esic_MC_amp_Hospital_Noida_1797493589.pdf",
+   "page_url": "https://esic.gov.in",
+   "apply_url": null,
+   "org": "ESIC",
+   "source_id": "esic",
+   "sector": "Medical",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-20T21:19:13+05:30",
+   "last_seen": "2026-12-20T21:19:13+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-05",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "F.No.211-A-11/2025/Interview-Med.-Part(1)",
+    "total": 468,
+    "categories": {
+     "UR": 3,
+     "SC": 7,
+     "ST": 4,
+     "OBC": 17,
+     "EWS": 1
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "F.No.211-A-11/2025/Interview-Med.-Part(1)",
+   "opens": null,
+   "closes": "2027-01-05",
+   "total": 468,
+   "categories": {
+    "UR": 3,
+    "SC": 7,
+    "ST": 4,
+    "OBC": 17,
+    "EWS": 1
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "4ebdb64e5ef4",
+   "title": "Janpad Panchayat Orchha Gram Rozgar Sahayak Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s32afe4567e1bf64d32a5527244d104cea/uploads/2026/12/17973130018313.pdf",
+   "page_url": "https://narayanpur.gov.in/",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-20T21:19:13+05:30",
+   "last_seen": "2026-12-20T21:19:13+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-04",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "570/J.P./Stha./2026)",
+    "total": 468,
+    "categories": {
+     "UR": 5,
+     "SC": 1,
+     "ST": 23,
+     "OBC": 4,
+     "PwBD": 2,
+     "ExSM": 3
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "570/J.P./Stha./2026)",
+   "opens": null,
+   "closes": "2027-01-04",
+   "total": 468,
+   "categories": {
+    "UR": 5,
+    "SC": 1,
+    "ST": 23,
+    "OBC": 4,
+    "PwBD": 2,
+    "ExSM": 3
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "d45d8c0716dc",
+   "title": "DPIIT Technical Assistant Recruitment 2026-27",
+   "url": "https://www.dpiit.gov.in/static/uploads/2026/12/0cefb32c9ac5c54e2cf16185afc64902.pdf",
+   "page_url": "https://www.dpiit.gov.in/",
+   "apply_url": "https://eaindustry.nic.in/recruitment.asp",
+   "org": "dpiit.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-20T21:19:13+05:30",
+   "last_seen": "2026-12-20T21:19:13+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-15",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "PwBD",
+     "SC"
+    ],
+    "advt_no": "F. No. A-12024/2/2026-ADMIN-I (E-240485))",
+    "total": 468
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "PwBD",
+    "SC"
+   ],
+   "age": {},
+   "advt_no": "F. No. A-12024/2/2026-ADMIN-I (E-240485))",
+   "opens": null,
+   "closes": "2027-01-15",
+   "total": 468,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "c17254eac8f6",
+   "title": "GMC Office Assistant Recruitment 2026-27",
+   "url": "https://gmc.assam.gov.in/sites/default/files/public_utility/Adv%20for%20OA%20GMC.pdf",
+   "page_url": "https://gmc.assam.gov.in",
+   "apply_url": null,
+   "org": "gmc.assam.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Assam",
+   "type": "recruitment",
+   "first_seen": "2026-12-20T21:19:13+05:30",
+   "last_seen": "2026-12-20T21:19:13+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-21",
+    "closes": "2027-01-11",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "GPR/59/2025/841)",
+    "total": 468
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "GPR/59/2025/841)",
+   "opens": "2026-12-21",
+   "closes": "2027-01-11",
+   "total": 468,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
