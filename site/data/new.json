@@ -1,4 +1,72 @@
 {
- "updated_at": "2026-12-21T09:40:41+05:30",
- "jobs": []
+ "updated_at": "2026-12-21T10:11:10+05:30",
+ "jobs": [
+  {
+   "id": "3397871bb6fd",
+   "title": "Jalgaon District Police Patil Recruitment 2026",
+   "url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977795362033.pdf",
+   "page_url": "https://jalgaon.gov.in/",
+   "apply_url": null,
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Police/CAPF",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-21T10:11:10+05:30",
+   "last_seen": "2026-12-21T10:11:10+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-21",
+    "closes": "2027-01-04",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "01/2026",
+    "total": 35
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "01/2026",
+   "opens": "2026-12-21",
+   "closes": "2027-01-04",
+   "total": 35,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
