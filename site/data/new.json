@@ -1,4 +1,67 @@
 {
- "updated_at": "2026-12-21T13:29:17+05:30",
- "jobs": []
+ "updated_at": "2026-12-21T13:59:29+05:30",
+ "jobs": [
+  {
+   "id": "40740cab9dee",
+   "title": "MPPSC Assistant Professor 2022 Online Form",
+   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_SSE_2022_Dated_30_12_2022.pdf",
+   "page_url": "https://mppsc.mp.gov.in/",
+   "apply_url": "https://mppsc.mp.gov.in/Applyonline",
+   "org": "MPPSC",
+   "source_id": "mppsc",
+   "sector": "State PSC",
+   "state": "Madhya Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-21T13:59:29+05:30",
+   "last_seen": "2026-12-21T13:59:29+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2022-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2023-01-10",
+    "closes": "2023-01-10",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "PwBD"
+    ],
+    "advt_no": "of post- Not Specified"
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "10th",
+    "MBBS/Medical",
+    "Nursing",
+    "B.Ed/Teaching",
+    "CA/CMA/CS"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "archive"
+  }
+ ]
 }
