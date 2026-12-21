@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-22T00:38:07+05:30",
- "jobs": []
+ "updated_at": "2026-12-22T01:08:22+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-22T01:08:22+05:30",
+   "baseline": false,
+   "id": "15e604a12408",
+   "title": "NEW CUET(PG) Application form is live! Know More → | NEW Advance City Intimation SHRESHTA(NETS) 2027! is live! Know More → | NEW Joint CSIR UGC-NET December 2026 Admit Card released! Know More → | NEW UGC NET Dec 2026 Admit Card Released! Know More → | NEW CC/Scribe/Invigilator Empanelment is live! ",
+   "url": "https://www.nta.gov.in/exams/cuet-pg/",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-22T01:08:22+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
