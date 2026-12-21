@@ -1,189 +1,265 @@
 {
- "updated_at": "2026-12-21T17:31:22+05:30",
+ "updated_at": "2026-12-21T18:01:35+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-21T17:31:22+05:30",
+   "first_seen": "2026-12-21T18:01:35+05:30",
    "baseline": false,
-   "id": "5fc0cfbbe124",
-   "title": "Public Notice regarding last date for submission of views and suggestions regarding the RCT on stem cell therapy for Autism Spectrum Disorder (ASD)",
-   "url": "https://www.icmr.gov.in/icmrobject/uploads/WhatsNew/1797854203_publicnoticeforinvitingsuggestionsonrctforasddated21dec2026.pdf",
-   "page_url": "https://www.icmr.gov.in/jobs",
-   "org": "ICMR",
-   "source_id": "icmr",
-   "sector": "Research",
-   "state": "All India",
+   "id": "76cf55e4c44f",
+   "title": "NOTICE No. 1680 :- Release of One Tier (General) Exam marks and shortlisting of candidates for Skill test for the post of Stenographer, Grade-l under Post Code 17/26 in DPCC. Date: 21-12-2026 | 336.72 KB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/docs_0001_3.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
    "type": "result",
-   "last_seen": "2026-12-21T17:31:22+05:30",
+   "last_seen": "2026-12-21T18:01:35+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-30",
+   "posted": "2026-12-21",
    "opens": null,
-   "closes": "2026-12-30",
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-21T18:01:35+05:30",
+   "baseline": false,
+   "id": "d20f1afa47a7",
+   "title": "Detailed Advertisement &amp;ndash; Click Here - [pdf, 1.62 MB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Advertisement-for-Website.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-21T18:01:35+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
    "education": [
-    "PhD"
+    "Graduate",
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "2026-27/12/PK/ PE/007",
+   "categories": {
+    "UR": 2,
+    "ST": 4,
+    "EWS": 2
+   }
+  },
+  {
+   "first_seen": "2026-12-21T18:01:35+05:30",
+   "baseline": false,
+   "id": "7cfb2c8c82c5",
+   "title": "Application Form - Click Here - [pdf, 820.31 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/APPLICATION-FORM-PE.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-21T18:01:35+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "2026-27/12/PK/ PE/007"
+  },
+  {
+   "first_seen": "2026-12-21T18:01:35+05:30",
+   "baseline": false,
+   "id": "744aa3b8b391",
+   "title": "Prescribed Format for EWS Certificate - [pdf, 67.59 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Prescribed-Format-for-EWS-Certificate-1-2.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-21T18:01:35+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
     "ST"
    ],
    "age": {},
    "advt_no": null
   },
   {
-   "id": "9c4b557ae296",
-   "title": "LSSSSB Recruitment 2026-27",
-   "url": "https://cdn.s3waas.gov.in/s3291597a100aadd814d197af4f4bab3a7/uploads/2026/12/17976642488653.pdf",
-   "page_url": "https://lssssb.ladakh.gov.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "first_seen": "2026-12-21T18:01:35+05:30",
+   "baseline": false,
+   "id": "df43bf3ba74f",
+   "title": "Prescribed Format for OBC Certificate - [pdf, 305.85 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/OBC-FORMAT-3.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-21T17:31:22+05:30",
-   "last_seen": "2026-12-21T17:31:22+05:30",
-   "baseline": false,
-   "tls_ok": true,
+   "last_seen": "2026-12-21T18:01:35+05:30",
+   "tls_ok": false,
    "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-22",
-    "closes": "2027-01-22",
-    "education": [
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Nursing",
-     "Pharmacy",
-     "LLB/Law",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 40
-    },
-    "advt_no": "LSSSSB/2026/01)",
-    "categories": {
-     "UR": 6,
-     "SC": 1,
-     "ST": 170,
-     "EWS": 18
-    }
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-12-22",
-   "closes": "2027-01-22",
+   "opens": null,
+   "closes": null,
    "education": [
     "10th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Nursing",
-    "Pharmacy"
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
     "EWS",
-    "ExSM",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 40
-   },
-   "advt_no": "LSSSSB/2026/01",
-   "verified_via": "direct"
-  },
-  {
-   "id": "b9367ede3789",
-   "title": "Gujarat High Court Translator Recruitment 2026-27",
-   "url": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_392.pdf",
-   "page_url": "https://gujarathighcourt.nic.in",
-   "apply_url": null,
-   "org": "gujarathighcourt.nic.in",
-   "source_id": "portal",
-   "sector": "Judiciary",
-   "state": "Gujarat",
-   "type": "recruitment",
-   "first_seen": "2026-12-21T17:31:22+05:30",
-   "last_seen": "2026-12-21T17:31:22+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-28",
-    "closes": "2027-01-20",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "advt_no": "RC/1304/2026 (TR))",
-    "total": 544,
-    "categories": {
-     "UR": 3,
-     "SC": 1,
-     "EWS": 1
-    }
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2026-12-28",
-   "closes": "2027-01-20",
-   "education": [
-    "12th",
-    "Graduate",
-    "B.Tech/BE",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
+    "OBC",
     "PwBD",
     "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "RC/1304/2026 (TR)",
-   "verified_via": "direct"
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-21T18:01:35+05:30",
+   "baseline": false,
+   "id": "2fe36a008463",
+   "title": "Prescribed Format for SC / ST Certificate - [pdf, 12.6 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/SC_ST_CERTIFICATE-FORMAT-3.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-21T18:01:35+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-21T18:01:35+05:30",
+   "baseline": false,
+   "id": "24227684d177",
+   "title": "Prescribed Format for PwBD Certificate - [pdf, 11.36 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/PWD_CERTIFICATE-FORMAT-3.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-21T18:01:35+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-21T18:01:35+05:30",
+   "baseline": false,
+   "id": "d475bd7eccd4",
+   "title": "Instructions for making payment through SBI Collect - [docx, 661.5 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Instructions-for-making-payment-through-SBI-Collect-.doc",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-21T18:01:35+05:30",
+   "tls_ok": false,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
