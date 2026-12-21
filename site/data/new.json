@@ -1,70 +1,61 @@
 {
- "updated_at": "2026-12-21T10:11:10+05:30",
+ "updated_at": "2026-12-21T10:41:22+05:30",
  "jobs": [
   {
-   "id": "3397871bb6fd",
-   "title": "Jalgaon District Police Patil Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s3013d407166ec4fa56eb1e1f8cbe183b9/uploads/2026/12/17977795362033.pdf",
-   "page_url": "https://jalgaon.gov.in/",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Police/CAPF",
+   "id": "9302085301fa",
+   "title": "RRC SECR Sports Quota Recruitment 2026-27",
+   "url": "https://secr.indianrailways.gov.in/secr-view/HQ/RRCBSP/English%20SQ%20Notification%202026-27%20for%20upload.pdf",
+   "page_url": "https://secr.indianrailways.gov.in",
+   "apply_url": "https://secr.indianrailways.gov.in/offerings/custom/recruitment/preview/1011",
+   "org": "Indian Railways (Railway Board)",
+   "source_id": "indianrailways",
+   "sector": "Railway",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-21T10:11:10+05:30",
-   "last_seen": "2026-12-21T10:11:10+05:30",
+   "first_seen": "2026-12-21T10:41:22+05:30",
+   "last_seen": "2026-12-21T10:41:22+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
    "reported_by": [
-    "FreeJobAlert"
+    "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-21",
-    "closes": "2027-01-04",
+    "closes": "2027-01-18",
     "education": [
      "10th",
      "12th",
-     "Diploma",
+     "ITI",
      "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Post Graduate"
+     "B.Tech/BE"
     ],
-    "categories_mentioned": [
-     "ExSM",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "01/2026",
-    "total": 35
+    "age": {
+     "min": 18,
+     "max": 25
+    },
+    "advt_no": "RRC/SECR/02/2026)",
+    "total": 46
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
     "10th",
     "12th",
-    "Diploma",
+    "ITI",
     "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Post Graduate"
+    "B.Tech/BE"
    ],
-   "categories_mentioned": [
-    "ExSM",
-    "OBC",
-    "SC",
-    "ST"
-   ],
-   "age": {},
-   "advt_no": "01/2026",
-   "opens": "2026-12-21",
-   "closes": "2027-01-04",
-   "total": 35,
+   "categories_mentioned": [],
+   "age": {
+    "min": 18,
+    "max": 25
+   },
+   "advt_no": "RRC/SECR/02/2026)",
+   "opens": null,
+   "closes": "2027-01-18",
+   "total": 46,
    "details_from": "portal",
    "verify_attempts": 1
   }
