@@ -1,4 +1,133 @@
 {
- "updated_at": "2026-12-21T21:33:26+05:30",
- "jobs": []
+ "updated_at": "2026-12-21T22:04:04+05:30",
+ "jobs": [
+  {
+   "id": "6f6d2587ed09",
+   "title": "Gujarat High Court Stenographer & Translator Recruitment 2027 - Apply Online for 237 Posts | Last Date 20-01-2027",
+   "url": "https://hc-ojas.gujarat.gov.in/AdvtDetailFiles/999_999_2026_12_21_392.pdf",
+   "page_url": "https://hc-ojas.gujarat.gov.in/",
+   "apply_url": null,
+   "org": "hc-ojas.gujarat.gov.in",
+   "source_id": "portal",
+   "sector": "Judiciary",
+   "state": "Gujarat",
+   "type": "recruitment",
+   "first_seen": "2026-12-21T22:04:04+05:30",
+   "last_seen": "2026-12-21T22:04:04+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-20",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-12-28",
+    "closes": "2027-01-20",
+    "education": [
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 40
+    },
+    "total": 237
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": "2026-12-28",
+   "closes": "2027-01-20",
+   "total": 237,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "94569a98a6f7",
+   "title": "NLC Apprentice Recruitment 2027 - Apply Online for 544 Posts | Last Date 06-01-2027",
+   "url": "https://www.nlcindia.in/website/en/careers/trainees_apprentices.html",
+   "page_url": "https://www.nlcindia.in/",
+   "apply_url": "https://www.nlcindia.in/website/en/careers/trainees_apprentices.html",
+   "org": "NLC India",
+   "source_id": "nlc",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-21T22:04:04+05:30",
+   "last_seen": "2026-12-21T22:04:04+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-06",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-12-23",
+    "closes": "2027-01-06",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Pharmacy"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "tification",
+    "total": 544
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Pharmacy"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "tification",
+   "opens": "2026-12-23",
+   "closes": "2027-01-06",
+   "total": 544,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
