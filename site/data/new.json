@@ -1,128 +1,19 @@
 {
- "updated_at": "2026-12-21T16:30:44+05:30",
+ "updated_at": "2026-12-21T17:01:00+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-21T16:30:44+05:30",
-   "baseline": false,
-   "id": "838b95097cba",
-   "title": "Click here to view detailed advertisement - [pdf, 255.47 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/Advertisement-for-the-Post-of-Director-DPSU-Coordination-Cell-DCC-1.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-21T16:30:44+05:30",
-   "tls_ok": false,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": "2027-01-11",
-   "education": [
-    "10th",
-    "12th",
-    "Graduate",
-    "B.Tech/BE",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [],
-   "age": {
-    "max": 65
-   },
-   "advt_no": "DDCC/SA/PDIC"
-  },
-  {
-   "first_seen": "2026-12-21T16:30:44+05:30",
-   "baseline": false,
-   "id": "61a65a30085a",
-   "title": "Prescribed Format for Police Verification Certificate - [pdf, 309.39 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/Police-Verification-Format.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-21T16:30:44+05:30",
-   "tls_ok": false,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-21T16:30:44+05:30",
-   "baseline": false,
-   "id": "4b45d8e05616",
-   "title": "Click here to view Application Form for Directore - DPSU Coordination Cell (DCC) - [pdf, 277 KB]",
-   "url": "https://bel-india.in/wp-content/uploads/2026/12/Application-Form-for-Director-DPSU-Coordination-Cell-DCC.pdf",
-   "page_url": "https://bel-india.in/job-notifications/",
-   "org": "Bharat Electronics (BEL)",
-   "source_id": "bel",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-21T16:30:44+05:30",
-   "tls_ok": false,
-   "pdf_parsed": true,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [
-    "10th",
-    "B.Tech/BE",
-    "Post Graduate",
-    "PhD"
-   ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": "6050/HR/PDIC/REC/2027-28"
-  },
-  {
-   "first_seen": "2026-12-21T16:30:44+05:30",
-   "baseline": false,
-   "id": "2b44e449ce56",
-   "title": "Vacancy Notice No. 47/2026 for the post of General Manager (S&T) at Corporate Office, DFCCIL on deputation basis.",
-   "url": "https://dfccil.com/upload/VN_47_2026_211226_KHPZ.pdf",
-   "page_url": "https://dfccil.com/",
-   "org": "DFCCIL",
-   "source_id": "dfccil",
-   "sector": "Railway",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-21T16:30:44+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-21",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "id": "cd06916021ff",
-   "title": "DHS Tiruvannamalai Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s318997733ec258a9fcaf239cc55d53363/uploads/2026/12/17968856309039.pdf",
-   "page_url": "https://tiruvannamalai.nic.in/",
+   "id": "1f463394ce98",
+   "title": "NLC Graduate & Technician Apprentice Recruitment 2026-27",
+   "url": "https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/100925",
+   "page_url": "https://www.nlcindia.in",
    "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "org": "NLC India",
+   "source_id": "nlc",
+   "sector": "PSU",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-21T16:30:44+05:30",
-   "last_seen": "2026-12-21T16:30:44+05:30",
+   "first_seen": "2026-12-21T17:01:00+05:30",
+   "last_seen": "2026-12-21T17:01:00+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -132,48 +23,115 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-23",
+    "closes": "2027-01-06",
     "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "Nursing",
-     "LLB/Law",
-     "Post Graduate"
+     "Pharmacy"
     ],
     "categories_mentioned": [
-     "SC"
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
     ],
-    "total": 468
+    "total": 544
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "8th",
-    "10th",
-    "12th",
-    "ITI",
     "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "Nursing",
-    "LLB/Law",
-    "Post Graduate"
+    "Pharmacy"
    ],
    "categories_mentioned": [
-    "SC"
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
    ],
    "age": {},
    "advt_no": null,
    "opens": null,
-   "closes": "2026-12-23",
-   "total": 468,
+   "closes": "2027-01-06",
+   "total": 544,
    "details_from": "portal",
    "verify_attempts": 1
+  },
+  {
+   "id": "be519b5eca27",
+   "title": "Naval Dockyard Visakhapatnam Apprentice Recruitment 2027",
+   "url": "https://indiannavy.gov.in/sites/default/files/2026-12/Advertisement%20for%20Enrollment%20of%20Designated%20Trade%20Apprentices%20at%20Naval%20Dockyard%20Apprentices%20School%2C%20Visakhapatnam%20for%202027-28%20Batch.pdf",
+   "page_url": "https://indiannavy.gov.in",
+   "apply_url": null,
+   "org": "indiannavy.gov.in",
+   "source_id": "portal",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-21T17:01:00+05:30",
+   "last_seen": "2026-12-21T17:01:00+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-05-02",
+    "closes": "2027-01-25",
+    "education": [
+     "10th",
+     "ITI",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "DAS(V)/01/26)",
+    "total": 320,
+    "categories": {
+     "UR": 167,
+     "SC": 46,
+     "ST": 20,
+     "OBC": 87
+    }
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2027-05-02",
+   "closes": "2013-05-02",
+   "education": [
+    "10th",
+    "ITI",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
