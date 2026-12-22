@@ -1,4 +1,84 @@
 {
- "updated_at": "2026-12-22T20:46:20+05:30",
- "jobs": []
+ "updated_at": "2026-12-22T21:16:33+05:30",
+ "jobs": [
+  {
+   "id": "2b46c53493b8",
+   "title": "CAPF Assistant Commandant GD Recruitment 2026",
+   "url": "https://recruitment.itbpolice.nic.in/noticeboards/downloadpdf/384.pdf",
+   "page_url": "https://recruitment.itbpolice.nic.in",
+   "apply_url": null,
+   "org": "ITBP",
+   "source_id": "itbp",
+   "sector": "Police/CAPF",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-22T21:16:33+05:30",
+   "last_seen": "2026-12-22T21:16:33+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-27",
+    "education": [
+     "10th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 35
+    },
+    "advt_no": "No.l-14014/30/Rectt-AC/GD (LDCE)/2026)",
+    "total": 3304,
+    "categories": {
+     "UR": 65,
+     "SC": 10,
+     "ST": 6
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 35
+   },
+   "advt_no": "No.l-14014/30/Rectt-AC/GD (LDCE)/2026)",
+   "opens": null,
+   "closes": "2027-01-27",
+   "total": 3304,
+   "categories": {
+    "UR": 65,
+    "SC": 10,
+    "ST": 6
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
