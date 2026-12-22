@@ -1,29 +1,82 @@
 {
- "updated_at": "2026-12-22T18:44:47+05:30",
+ "updated_at": "2026-12-22T19:15:03+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-22T18:44:47+05:30",
-   "baseline": false,
-   "id": "aa8a94ff7076",
-   "title": "पदनाम-सहायक बोरिंग तकनीशियन(Advt-74)की चयन संस्तुति(Recommadation List) की सूची हेतु क्लिक करें",
-   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221592527810.pdf",
-   "page_url": "https://sssc.uk.gov.in/",
-   "org": "UKSSSC",
-   "source_id": "uksssc",
-   "sector": "State SSB",
-   "state": "Uttarakhand",
+   "id": "96f6e4344e64",
+   "title": "CRPF Paramedical Staff Recruitment 2027 Notification Out for 502 Posts",
+   "url": "https://rect.crpf.gov.in/Upload/Recruitment/NOTICE_FOR_RECRUITMENT_OF_PARA_MEDICAL_STAFF_IN_CRPF_340122026-630.pdf",
+   "page_url": "https://rect.crpf.gov.in/",
+   "apply_url": null,
+   "org": "CRPF",
+   "source_id": "crpf",
+   "sector": "Police/CAPF",
+   "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-22T18:44:47+05:30",
+   "first_seen": "2026-12-22T19:15:03+05:30",
+   "last_seen": "2026-12-22T19:15:03+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "posted": "2027-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2027-01-01",
+    "closes": "2027-01-30",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 23,
+     "max": 30
+    },
+    "total": 502
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 23,
+    "max": 30
+   },
+   "advt_no": null,
+   "opens": "2027-01-01",
+   "closes": "2027-01-30",
+   "total": 502,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
