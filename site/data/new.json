@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-22T22:17:14+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-22T22:17:14+05:30",
-   "baseline": false,
-   "id": "87d152060efc",
-   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत केन्द्रीय विद्यालय संगठन (KVS) में सीधी भर्ती के माध्यम से आशुलिपिक (ग्रेड-II) के पद हेतु चयन पैनल। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122163.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-22T22:17:14+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-22T22:47:30+05:30",
+ "jobs": []
 }
