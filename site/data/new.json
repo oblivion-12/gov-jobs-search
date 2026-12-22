@@ -1,4 +1,85 @@
 {
- "updated_at": "2026-12-22T17:44:19+05:30",
- "jobs": []
+ "updated_at": "2026-12-22T18:14:33+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-22T18:14:33+05:30",
+   "baseline": false,
+   "id": "092e498f3e59",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत KVS में TGT (शारीरिक एवं स्वास्थ्य शिक्षा) तथा NVS में TGT (शारीरिक शिक्षा – महिला एवं पुरुष) पदों हेतु चयन पैनल। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122265.pdf",
+   "page_url": "https://kvs.gov.in",
+   "org": "Kendriya Vidyalaya Sangathan",
+   "source_id": "kvs",
+   "sector": "Teaching",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-22T18:14:33+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "B.Tech/BE",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "01/2025"
+  },
+  {
+   "first_seen": "2026-12-22T18:14:33+05:30",
+   "baseline": false,
+   "id": "728040f7b7fb",
+   "title": "Link to download Admit Card for the post of Junior Court Attendant Examination",
+   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0490f1f4972d133619a60c30f3559e/uploads/2026/12/2026122297.pdf",
+   "page_url": "https://www.sci.gov.in/recruitments/",
+   "org": "Supreme Court of India",
+   "source_id": "sci",
+   "sector": "Judiciary",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-22T18:14:33+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-22T18:14:33+05:30",
+   "baseline": false,
+   "id": "62dafe317a99",
+   "title": "मा० उच्च न्यायालय नैनीताल,उत्तराखण्ड के अंतर्गत पदनाम-कनिष्ठ सहायक/आशुलिपिक ग्रेड-1(सिविल न्यायालय/कुटुंब न्यायालय) के उत्तरकुंजी(Answer Keys) हेतु क्लिक करें",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612221435002682.pdf",
+   "page_url": "https://sssc.uk.gov.in/",
+   "org": "UKSSSC",
+   "source_id": "uksssc",
+   "sector": "State SSB",
+   "state": "Uttarakhand",
+   "type": "answer_key",
+   "last_seen": "2026-12-22T18:14:33+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
