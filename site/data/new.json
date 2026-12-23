@@ -1,109 +1,181 @@
 {
- "updated_at": "2026-12-23T17:31:06+05:30",
+ "updated_at": "2026-12-23T18:01:15+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-23T17:31:06+05:30",
+   "first_seen": "2026-12-23T18:01:15+05:30",
    "baseline": false,
-   "id": "253b5760e20f",
-   "title": "Rectt Test : 704 Posts of Vice-Principal in Education department, GNCTD",
-   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27094/",
-   "page_url": "https://www.upsc.gov.in/home/",
-   "org": "UPSC",
-   "source_id": "upsc",
-   "sector": "Central",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-23T17:31:06+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": null,
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null,
-   "total": 704
-  },
-  {
-   "first_seen": "2026-12-23T17:31:06+05:30",
-   "baseline": false,
-   "id": "cc9747332b2f",
-   "title": "Rectt Test : 124 Posts of Principal in Education Department, GNCTD",
-   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27090/",
-   "page_url": "https://www.upsc.gov.in/home/",
-   "org": "UPSC",
-   "source_id": "upsc",
-   "sector": "Central",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-23T17:31:06+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": null,
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null,
-   "total": 124
-  },
-  {
-   "first_seen": "2026-12-23T17:31:06+05:30",
-   "baseline": false,
-   "id": "7129a461c7c8",
-   "title": "प्रसूति एवं स्त्री रोग विभाग, एम्स में पद (परियोजना अनुसंधान वैज्ञानिक-I, गैर चिकित्सा) हेतु आवेदन आमंत्रित किए जाते है/applications are invited for post (Project Research Scienitst-I, Non Medical) at Dept. of Obstetrics & Gynecology, AIIMS (Project Code - I-2073)",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25502",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
+   "id": "2fec225d4c80",
+   "title": "Notice for release of marks and calling of e-dossiers for the post of Programmer under Post Code 29/25 in Delhi Urban Shelter Improvement Board. Date: 23-12-2026 | 598.04 KB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
    "state": "Delhi",
    "type": "recruitment",
-   "last_seen": "2026-12-23T17:31:06+05:30",
+   "last_seen": "2026-12-23T18:01:15+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-23",
+   "opens": null,
+   "closes": "2025-09-06",
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "02/25"
+  },
+  {
+   "first_seen": "2026-12-23T18:01:15+05:30",
+   "baseline": false,
+   "id": "f4f7c51b230c",
+   "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "corrigendum",
+   "last_seen": "2026-12-23T18:01:15+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-06",
+   "posted": "2027-01-08",
    "opens": null,
-   "closes": null,
+   "closes": "2027-01-08",
    "education": [],
    "categories_mentioned": [],
    "age": {},
    "advt_no": null
   },
   {
-   "id": "d4299f4cf0cd",
-   "title": "JKSSB Warder Recruitment 2026",
-   "url": "https://jkssb.nic.in/Pdf/Online_Applications_Warder_23122026.pdf",
-   "page_url": "https://www.jkssb.nic.in/",
-   "apply_url": null,
-   "org": "JKSSB",
-   "source_id": "jkssb",
-   "sector": "State SSB",
-   "state": "Jammu & Kashmir",
-   "type": "recruitment",
-   "first_seen": "2026-12-23T17:31:06+05:30",
-   "last_seen": "2026-12-23T17:31:06+05:30",
+   "first_seen": "2026-12-23T18:01:15+05:30",
+   "baseline": false,
+   "id": "21f0cf4c57d3",
+   "title": "08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "corrigendum",
+   "last_seen": "2026-12-23T18:01:15+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-08",
+   "opens": null,
+   "closes": "2027-01-08",
+   "education": [
+    "LLB/Law"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "dcc6e8f615f7",
+   "title": "UPSC Principal, Vice Principal Exam Date 2026",
+   "url": "https://www.upsc.gov.in/sites/default/files/RT-Corrigendum-124-Prncpl-704-VcPrncpl-Engl-161026.pdf",
+   "page_url": "https://upsc.gov.in/",
+   "apply_url": "https://upsconline.nic.in/ora/ora-candidate/realms/candidate-portal/protocol/openid-connect/auth?client_id=account&redirect_uri=https%3A%2F%2Fupsconline.nic.in%2Fora%2Fora-candidate%2Frealms%2Fcandidate-portal%2Faccount%2Flogin-redirect&state=0%2F4d6b2479-c887-0843-7de6-a5636f2fd869&response_type=code&scope=openid",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "first_seen": "2026-12-23T18:01:15+05:30",
+   "last_seen": "2026-12-23T18:01:15+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
    "reported_by": [
-    "FreeJobAlert"
+    "SarkariExam"
    ],
    "reported": {
-    "opens": "2026-12-24",
+    "opens": "2026-07-25",
+    "closes": "2026-08-14",
+    "education": [
+     "B.Tech/BE",
+     "B.Ed/Teaching"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 35,
+     "max": 50
+    },
+    "advt_no": "51/2026",
+    "total": 828
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "B.Tech/BE",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 35,
+    "max": 50
+   },
+   "advt_no": "51/2026",
+   "opens": "2026-07-25",
+   "closes": "2026-08-14",
+   "total": 828,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "e089f01364f8",
+   "title": "JKSSB Warder Recruitment 2026-27",
+   "url": "https://jkssb.nic.in/Pdf/Instructions_Notice_Warder_23122026.pdf",
+   "page_url": "https://jkssb.nic.in/",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
+   "type": "recruitment",
+   "first_seen": "2026-12-23T18:01:15+05:30",
+   "last_seen": "2026-12-23T18:01:15+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-07-27",
     "closes": "2027-01-22",
     "education": [
      "10th",
      "12th",
+     "Diploma",
      "Graduate",
-     "B.Tech/BE"
+     "B.Tech/BE",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate"
     ],
     "categories_mentioned": [
      "EWS",
@@ -113,11 +185,7 @@
      "SC",
      "ST"
     ],
-    "age": {
-     "min": 18,
-     "max": 40
-    },
-    "advt_no": "tification No. 05 of 2026",
+    "advt_no": "tification No. 05 of 2026)",
     "total": 288
    },
    "verification": "official_link",
@@ -125,8 +193,12 @@
    "education": [
     "10th",
     "12th",
+    "Diploma",
     "Graduate",
-    "B.Tech/BE"
+    "B.Tech/BE",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate"
    ],
    "categories_mentioned": [
     "EWS",
@@ -136,16 +208,144 @@
     "SC",
     "ST"
    ],
-   "age": {
-    "min": 18,
-    "max": 40
-   },
-   "advt_no": "tification No. 05 of 2026",
-   "opens": "2026-12-24",
+   "age": {},
+   "advt_no": "tification No. 05 of 2026)",
+   "opens": "2026-07-27",
    "closes": "2027-01-22",
    "total": 288,
    "details_from": "portal",
    "verify_attempts": 1
+  },
+  {
+   "id": "5afdbfb22bc0",
+   "title": "LSSSSB 10+2 Level Recruitment 2026-27",
+   "url": "https://lssssb.ladakh.gov.in/storage/uploads/advertisements/LSSSSB%20Advertisement%20Notice%20for%2010+2%20Level.pdf",
+   "page_url": "https://lssssb.ladakh.gov.in",
+   "apply_url": null,
+   "org": "lssssb.ladakh.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Ladakh",
+   "type": "recruitment",
+   "first_seen": "2026-12-23T18:01:15+05:30",
+   "last_seen": "2026-12-23T18:01:15+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-23",
+    "closes": "2027-01-22",
+    "education": [
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 40
+    },
+    "advt_no": "LSSSSB/2026/02)",
+    "categories": {
+     "UR": 2,
+     "ST": 136,
+     "EWS": 10
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 40
+   },
+   "advt_no": "LSSSSB/2026/02)",
+   "opens": "2026-12-23",
+   "closes": "2027-01-22",
+   "categories": {
+    "UR": 2,
+    "ST": 136,
+    "EWS": 10
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "34e0dc26fbdd",
+   "title": "Maharashtra RTO Driver Recruitment 2026",
+   "url": "https://transport.maharashtra.gov.in/Site/Upload/GR/Vehicle-Driver-Recruitment-Advertisement-2026.pdf",
+   "page_url": "https://transport.maharashtra.gov.in",
+   "apply_url": null,
+   "org": "transport.maharashtra.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Maharashtra",
+   "type": "recruitment",
+   "first_seen": "2026-12-23T18:01:15+05:30",
+   "last_seen": "2026-12-23T18:01:15+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-24",
+    "closes": "2027-01-13",
+    "education": [
+     "10th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "PAK/Ka.3/01/2026)",
+    "total": 117
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "verified_via": "direct"
   }
  ]
 }
