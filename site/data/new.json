@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-23T15:21:08+05:30",
- "jobs": []
+ "updated_at": "2026-12-23T15:51:25+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-23T15:51:25+05:30",
+   "baseline": false,
+   "id": "0522ecedaee2",
+   "title": "Vacancy Notice No. 48/2026 for the post of General Manager (OP&BD) at Corporate Office, DFCCIL on deputation basis.",
+   "url": "https://dfccil.com/upload/VN_48_2026_231226_5SHF.pdf",
+   "page_url": "https://dfccil.com/",
+   "org": "DFCCIL",
+   "source_id": "dfccil",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-23T15:51:25+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-23",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
