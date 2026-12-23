@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-23T16:30:14+05:30",
- "jobs": []
+ "updated_at": "2026-12-23T17:00:30+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-23T17:00:30+05:30",
+   "baseline": false,
+   "id": "6722193a4571",
+   "title": "प्रसूति एवं स्त्री रोग विभाग, एम्स में पद (परयोजना अनुसंधान वैज्ञानिक-III, गैर चिकित्सा) हेतु आवेदन आमंत्रित किए जाते है/applications are invited for post ( Project Research Scienitst-III, Non Medical) at Dept. of Obstetrics & Gynecology, AIIMS (Project Code - I-2073)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25498",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-23T17:00:30+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-06",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
