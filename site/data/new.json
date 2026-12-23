@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-23T20:02:18+05:30",
- "jobs": []
+ "updated_at": "2026-12-23T20:32:58+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-23T20:32:58+05:30",
+   "baseline": false,
+   "id": "c392562e1fd6",
+   "title": "23 Dec 2026 Assistant Section Officer (Advt. No. 15 of 2026-27) – Written Examination Programme Notice NEW picture_as_pdf View PDF",
+   "url": "https://opsc.gov.in/wp-content/uploads/2026/12/152627_ASO_Programme_Notice.pdf",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "recruitment",
+   "last_seen": "2026-12-23T20:32:58+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-23",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
