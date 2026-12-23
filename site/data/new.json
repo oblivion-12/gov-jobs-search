@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-23T06:25:46+05:30",
- "jobs": []
+ "updated_at": "2026-12-23T06:55:59+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-23T06:55:59+05:30",
+   "baseline": false,
+   "id": "c4f513ebbf42",
+   "title": "16 Nov 2026 Assistant Executive Engineer (Civil) (Advt. No. 07 of 2026-27) – Scribe Notice picture_as_pdf View PDF",
+   "url": "https://opsc.gov.in/wp-content/uploads/2026/11/072627_scribe_0001.pdf",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "recruitment",
+   "last_seen": "2026-12-23T06:55:59+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-11-16",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-23T06:55:59+05:30",
+   "baseline": false,
+   "id": "cdd01c59038a",
+   "title": "16 Nov 2026 Assistant Executive Engineer (Civil) (Advt. No. 07 of 2026-27) – Programme of Preliminary Examination picture_as_pdf View PDF",
+   "url": "https://opsc.gov.in/wp-content/uploads/2026/12/072627_progrmWrt.pdf",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "recruitment",
+   "last_seen": "2026-12-23T06:55:59+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-11-16",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
