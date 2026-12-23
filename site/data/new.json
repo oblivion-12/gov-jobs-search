@@ -1,19 +1,69 @@
 {
- "updated_at": "2026-12-23T17:00:30+05:30",
+ "updated_at": "2026-12-23T17:31:06+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-23T17:00:30+05:30",
+   "first_seen": "2026-12-23T17:31:06+05:30",
    "baseline": false,
-   "id": "6722193a4571",
-   "title": "प्रसूति एवं स्त्री रोग विभाग, एम्स में पद (परयोजना अनुसंधान वैज्ञानिक-III, गैर चिकित्सा) हेतु आवेदन आमंत्रित किए जाते है/applications are invited for post ( Project Research Scienitst-III, Non Medical) at Dept. of Obstetrics & Gynecology, AIIMS (Project Code - I-2073)",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25498",
+   "id": "253b5760e20f",
+   "title": "Rectt Test : 704 Posts of Vice-Principal in Education department, GNCTD",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27094/",
+   "page_url": "https://www.upsc.gov.in/home/",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-23T17:31:06+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "total": 704
+  },
+  {
+   "first_seen": "2026-12-23T17:31:06+05:30",
+   "baseline": false,
+   "id": "cc9747332b2f",
+   "title": "Rectt Test : 124 Posts of Principal in Education Department, GNCTD",
+   "url": "https://www.upsc.gov.in/latest-updates/recruitment-test/27090/",
+   "page_url": "https://www.upsc.gov.in/home/",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-23T17:31:06+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "total": 124
+  },
+  {
+   "first_seen": "2026-12-23T17:31:06+05:30",
+   "baseline": false,
+   "id": "7129a461c7c8",
+   "title": "प्रसूति एवं स्त्री रोग विभाग, एम्स में पद (परियोजना अनुसंधान वैज्ञानिक-I, गैर चिकित्सा) हेतु आवेदन आमंत्रित किए जाते है/applications are invited for post (Project Research Scienitst-I, Non Medical) at Dept. of Obstetrics & Gynecology, AIIMS (Project Code - I-2073)",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25502",
    "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
    "org": "AIIMS New Delhi",
    "source_id": "aiimsdelhi",
    "sector": "Medical",
    "state": "Delhi",
    "type": "recruitment",
-   "last_seen": "2026-12-23T17:00:30+05:30",
+   "last_seen": "2026-12-23T17:31:06+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
@@ -24,6 +74,78 @@
    "categories_mentioned": [],
    "age": {},
    "advt_no": null
+  },
+  {
+   "id": "d4299f4cf0cd",
+   "title": "JKSSB Warder Recruitment 2026",
+   "url": "https://jkssb.nic.in/Pdf/Online_Applications_Warder_23122026.pdf",
+   "page_url": "https://www.jkssb.nic.in/",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
+   "type": "recruitment",
+   "first_seen": "2026-12-23T17:31:06+05:30",
+   "last_seen": "2026-12-23T17:31:06+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-24",
+    "closes": "2027-01-22",
+    "education": [
+     "10th",
+     "12th",
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 40
+    },
+    "advt_no": "tification No. 05 of 2026",
+    "total": 288
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Graduate",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 40
+   },
+   "advt_no": "tification No. 05 of 2026",
+   "opens": "2026-12-24",
+   "closes": "2027-01-22",
+   "total": 288,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
