@@ -1,4 +1,53 @@
 {
- "updated_at": "2026-12-24T12:52:04+05:30",
- "jobs": []
+ "updated_at": "2026-12-24T13:22:14+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-24T13:22:14+05:30",
+   "baseline": false,
+   "id": "e81a14138fec",
+   "title": "11 Dec 2026 Assistant Executive Engineer (Civil & Mechanical) (Advt. No. 13 of 2026-27) – Document Verification Notice NEW picture_as_pdf View PDF",
+   "url": "https://opsc.gov.in/wp-content/uploads/2026/12/132627_AEE_Civil_DocVeri_Notice.pdf",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "result",
+   "last_seen": "2026-12-24T13:22:14+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-11",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-24T13:22:14+05:30",
+   "baseline": false,
+   "id": "2c75456cc714",
+   "title": "8 Dec 2026 Assistant Executive Engineer (Civil / Mechanical) (Advt. No. 13 of 2026-27) – Notice relating to Odisha Bandh on 09.12.2026 picture_as_pdf View PDF",
+   "url": "https://opsc.gov.in/wp-content/uploads/2026/12/132627_AEE_Civil_Mech_Odisha_Bandh.pdf",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "recruitment",
+   "last_seen": "2026-12-24T13:22:14+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-09",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
