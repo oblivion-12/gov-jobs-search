@@ -1,4 +1,100 @@
 {
- "updated_at": "2026-12-24T09:20:07+05:30",
- "jobs": []
+ "updated_at": "2026-12-24T09:50:23+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-24T09:50:23+05:30",
+   "baseline": false,
+   "id": "646a45284213",
+   "title": "Application window (Online Link) to apply for Young Professionals at Bhilai Steel Plant/Chandrapur Ferro Alloy Plant agst Advt. No. BSP-21/26-27",
+   "url": "https://sailcareers.com/SAIL2026YPBSPCFP/Default.aspx",
+   "page_url": "https://sailcareers.com/",
+   "org": "SAIL",
+   "source_id": "sail",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-24T09:50:23+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "BSP-21/26-27"
+  },
+  {
+   "id": "09789020c375",
+   "title": "Manipur Police Recruitment 2026",
+   "url": "https://manipurpolice.gov.in/wp-content/uploads/2026/11/Corrigendum-.pdf",
+   "page_url": "https://manipurpolice.gov.in/",
+   "apply_url": null,
+   "org": "manipurpolice.gov.in",
+   "source_id": "portal",
+   "sector": "Police/CAPF",
+   "state": "Manipur",
+   "type": "recruitment",
+   "first_seen": "2026-12-24T09:50:23+05:30",
+   "last_seen": "2026-12-24T09:50:23+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "closes": "2026-12-31",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "total": 2698
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "B.Ed/Teaching",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": "2026-12-31",
+   "total": 2698,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
