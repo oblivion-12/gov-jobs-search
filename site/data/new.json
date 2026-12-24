@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-24T17:36:00+05:30",
+ "updated_at": "2026-12-24T18:06:38+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-24T17:36:00+05:30",
+   "first_seen": "2026-12-24T18:06:38+05:30",
    "baseline": false,
-   "id": "1d2ad403d20a",
-   "title": "Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates for calling of e-dossiers in respect of post Code 802/23 under Combined Examination Scheme. Date: 24-12-2026 | 18.64 MB Download",
-   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/802-23.pdf",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
-   "sector": "State SSB",
-   "state": "Delhi",
-   "type": "result",
-   "last_seen": "2026-12-24T17:36:00+05:30",
+   "id": "c6fac2ad1bd7",
+   "title": "Active Employers 5.9 M Job Applications Submitted 1.5 M Total Job Listings 3.6 M Active Vacancies 3.7 L",
+   "url": "https://one.ncs.gov.in/",
+   "page_url": "https://ncs.gov.in",
+   "org": "National Career Service",
+   "source_id": "ncs",
+   "sector": "Central",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-24T18:06:38+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-24",
+   "posted": null,
    "opens": null,
    "closes": null,
    "education": [],
@@ -26,74 +26,52 @@
    "advt_no": null
   },
   {
-   "id": "d611dbaef515",
-   "title": "WCD&SC Mancherial Recruitment 2026",
-   "url": "https://cdn.s3waas.gov.in/s33dd48ab31d016ffcbf3314df2b3cb9ce/uploads/2026/12/17981086761792.pdf",
-   "page_url": "http://wdcw.tg.nic.in",
-   "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-24T17:36:00+05:30",
-   "last_seen": "2026-12-24T17:36:00+05:30",
+   "first_seen": "2026-12-24T18:06:38+05:30",
    "baseline": false,
+   "id": "505850648000",
+   "title": "List of provisionally Selected candidates for various positions of Aerospace business",
+   "url": "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/Webhosting-Selected_kps0226241226.pdf",
+   "page_url": "https://www.bemlindia.in/careers/",
+   "org": "BEML",
+   "source_id": "beml",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-24T18:06:38+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-24T18:06:38+05:30",
+   "baseline": false,
+   "id": "343a3f2061b7",
+   "title": "List of provisionally Selected candidates for the Post of Assistant Manager (Gr III) R&D, Maritime business",
+   "url": "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/WebhostingSelectedAMMaritimeBusiness_kps1226.pdf",
+   "page_url": "https://www.bemlindia.in/careers/",
+   "org": "BEML",
+   "source_id": "beml",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-24T18:06:38+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "reported_by": [
-    "FreeJobAlert"
-   ],
-   "reported": {
-    "opens": "2026-12-26",
-    "closes": "2027-01-10",
-    "education": [
-     "12th",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "B.Ed/Teaching",
-     "Post Graduate",
-     "PhD"
-    ],
-    "categories_mentioned": [
-     "SC"
-    ],
-    "age": {
-     "min": 18,
-     "max": 35
-    },
-    "advt_no": "A/05/2026",
-    "total": 2027
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "12th",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "B.Ed/Teaching",
-    "Post Graduate",
-    "PhD"
-   ],
-   "categories_mentioned": [
-    "SC"
-   ],
-   "age": {
-    "min": 18,
-    "max": 35
-   },
-   "advt_no": "A/05/2026",
-   "opens": "2026-12-26",
-   "closes": "2027-01-10",
-   "total": 2027,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
