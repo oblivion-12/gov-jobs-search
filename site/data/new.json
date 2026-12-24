@@ -1,68 +1,53 @@
 {
- "updated_at": "2026-12-24T15:04:31+05:30",
+ "updated_at": "2026-12-24T15:34:48+05:30",
  "jobs": [
   {
-   "id": "7998aea098e9",
-   "title": "NMDC Apprentice Recruitment 2026-27",
-   "url": "https://www.nmdc.co.in/cms-admin/Upload/Career_Documents/7ff0dade80b84ad0a75df255f88eb145_20261224110302135.pdf",
-   "page_url": "https://www.nmdc.co.in",
-   "apply_url": null,
-   "org": "NMDC",
-   "source_id": "nmdc",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-24T15:04:31+05:30",
-   "last_seen": "2026-12-24T15:04:31+05:30",
+   "first_seen": "2026-12-24T15:34:48+05:30",
    "baseline": false,
+   "id": "ec0c508e067c",
+   "title": "Declaration of Result of skill Test (Shorthand & Typing) and shortlisting of candidates for calling of e-dossiers in respect of post Code 802/23 under Combined Examination Scheme. Date: 24-12-2026 | 4.37 MB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/803-23-compressed.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "result",
+   "last_seen": "2026-12-24T15:34:48+05:30",
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-01-06",
-    "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "Pharmacy"
-    ],
-    "categories_mentioned": [
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "total": 247
-   },
-   "verification": "official_file",
-   "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
+   "posted": "2026-12-24",
    "opens": null,
    "closes": null,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Pharmacy"
-   ],
-   "categories_mentioned": [
-    "OBC",
-    "SC",
-    "ST"
-   ],
+   "education": [],
+   "categories_mentioned": [],
    "age": {},
-   "advt_no": null,
-   "verified_via": "direct"
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-24T15:34:48+05:30",
+   "baseline": false,
+   "id": "4c3eb28c3b42",
+   "title": "List of provisionally Selected candidates for the Post of Assistant Manager(Gr III)-Analysis",
+   "url": "https://www.bemlindia.in/wp-content/plugins/career/WCP/DATA/Writereaddata/Career/WebhostingSelectedAM-%20Analysis241226.pdf",
+   "page_url": "https://www.bemlindia.in/careers/",
+   "org": "BEML",
+   "source_id": "beml",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2026-12-24T15:34:48+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
   }
  ]
 }
