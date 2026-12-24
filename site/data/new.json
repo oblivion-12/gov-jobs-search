@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-25T00:55:25+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-25T00:55:25+05:30",
-   "baseline": false,
-   "id": "634819066998",
-   "title": "Maintenance activity has been scheduled from Friday, 25th December 2026 0600 AM to Saturday, 26th December 2026 0745 AM (opens in a new tab)",
-   "url": "https://www.indiapost.gov.in/api/documents/file/100aafm2qcck0ibyx34u110abd20fhmp0sj813g2tn01es10711d0e24w34dhs",
-   "page_url": "https://www.indiapost.gov.in/",
-   "org": "India Post",
-   "source_id": "indiapost",
-   "sector": "Postal",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-25T00:55:25+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-26",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-25T01:25:36+05:30",
+ "jobs": []
 }
