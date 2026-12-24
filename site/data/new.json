@@ -1,53 +1,30 @@
 {
- "updated_at": "2026-12-24T09:50:23+05:30",
+ "updated_at": "2026-12-24T10:20:51+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-24T09:50:23+05:30",
-   "baseline": false,
-   "id": "646a45284213",
-   "title": "Application window (Online Link) to apply for Young Professionals at Bhilai Steel Plant/Chandrapur Ferro Alloy Plant agst Advt. No. BSP-21/26-27",
-   "url": "https://sailcareers.com/SAIL2026YPBSPCFP/Default.aspx",
-   "page_url": "https://sailcareers.com/",
-   "org": "SAIL",
-   "source_id": "sail",
-   "sector": "PSU",
+   "id": "f7007e6d505d",
+   "title": "RRC Western Railway Apprentice Recruitment 2026 Notification Out for 6473 Posts, No Written Exam",
+   "url": "https://www.rrc-wr.com/rrwc/Files/a7479ce6-d489-4555-9a96-a82f5c99870f.pdf",
+   "page_url": "https://www.rrc-wr.com/",
+   "apply_url": null,
+   "org": "RRC Western Railway",
+   "source_id": "rrcwr",
+   "sector": "Railway",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-24T09:50:23+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": "BSP-21/26-27"
-  },
-  {
-   "id": "09789020c375",
-   "title": "Manipur Police Recruitment 2026",
-   "url": "https://manipurpolice.gov.in/wp-content/uploads/2026/11/Corrigendum-.pdf",
-   "page_url": "https://manipurpolice.gov.in/",
-   "apply_url": null,
-   "org": "manipurpolice.gov.in",
-   "source_id": "portal",
-   "sector": "Police/CAPF",
-   "state": "Manipur",
-   "type": "recruitment",
-   "first_seen": "2026-12-24T09:50:23+05:30",
-   "last_seen": "2026-12-24T09:50:23+05:30",
+   "first_seen": "2026-12-24T10:20:51+05:30",
+   "last_seen": "2026-12-24T10:20:51+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2026-01-01",
    "reported_by": [
     "FreeJobAlert"
    ],
    "reported": {
-    "closes": "2026-12-31",
+    "opens": "2026-12-24",
+    "closes": "2027-01-23",
     "education": [
      "10th",
      "12th",
@@ -55,34 +32,36 @@
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "Nursing",
-     "B.Ed/Teaching",
-     "Post Graduate",
-     "PhD"
+     "MBBS/Medical",
+     "B.Ed/Teaching"
     ],
     "categories_mentioned": [
+     "EWS",
+     "ExSM",
      "OBC",
      "PwBD",
      "SC",
      "ST"
     ],
-    "total": 2698
+    "age": {
+     "max": 24
+    },
+    "total": 6473
    },
-   "verification": "official_link",
+   "verification": "official_file",
    "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": null,
    "education": [
-    "10th",
     "12th",
     "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "Nursing",
-    "B.Ed/Teaching",
-    "Post Graduate",
-    "PhD"
+    "MBBS/Medical"
    ],
    "categories_mentioned": [
+    "EWS",
+    "ExSM",
     "OBC",
     "PwBD",
     "SC",
@@ -90,9 +69,84 @@
    ],
    "age": {},
    "advt_no": null,
-   "opens": null,
-   "closes": "2026-12-31",
-   "total": 2698,
+   "total": 6473,
+   "categories": {
+    "UR": 24,
+    "ST": 53,
+    "OBC": 51,
+    "EWS": 24
+   },
+   "verified_via": "direct"
+  },
+  {
+   "id": "030e3bae9738",
+   "title": "NABARD Assistant Manager Grade A Recruitment 2027 Online Form for 158 Post",
+   "url": "https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf?csrt=12790729195479698897",
+   "page_url": "https://www.nabard.org/EngDefault.aspx",
+   "apply_url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+   "org": "NABARD",
+   "source_id": "nabard",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-24T10:20:51+05:30",
+   "last_seen": "2026-12-24T10:20:51+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-12-23",
+    "closes": "2027-01-11",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 30
+    },
+    "advt_no": "06 / Grade A /2026-27"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 30
+   },
+   "advt_no": "06 / Grade A /2026-27",
+   "opens": "2026-12-23",
+   "closes": "2027-01-11",
    "details_from": "portal",
    "verify_attempts": 1
   }
