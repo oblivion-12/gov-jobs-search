@@ -1,53 +1,308 @@
 {
- "updated_at": "2026-12-24T19:07:07+05:30",
+ "updated_at": "2026-12-24T19:37:21+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-24T19:07:07+05:30",
+   "id": "f005e5d4ec22",
+   "title": "UP Meerut Conductor Bharti 2026-27",
+   "url": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/pdf/C_202612241711216594.pdf",
+   "page_url": "https://upsrtc.up.gov.in",
+   "apply_url": null,
+   "org": "upsrtc.up.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-24T19:37:21+05:30",
+   "last_seen": "2026-12-24T19:37:21+05:30",
    "baseline": false,
-   "id": "b5f8e3039486",
-   "title": "Corrigendum dated 24.12.2026 in connection with CRP-PO/MTs-XVI",
-   "url": "https://www.ibps.in/index.php/management-trainees-xvi/",
-   "page_url": "https://www.ibps.in/",
-   "org": "IBPS",
-   "source_id": "ibps",
-   "sector": "Bank",
-   "state": "All India",
-   "type": "corrigendum",
-   "last_seen": "2026-12-24T19:07:07+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-24",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-25",
+    "closes": "2027-01-08",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 40
+    },
+    "advt_no": "Y633/2026)",
+    "total": 4087,
+    "categories": {
+     "UR": 324,
+     "SC": 170,
+     "ST": 16,
+     "OBC": 218,
+     "EWS": 82
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 40
+   },
+   "advt_no": "Y633/2026)",
+   "opens": "2026-12-25",
+   "closes": "2027-01-08",
+   "total": 4087,
+   "categories": {
+    "UR": 324,
+    "SC": 170,
+    "ST": 16,
+    "OBC": 218,
+    "EWS": 82
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
   },
   {
-   "first_seen": "2026-12-24T19:07:07+05:30",
+   "id": "966c18a4adda",
+   "title": "UP Ghaziabad Conductor Bharti 2026-27",
+   "url": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/pdf/C_202612241816249464.pdf",
+   "page_url": "https://upsrtc.up.gov.in",
+   "apply_url": null,
+   "org": "upsrtc.up.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-24T19:37:21+05:30",
+   "last_seen": "2026-12-24T19:37:21+05:30",
    "baseline": false,
-   "id": "4aed214f94ea",
-   "title": "Corrigendum dated 24.12.2026 in connection with CRP-SPL-XVI",
-   "url": "https://www.ibps.in/index.php/specialist-officers-xvi/",
-   "page_url": "https://www.ibps.in/",
-   "org": "IBPS",
-   "source_id": "ibps",
-   "sector": "Bank",
-   "state": "All India",
-   "type": "corrigendum",
-   "last_seen": "2026-12-24T19:07:07+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-24",
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-08",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 40
+    },
+    "advt_no": "1414/UPSRTC/e-/Recruitment/2026)",
+    "total": 4087
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 40
+   },
+   "advt_no": "1414/UPSRTC/e-/Recruitment/2026)",
    "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
+   "closes": "2027-01-08",
+   "total": 4087,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "adc6f4115a1f",
+   "title": "UPSRTC Conductor Bharti 2026-27",
+   "url": "https://upsrtc.up.gov.in/site/writereaddata/UploadNews/corrigendum/pdf/C_202612241646559255.pdf",
+   "page_url": "https://upsrtc.up.gov.in",
+   "apply_url": null,
+   "org": "upsrtc.up.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Uttar Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-24T19:37:21+05:30",
+   "last_seen": "2026-12-24T19:37:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-25",
+    "closes": "2027-01-08",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing",
+     "Pharmacy",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 40
+    },
+    "advt_no": "6270/UPSRTC/26-810f/Recruitment/2010)",
+    "total": 4087
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing",
+    "Pharmacy",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 40
+   },
+   "advt_no": "6270/UPSRTC/26-810f/Recruitment/2010)",
+   "opens": "2026-12-25",
+   "closes": "2027-01-08",
+   "total": 4087,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "18836e2f8e01",
+   "title": "Indian Navy SSC Officer Recruitment 2027",
+   "url": "https://www.joinindiannavy.gov.in/files/SSC_Jan_28_Notification.pdf",
+   "page_url": "https://www.joinindiannavy.gov.in",
+   "apply_url": null,
+   "org": "Indian Navy",
+   "source_id": "navy",
+   "sector": "Defence",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-24T19:37:21+05:30",
+   "last_seen": "2026-12-24T19:37:21+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-01-01",
+    "closes": "2027-02-04",
+    "education": [
+     "10th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "total": 270
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
    "age": {},
-   "advt_no": null
+   "advt_no": null,
+   "opens": "2027-01-01",
+   "closes": "2027-02-04",
+   "total": 270,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
