@@ -1,71 +1,81 @@
 {
- "updated_at": "2026-12-25T21:22:00+05:30",
+ "updated_at": "2026-12-25T21:52:17+05:30",
  "jobs": [
   {
-   "id": "a6ac5c65409b",
-   "title": "Ri Bhoi District Recruitment 2027",
-   "url": "https://cdn.s3waas.gov.in/s3fe8c15fed5f808006ce95eddb7366e35/uploads/2026/12/17979203403223.pdf",
-   "page_url": "http://ribhoi.gov.in",
+   "id": "1eacd1ea2db8",
+   "title": "ESIC Hyderabad Faculty & Senior Resident Recruitment 2026 – Walk-in for 68 Posts",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/RECRUITMENT_OF_FACULTY_AND_SENIOR_RESIDENTS_ON_CONTRACTUAL_BASIS_1798091002.pdf",
+   "page_url": "https://www.esic.gov.in",
    "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "org": "ESIC",
+   "source_id": "esic",
+   "sector": "Medical",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-25T21:22:00+05:30",
-   "last_seen": "2026-12-25T21:22:00+05:30",
+   "first_seen": "2026-12-25T21:52:17+05:30",
+   "last_seen": "2026-12-25T21:52:17+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-01",
+   "posted": "2026-01-01",
    "reported_by": [
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-22",
-    "closes": "2027-01-31",
+    "closes": "2027-01-04",
     "education": [
-     "8th",
-     "12th",
-     "ITI",
-     "Diploma",
      "Graduate",
-     "B.Tech/BE"
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Pharmacy",
+     "Post Graduate"
     ],
     "categories_mentioned": [
-     "PwBD",
+     "EWS",
+     "ExSM",
+     "OBC",
      "SC",
      "ST"
     ],
-    "age": {
-     "min": 18,
-     "max": 32
-    },
-    "advt_no": "DCRB (DSC)8/92/Pt.III/10)"
+    "advt_no": "03/2026)",
+    "total": 68,
+    "categories": {
+     "UR": 29,
+     "SC": 7,
+     "ST": 7,
+     "OBC": 17,
+     "EWS": 8
+    }
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "8th",
-    "12th",
-    "ITI",
-    "Diploma",
     "Graduate",
-    "B.Tech/BE"
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Pharmacy",
+    "Post Graduate"
    ],
    "categories_mentioned": [
-    "PwBD",
+    "EWS",
+    "ExSM",
+    "OBC",
     "SC",
     "ST"
    ],
-   "age": {
-    "min": 18,
-    "max": 32
+   "age": {},
+   "advt_no": "03/2026)",
+   "opens": null,
+   "closes": "2027-01-04",
+   "total": 68,
+   "categories": {
+    "UR": 29,
+    "SC": 7,
+    "ST": 7,
+    "OBC": 17,
+    "EWS": 8
    },
-   "advt_no": "DCRB (DSC)8/92/Pt.III/10)",
-   "opens": "2026-12-22",
-   "closes": "2027-01-31",
    "details_from": "portal",
    "verify_attempts": 1
   }
