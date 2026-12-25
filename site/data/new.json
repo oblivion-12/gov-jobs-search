@@ -1,30 +1,152 @@
 {
- "updated_at": "2026-12-25T11:59:43+05:30",
+ "updated_at": "2026-12-25T12:29:56+05:30",
  "jobs": [
   {
-   "id": "60f8ee369d94",
-   "title": "MPPSC State Service Examination 2027 Online Form",
-   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
-   "page_url": "https://mppsc.mp.gov.in",
+   "id": "1d1e7d73f007",
+   "title": "MPPSC Pre Recruitment 2027",
+   "url": "https://mppsc.mp.gov.in/uploads/files/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+   "page_url": "https://mppsc.mp.gov.in/",
    "apply_url": null,
    "org": "MPPSC",
    "source_id": "mppsc",
    "sector": "State PSC",
    "state": "Madhya Pradesh",
    "type": "recruitment",
-   "first_seen": "2026-12-25T11:59:43+05:30",
-   "last_seen": "2026-12-25T11:59:43+05:30",
+   "first_seen": "2026-12-25T12:29:56+05:30",
+   "last_seen": "2026-12-25T12:29:56+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2027-01-01",
    "reported_by": [
-    "GovtJobGuru"
+    "SarkariExam"
    ],
    "reported": {
     "opens": "2026-12-26",
     "closes": "2027-01-08",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching"
+    ],
+    "categories_mentioned": [
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 33
+    },
+    "advt_no": "15-16/2026",
+    "total": 397
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 33
+   },
+   "advt_no": "15-16/2026",
+   "opens": "2026-12-26",
+   "closes": "2027-01-08",
+   "total": 397,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "cfb539ef8c43",
+   "title": "JKSSB JSA & Junior Assistant Recruitment 2027",
+   "url": "https://jkssb.nic.in/Pdf/ADVT_13OF2026_24122026.pdf",
+   "page_url": "https://jkssb.nic.in",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
+   "type": "recruitment",
+   "first_seen": "2026-12-25T12:29:56+05:30",
+   "last_seen": "2026-12-25T12:29:56+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-01-05",
+    "closes": "2027-02-03",
+    "education": [
+     "10th",
+     "Graduate",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "tification No. 13 of 2026)",
+    "total": 409
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2027-01-05",
+   "closes": "2027-02-03",
+   "education": [
+    "B.Tech/BE",
+    "Nursing",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "tification No. 13 of 2026",
+   "verified_via": "direct"
+  },
+  {
+   "id": "e7e2741cdb42",
+   "title": "KFD Beat Forest Guard Recruitment 2026",
+   "url": "https://aranya.gov.in/aranyacms/(S(ireb1tt0dfhy4xyohsrdtbpw))/downloads/Recruitment/Publication%20Kannada%20English.pdf",
+   "page_url": "https://aranya.gov.in",
+   "apply_url": "https://cetonline.karnataka.gov.in/kfd_2026/Account/Login",
+   "org": "aranya.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-25T12:29:56+05:30",
+   "last_seen": "2026-12-25T12:29:56+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-11-23",
+    "closes": "2026-12-25",
     "education": [
      "12th",
      "ITI",
@@ -34,18 +156,12 @@
      "Post Graduate"
     ],
     "categories_mentioned": [
-     "EWS",
      "ExSM",
-     "OBC",
      "PwBD",
      "SC",
      "ST"
     ],
-    "age": {
-     "min": 21,
-     "max": 40
-    },
-    "advt_no": "15/2026)",
+    "advt_no": "KFD/HOFF/B9(RCT)/8/2026-PnR-KFD)",
     "total": 4087
    },
    "verification": "official_link",
@@ -59,20 +175,15 @@
     "Post Graduate"
    ],
    "categories_mentioned": [
-    "EWS",
     "ExSM",
-    "OBC",
     "PwBD",
     "SC",
     "ST"
    ],
-   "age": {
-    "min": 21,
-    "max": 40
-   },
-   "advt_no": "15/2026)",
-   "opens": "2026-12-26",
-   "closes": "2027-01-08",
+   "age": {},
+   "advt_no": "KFD/HOFF/B9(RCT)/8/2026-PnR-KFD)",
+   "opens": "2026-11-23",
+   "closes": "2026-12-25",
    "total": 4087,
    "details_from": "portal",
    "verify_attempts": 1
