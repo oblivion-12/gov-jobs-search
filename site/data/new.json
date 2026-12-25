@@ -1,4 +1,93 @@
 {
- "updated_at": "2026-12-25T20:29:49+05:30",
- "jobs": []
+ "updated_at": "2026-12-25T21:00:02+05:30",
+ "jobs": [
+  {
+   "id": "b433f0067768",
+   "title": "MPPSC State Forest Exam 2027 Notification",
+   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
+   "page_url": "https://mppsc.mp.gov.in/",
+   "apply_url": null,
+   "org": "MPPSC",
+   "source_id": "mppsc",
+   "sector": "State PSC",
+   "state": "Madhya Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-25T21:00:02+05:30",
+   "last_seen": "2026-12-25T21:00:02+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-26",
+    "closes": "2027-01-08",
+    "education": [
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 30
+    },
+    "advt_no": "15/2026)",
+    "total": 4087,
+    "categories": {
+     "UR": 8,
+     "SC": 10,
+     "ST": 12,
+     "OBC": 3
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 30
+   },
+   "advt_no": "15/2026)",
+   "opens": "2026-12-26",
+   "closes": "2027-01-08",
+   "total": 4087,
+   "categories": {
+    "UR": 8,
+    "SC": 10,
+    "ST": 12,
+    "OBC": 3
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
