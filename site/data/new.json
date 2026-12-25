@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-25T21:00:02+05:30",
+ "updated_at": "2026-12-25T21:22:00+05:30",
  "jobs": [
   {
-   "id": "b433f0067768",
-   "title": "MPPSC State Forest Exam 2027 Notification",
-   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Forest_Service_Examination_2027_Dated_24_12_2026.pdf",
-   "page_url": "https://mppsc.mp.gov.in/",
+   "id": "a6ac5c65409b",
+   "title": "Ri Bhoi District Recruitment 2027",
+   "url": "https://cdn.s3waas.gov.in/s3fe8c15fed5f808006ce95eddb7366e35/uploads/2026/12/17979203403223.pdf",
+   "page_url": "http://ribhoi.gov.in",
    "apply_url": null,
-   "org": "MPPSC",
-   "source_id": "mppsc",
-   "sector": "State PSC",
-   "state": "Madhya Pradesh",
+   "org": "cdn.s3waas.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-25T21:00:02+05:30",
-   "last_seen": "2026-12-25T21:00:02+05:30",
+   "first_seen": "2026-12-25T21:22:00+05:30",
+   "last_seen": "2026-12-25T21:22:00+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -23,69 +23,49 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-26",
-    "closes": "2027-01-08",
+    "opens": "2026-12-22",
+    "closes": "2027-01-31",
     "education": [
+     "8th",
      "12th",
      "ITI",
      "Diploma",
      "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Post Graduate"
+     "B.Tech/BE"
     ],
     "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
+     "PwBD",
      "SC",
      "ST"
     ],
     "age": {
-     "min": 21,
-     "max": 30
+     "min": 18,
+     "max": 32
     },
-    "advt_no": "15/2026)",
-    "total": 4087,
-    "categories": {
-     "UR": 8,
-     "SC": 10,
-     "ST": 12,
-     "OBC": 3
-    }
+    "advt_no": "DCRB (DSC)8/92/Pt.III/10)"
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
+    "8th",
     "12th",
     "ITI",
     "Diploma",
     "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Post Graduate"
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
+    "PwBD",
     "SC",
     "ST"
    ],
    "age": {
-    "min": 21,
-    "max": 30
+    "min": 18,
+    "max": 32
    },
-   "advt_no": "15/2026)",
-   "opens": "2026-12-26",
-   "closes": "2027-01-08",
-   "total": 4087,
-   "categories": {
-    "UR": 8,
-    "SC": 10,
-    "ST": 12,
-    "OBC": 3
-   },
+   "advt_no": "DCRB (DSC)8/92/Pt.III/10)",
+   "opens": "2026-12-22",
+   "closes": "2027-01-31",
    "details_from": "portal",
    "verify_attempts": 1
   }
