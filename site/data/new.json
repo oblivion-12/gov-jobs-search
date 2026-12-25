@@ -1,4 +1,81 @@
 {
- "updated_at": "2026-12-25T11:29:30+05:30",
- "jobs": []
+ "updated_at": "2026-12-25T11:59:43+05:30",
+ "jobs": [
+  {
+   "id": "60f8ee369d94",
+   "title": "MPPSC State Service Examination 2027 Online Form",
+   "url": "https://mppsc.mp.gov.in/uploads/advertisement/Advt_State_Service_Exam_2027_Dated_24_12_2026.pdf",
+   "page_url": "https://mppsc.mp.gov.in",
+   "apply_url": null,
+   "org": "MPPSC",
+   "source_id": "mppsc",
+   "sector": "State PSC",
+   "state": "Madhya Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-25T11:59:43+05:30",
+   "last_seen": "2026-12-25T11:59:43+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-26",
+    "closes": "2027-01-08",
+    "education": [
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 40
+    },
+    "advt_no": "15/2026)",
+    "total": 4087
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 40
+   },
+   "advt_no": "15/2026)",
+   "opens": "2026-12-26",
+   "closes": "2027-01-08",
+   "total": 4087,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
