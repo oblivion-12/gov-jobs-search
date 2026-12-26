@@ -1,4 +1,81 @@
 {
- "updated_at": "2026-12-26T12:20:23+05:30",
- "jobs": []
+ "updated_at": "2026-12-26T12:50:39+05:30",
+ "jobs": [
+  {
+   "id": "47e8afa0b15a",
+   "title": "TMC Medical & Non Medical Posts Recruitment 2027 - Apply Online for 48 Posts | Last Date 08-01-2027",
+   "url": "https://tmc.gov.in/medical/frm_Registration.aspx",
+   "page_url": "https://tmc.gov.in/",
+   "apply_url": "https://tmc.gov.in/medical/frm_Registration.aspx",
+   "org": "tmc.gov.in",
+   "source_id": "portal",
+   "sector": "Medical",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-26T12:50:39+05:30",
+   "last_seen": "2026-12-26T12:50:39+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-08",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "opens": "2026-12-15",
+    "closes": "2027-01-08",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Pharmacy",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 27,
+     "max": 55
+    },
+    "advt_no": "tification",
+    "total": 48
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Pharmacy",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 27,
+    "max": 55
+   },
+   "advt_no": "tification",
+   "opens": "2026-12-15",
+   "closes": "2027-01-08",
+   "total": 48,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
