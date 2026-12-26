@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-26T23:53:46+05:30",
- "jobs": []
+ "updated_at": "2026-12-27T00:00:00+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-27T00:00:00+05:30",
+   "baseline": false,
+   "id": "082e412316da",
+   "title": "13 Dec 2027 RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR EMERGENCY MEDICINE, S-08/43",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdqx9TZEVjD3pj",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "result",
+   "last_seen": "2026-12-27T00:00:00+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-12-13",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "D-1/E-1/2026"
+  }
+ ]
 }
