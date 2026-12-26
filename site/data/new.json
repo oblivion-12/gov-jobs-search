@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-26T09:21:04+05:30",
- "jobs": []
+ "updated_at": "2026-12-26T09:51:18+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-26T09:51:18+05:30",
+   "baseline": false,
+   "id": "efb8ace4ec62",
+   "title": "आईसीएमआर वित्त पोषित अनुसंधान परियोजना में अस्थायी और गैर-संस्थागत पदों हेतु न्युरोलॉजी विभाग, एम्म में आवेदन आमंत्रित किए जाते है/Applications are invited for purely tempoaray and contractual non institutional project under ICMR funded research project at Dept. of Neurology, AIIMS (Project Code I-2",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25516",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2026-12-26T09:51:18+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
