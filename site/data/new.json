@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-27T16:56:22+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-27T16:56:22+05:30",
-   "baseline": false,
-   "id": "416c5a0fe8b4",
-   "title": "Display of Provisional Answer Key(s) and question Paper with recorded Responses for inviting challenges to the Provisional Answer Key(s) of UGC-NET December 2026 Exam Read More",
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261227162701.pdf",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "answer_key",
-   "last_seen": "2026-12-27T16:56:22+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-27T17:26:47+05:30",
+ "jobs": []
 }
