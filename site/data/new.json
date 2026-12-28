@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-28T15:03:21+05:30",
- "jobs": []
+ "updated_at": "2026-12-28T15:33:47+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-28T15:33:47+05:30",
+   "baseline": false,
+   "id": "4a22b148a750",
+   "title": "Release of Tier-I marks and shortlisting of candidates for Tier-Il Exam for the Assistant Manager (General) under Post Code 02/26 in Delhi Tourism & Transportation Development Corporation Ltd. (DTTDC). Date: 28-12-2026 | 379.75 KB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/02-26.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "result",
+   "last_seen": "2026-12-28T15:33:47+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-28",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
