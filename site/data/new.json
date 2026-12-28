@@ -1,29 +1,205 @@
 {
- "updated_at": "2026-12-28T10:31:17+05:30",
+ "updated_at": "2026-12-28T11:01:28+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-28T10:31:17+05:30",
-   "baseline": false,
-   "id": "587537f82a9b",
-   "title": "Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata",
-   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5269",
-   "page_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "org": "Reserve Bank of India",
-   "source_id": "rbi",
-   "sector": "Bank",
-   "state": "All India",
+   "id": "b5723d89ca17",
+   "title": "Madras High Court Recruitment 2026-27",
+   "url": "https://www.mhc.tn.gov.in/recruitment/docs/NOTIFICATION%20for%20Junior%20Transcriptor,%20Bearer,%20Transport%20Assistant%20-2026.pdf",
+   "page_url": "https://www.mhc.tn.gov.in/",
+   "apply_url": "https://www.mhc.tn.gov.in/recruitment/login",
+   "org": "mhc.tn.gov.in",
+   "source_id": "portal",
+   "sector": "Judiciary",
+   "state": "Tamil Nadu",
    "type": "recruitment",
-   "last_seen": "2026-12-28T10:31:17+05:30",
+   "first_seen": "2026-12-28T11:01:28+05:30",
+   "last_seen": "2026-12-28T11:01:28+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-27",
+    "education": [
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "212/2026)",
+    "total": 468
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2027-01-27",
+   "education": [
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 53
+   },
+   "advt_no": "212 / 2026",
+   "verified_via": "direct"
+  },
+  {
+   "id": "579334ec75fa",
+   "title": "Punjab Superior Judicial Service Recruitment 2026-27",
+   "url": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_psjs_28122026_0242e.pdf",
+   "page_url": "https://highcourtchd.gov.in",
+   "apply_url": null,
+   "org": "highcourtchd.gov.in",
+   "source_id": "portal",
+   "sector": "Judiciary",
+   "state": "Punjab",
+   "type": "recruitment",
+   "first_seen": "2026-12-28T11:01:28+05:30",
+   "last_seen": "2026-12-28T11:01:28+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": null,
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-01-05",
+    "closes": "2027-01-31",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "PwBD",
+     "SC"
+    ],
+    "age": {
+     "min": 35,
+     "max": 45
+    },
+    "advt_no": "No.254 Gaz.I/VI.F.2)",
+    "total": 468
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "PwBD",
+    "SC"
+   ],
+   "age": {
+    "min": 35,
+    "max": 45
+   },
+   "advt_no": "No.254 Gaz.I/VI.F.2)",
+   "opens": "2027-01-05",
+   "closes": "2027-01-31",
+   "total": 468,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "963dac10a1cc",
+   "title": "Haryana Super Judicial Service Recruitment 2026-27",
+   "url": "https://highcourtchd.gov.in/sub_pages/left_menu/recruitments/judicialofficers/openings/advts_hsjs_28122026_b0c05.pdf",
+   "page_url": "https://highcourtchd.gov.in",
+   "apply_url": null,
+   "org": "highcourtchd.gov.in",
+   "source_id": "portal",
+   "sector": "Judiciary",
+   "state": "Haryana",
+   "type": "recruitment",
+   "first_seen": "2026-12-28T11:01:28+05:30",
+   "last_seen": "2026-12-28T11:01:28+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-01-05",
+    "closes": "2027-01-31",
+    "education": [
+     "10th",
+     "B.Tech/BE",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "PwBD",
+     "SC"
+    ],
+    "age": {
+     "min": 35,
+     "max": 45
+    },
+    "advt_no": "No.255 Gaz.I/VI.F.2)",
+    "total": 32
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "B.Tech/BE",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "PwBD",
+    "SC"
+   ],
+   "age": {
+    "min": 35,
+    "max": 45
+   },
+   "advt_no": "No.255 Gaz.I/VI.F.2)",
+   "opens": "2027-01-05",
+   "closes": "2027-01-31",
+   "total": 32,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
