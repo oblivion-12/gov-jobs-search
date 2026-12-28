@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-28T10:00:39+05:30",
- "jobs": []
+ "updated_at": "2026-12-28T10:31:17+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-28T10:31:17+05:30",
+   "baseline": false,
+   "id": "587537f82a9b",
+   "title": "Engagement of Part-Time Medical Consultant (MC) in the Bank on Contract Basis with Fixed Hourly Remuneration, Kolkata",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5269",
+   "page_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "org": "Reserve Bank of India",
+   "source_id": "rbi",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-28T10:31:17+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
