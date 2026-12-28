@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-28T16:03:59+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-28T16:03:59+05:30",
-   "baseline": false,
-   "id": "229ef5e31c4e",
-   "title": "Click here to view/download Corrigendum against Notice for DV and Trials dated 21/12/2026 - Uploaded on 28-12-2026",
-   "url": "https://www.rrc-wr.com/rrwc/Files/57538fe7-63eb-4635-a594-132eef0b4901.pdf",
-   "page_url": "https://www.rrc-wr.com/",
-   "org": "RRC Western Railway",
-   "source_id": "rrcwr",
-   "sector": "Railway",
-   "state": "All India",
-   "type": "result",
-   "last_seen": "2026-12-28T16:03:59+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-28",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-28T16:23:58+05:30",
+ "jobs": []
 }
