@@ -1,4 +1,215 @@
 {
- "updated_at": "2026-12-28T23:27:42+05:30",
- "jobs": []
+ "updated_at": "2026-12-28T23:57:52+05:30",
+ "jobs": [
+  {
+   "id": "f7d208e38b62",
+   "title": "JKSSB Recruitment 2026",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_15OF2026_28122026.pdf",
+   "page_url": "https://www.jkssb.nic.in",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
+   "type": "recruitment",
+   "first_seen": "2026-12-28T23:57:52+05:30",
+   "last_seen": "2026-12-28T23:57:52+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2027-02-08",
+    "closes": "2027-03-09",
+    "education": [
+     "10th",
+     "B.Tech/BE",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 28
+    },
+    "total": 1346
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2027-02-08",
+   "closes": "2027-03-09",
+   "education": [
+    "B.Tech/BE",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 30,
+    "max": 40
+   },
+   "advt_no": "tification No",
+   "total": 1346,
+   "verified_via": "direct"
+  },
+  {
+   "id": "2dd90f0ad2a6",
+   "title": "JKSSB Recruitment 2026",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_17OF2026_28122026.pdf",
+   "page_url": "https://www.jkssb.nic.in",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
+   "type": "recruitment",
+   "first_seen": "2026-12-28T23:57:52+05:30",
+   "last_seen": "2026-12-28T23:57:52+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2027-01-30",
+    "closes": "2027-02-28",
+    "education": [
+     "10th",
+     "12th",
+     "B.Tech/BE",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 28
+    },
+    "advt_no": "tification No. 17 of 2026",
+    "total": 187
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2027-01-30",
+   "closes": "2027-02-28",
+   "education": [
+    "B.Tech/BE",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 30,
+    "max": 40
+   },
+   "advt_no": "tification No",
+   "total": 187,
+   "verified_via": "direct"
+  },
+  {
+   "id": "209314a5d4e9",
+   "title": "JKSSB Recruitment 2026",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_16OF2026_28122026.pdf",
+   "page_url": "https://www.jkssb.nic.in",
+   "apply_url": null,
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
+   "type": "recruitment",
+   "first_seen": "2026-12-28T23:57:52+05:30",
+   "last_seen": "2026-12-28T23:57:52+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2027-02-15",
+    "closes": "2027-03-16",
+    "education": [
+     "10th",
+     "Diploma",
+     "B.Tech/BE",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 28
+    },
+    "total": 1111
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2027-02-15",
+   "closes": "2027-03-16",
+   "education": [
+    "B.Tech/BE",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 30,
+    "max": 40
+   },
+   "advt_no": "tification No",
+   "total": 1111,
+   "verified_via": "direct"
+  }
+ ]
 }
