@@ -1,4 +1,148 @@
 {
- "updated_at": "2026-12-28T20:26:14+05:30",
- "jobs": []
+ "updated_at": "2026-12-28T20:56:27+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-28T20:56:27+05:30",
+   "baseline": false,
+   "id": "52033fe96841",
+   "title": "NEW ACC CEE Exam Admit Card is live! Know More → | NEW CUET(PG) Application form is live! Know More → | NEW Advance City Intimation SHRESHTA(NETS) 2027! is live! Know More → | NEW CMAT-2027 application form is live! Know More → | NEW CC/Scribe/Invigilator Empanelment is live! Know More →",
+   "url": "https://exams.nta.nic.in/acccee/",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-28T20:56:27+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2026-12-28T20:56:27+05:30",
+   "baseline": false,
+   "id": "634c743aa977",
+   "title": "Release of Admit Cards for Common Entrance Examination for Army Cadet College ACC (10+2) / ACC(Graduate) – January 2027- Reg. Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261228203515.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "admit_card",
+   "last_seen": "2026-12-28T20:56:27+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "12th",
+    "Graduate"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "9c79c9b7c7e5",
+   "title": "NPCIL Stipendiary Trainee Recruitment 2027",
+   "url": "https://www.npcilcareers.co.in/MAPSSTSA20261222/documents/Advt.pdf",
+   "page_url": "https://www.npcilcareers.co.in",
+   "apply_url": "https://www.npcilcareers.co.in/MAPSSTSA20261222/candidate/Default.aspx",
+   "org": "NPCIL",
+   "source_id": "npcil",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-28T20:56:27+05:30",
+   "last_seen": "2026-12-28T20:56:27+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-29",
+    "closes": "2027-01-18",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "Nursing"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 25
+    },
+    "advt_no": "NPCIL/MAPS/HRM/2026/01)",
+    "total": 8,
+    "categories": {
+     "UR": 26,
+     "SC": 11,
+     "ST": 3,
+     "OBC": 22,
+     "EWS": 6
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "Nursing"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 25
+   },
+   "advt_no": "NPCIL/MAPS/HRM/2026/01)",
+   "opens": "2026-12-29",
+   "closes": "2027-01-18",
+   "total": 8,
+   "categories": {
+    "UR": 26,
+    "SC": 11,
+    "ST": 3,
+    "OBC": 22,
+    "EWS": 6
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
