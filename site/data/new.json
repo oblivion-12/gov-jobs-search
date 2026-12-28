@@ -1,29 +1,86 @@
 {
- "updated_at": "2026-12-28T16:54:14+05:30",
+ "updated_at": "2026-12-28T17:24:28+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-28T16:54:14+05:30",
+   "first_seen": "2026-12-28T17:24:28+05:30",
    "baseline": false,
-   "id": "f3d905a5f98c",
-   "title": "वरिष्ठ सचिवालय सहायक (SSA) पद हेतु द्वितीय चरण के दस्तावेज़ सत्यापन के लिए चयनित अभ्यर्थियों की सूची एवं सूचना (भर्ती अधिसूचना संख्या 01/2025)। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122847.pdf",
+   "id": "2bf962f53c19",
+   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत वरिष्ठ सचिवालय सहायक(SSA) के पद हेतु दस्तावेज़ के द्वितीय चरण के लिए दस्तावेज़ जमा करने की अंतिम तिथि में विस्तार। नई",
+   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122834.pdf",
    "page_url": "https://kvs.gov.in",
    "org": "Kendriya Vidyalaya Sangathan",
    "source_id": "kvs",
    "sector": "Teaching",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-28T16:54:14+05:30",
+   "last_seen": "2026-12-28T17:24:28+05:30",
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-26",
+   "posted": "2026-12-28",
    "opens": null,
-   "closes": null,
+   "closes": "2026-12-28",
    "education": [],
    "categories_mentioned": [],
    "age": {},
    "advt_no": null
+  },
+  {
+   "id": "b2d530dbfc1e",
+   "title": "High Court of Madras Recruitment 2027 - Apply Online for 143 Various Posts | Last Date 27-01-2027",
+   "url": "https://www.mhc.tn.gov.in/recruitment/login",
+   "page_url": "https://www.mhc.tn.gov.in/",
+   "apply_url": "https://www.mhc.tn.gov.in/recruitment/login",
+   "org": "mhc.tn.gov.in",
+   "source_id": "portal",
+   "sector": "Judiciary",
+   "state": "Tamil Nadu",
+   "type": "recruitment",
+   "first_seen": "2026-12-28T17:24:28+05:30",
+   "last_seen": "2026-12-28T17:24:28+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-27",
+   "reported_by": [
+    "IndGovtJobs"
+   ],
+   "reported": {
+    "closes": "2027-01-27",
+    "education": [
+     "8th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "advt_no": "212/2026",
+    "total": 143
+   },
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2027-01-27",
+   "education": [
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "212/2026",
+   "verified_via": "direct"
   }
  ]
 }
