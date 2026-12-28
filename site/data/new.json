@@ -1,85 +1,72 @@
 {
- "updated_at": "2026-12-28T17:24:28+05:30",
+ "updated_at": "2026-12-28T17:54:41+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-28T17:24:28+05:30",
-   "baseline": false,
-   "id": "2bf962f53c19",
-   "title": "भर्ती अधिसूचना संख्या 01/2025 के अंतर्गत वरिष्ठ सचिवालय सहायक(SSA) के पद हेतु दस्तावेज़ के द्वितीय चरण के लिए दस्तावेज़ जमा करने की अंतिम तिथि में विस्तार। नई",
-   "url": "https://cdnbbsr.s3waas.gov.in/s32d2ca7eedf739ef4c3800713ec482e1a/uploads/2026/12/2026122834.pdf",
-   "page_url": "https://kvs.gov.in",
-   "org": "Kendriya Vidyalaya Sangathan",
-   "source_id": "kvs",
-   "sector": "Teaching",
-   "state": "All India",
+   "id": "ef9359d76dfd",
+   "title": "Goa Samagra Shiksha Recruitment 2026",
+   "url": "https://www.goa.gov.in/wp-content/uploads/2026/12/GSS-Advertisement-2026-27.pdf",
+   "page_url": "https://goa.gov.in/",
+   "apply_url": null,
+   "org": "goa.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Goa",
    "type": "recruitment",
-   "last_seen": "2026-12-28T17:24:28+05:30",
+   "first_seen": "2026-12-28T17:54:41+05:30",
+   "last_seen": "2026-12-28T17:54:41+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-28",
-   "opens": null,
-   "closes": "2026-12-28",
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "id": "b2d530dbfc1e",
-   "title": "High Court of Madras Recruitment 2027 - Apply Online for 143 Various Posts | Last Date 27-01-2027",
-   "url": "https://www.mhc.tn.gov.in/recruitment/login",
-   "page_url": "https://www.mhc.tn.gov.in/",
-   "apply_url": "https://www.mhc.tn.gov.in/recruitment/login",
-   "org": "mhc.tn.gov.in",
-   "source_id": "portal",
-   "sector": "Judiciary",
-   "state": "Tamil Nadu",
-   "type": "recruitment",
-   "first_seen": "2026-12-28T17:24:28+05:30",
-   "last_seen": "2026-12-28T17:24:28+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2027-01-27",
+   "posted": "2026-01-01",
    "reported_by": [
-    "IndGovtJobs"
+    "FreeJobAlert"
    ],
    "reported": {
-    "closes": "2027-01-27",
+    "closes": "2027-03-31",
     "education": [
-     "8th",
      "12th",
+     "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "LLB/Law"
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
     ],
     "categories_mentioned": [
+     "OBC",
      "SC",
      "ST"
     ],
-    "age": {
-     "max": 40
-    },
-    "advt_no": "212/2026",
-    "total": 143
+    "total": 100
    },
    "verification": "official_file",
    "hidden": false,
    "details_from": "official",
    "verify_attempts": 1,
    "opens": null,
-   "closes": "2027-01-27",
+   "closes": "2027-01-08",
    "education": [
+    "Diploma",
+    "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
-    "LLB/Law"
+    "B.Ed/Teaching",
+    "Post Graduate"
    ],
-   "categories_mentioned": [],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
    "age": {},
-   "advt_no": "212/2026",
+   "advt_no": null,
+   "categories": {
+    "UR": 62,
+    "SC": 2,
+    "ST": 11,
+    "OBC": 25
+   },
    "verified_via": "direct"
   }
  ]
