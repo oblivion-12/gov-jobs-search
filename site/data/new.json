@@ -1,4 +1,31 @@
 {
- "updated_at": "2026-12-29T13:59:13+05:30",
- "jobs": []
+ "updated_at": "2026-12-29T14:29:31+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-29T14:29:31+05:30",
+   "baseline": false,
+   "id": "ff19247df39a",
+   "title": "notifications_active Notifications NEW View Notifications chevron_right",
+   "url": "https://opsc.gov.in/notifications",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "result",
+   "last_seen": "2026-12-29T14:29:31+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [
+    "Nursing"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
