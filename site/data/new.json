@@ -1,29 +1,55 @@
 {
- "updated_at": "2026-12-29T18:47:54+05:30",
+ "updated_at": "2026-12-29T19:18:10+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-29T18:47:54+05:30",
-   "baseline": false,
-   "id": "b6f69185b33c",
-   "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
-   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
-   "page_url": "https://bpsc.bihar.gov.in/",
-   "org": "BPSC",
-   "source_id": "bpsc",
-   "sector": "State PSC",
-   "state": "Bihar",
+   "id": "f9e896aca01c",
+   "title": "CGSSB Recruitment 2026",
+   "url": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798548105154-99491880.pdf",
+   "page_url": "https://cgssb.cgstate.gov.in",
+   "apply_url": null,
+   "org": "cgssb.cgstate.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Chhattisgarh",
    "type": "recruitment",
-   "last_seen": "2026-12-29T18:47:54+05:30",
+   "first_seen": "2026-12-29T19:18:10+05:30",
+   "last_seen": "2026-12-29T19:18:10+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-29",
+    "closes": "2027-01-18",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate",
+     "PhD"
+    ],
+    "advt_no": "S.S.B./Exam F-20/2026/5074",
+    "total": 5659
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate",
+    "PhD"
+   ],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": "16/2026 AEDO"
+   "advt_no": "S.S.B./Exam F-20/2026/5074",
+   "opens": "2026-12-29",
+   "closes": "2027-01-18",
+   "total": 5659,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
