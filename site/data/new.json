@@ -1,4 +1,207 @@
 {
- "updated_at": "2026-12-29T20:19:00+05:30",
- "jobs": []
+ "updated_at": "2026-12-29T20:49:09+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-29T20:49:09+05:30",
+   "baseline": false,
+   "id": "2fc2083c7c7b",
+   "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL SCREENING TEST (PST) FOR THE POSTS OF MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. | 2026-12-29",
+   "url": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c259a107003b/publicNotice",
+   "page_url": "https://www.hssc.gov.in/",
+   "org": "HSSC",
+   "source_id": "hssc",
+   "sector": "State SSB",
+   "state": "Haryana",
+   "type": "recruitment",
+   "last_seen": "2026-12-29T20:49:09+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2022-12-26",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "01/2026"
+  },
+  {
+   "id": "ffa25959d70a",
+   "title": "MPPGCL Recruitment 2027",
+   "url": "https://mppgcl.mp.gov.in/CAREER/5074/Advertisement_2026-27_Phase-I_5074_29122026.pdf",
+   "page_url": "https://mppgcl.mp.gov.in",
+   "apply_url": null,
+   "org": "mppgcl.mp.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Madhya Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-29T20:49:09+05:30",
+   "last_seen": "2026-12-29T20:49:09+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-31",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 40
+    },
+    "categories": {
+     "UR": 116,
+     "SC": 55,
+     "ST": 112,
+     "OBC": 57,
+     "EWS": 35
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 40
+   },
+   "advt_no": null,
+   "opens": null,
+   "closes": "2027-01-31",
+   "categories": {
+    "UR": 116,
+    "SC": 55,
+    "ST": 112,
+    "OBC": 57,
+    "EWS": 35
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "90df8a193391",
+   "title": "CGSSB Constable Bharti 2027",
+   "url": "https://cgssb.cgstate.gov.in/uploads/posts/1798547513105-150431354.pdf",
+   "page_url": "https://cgssb.cgstate.gov.in",
+   "apply_url": "https://vyapamprofile.cgstate.gov.in/online/",
+   "org": "cgssb.cgstate.gov.in",
+   "source_id": "portal",
+   "sector": "Police/CAPF",
+   "state": "Chhattisgarh",
+   "type": "recruitment",
+   "first_seen": "2026-12-29T20:49:09+05:30",
+   "last_seen": "2026-12-29T20:49:09+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-29",
+    "closes": "2027-01-18",
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "ExSM",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 28
+    },
+    "advt_no": "CGSSB/Exam F-20/2026/5074)",
+    "total": 5659
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "ExSM",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 28
+   },
+   "advt_no": "CGSSB/Exam F-20/2026/5074)",
+   "opens": "2026-12-29",
+   "closes": "2027-01-18",
+   "total": 5659,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
