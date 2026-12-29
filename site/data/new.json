@@ -1,80 +1,29 @@
 {
- "updated_at": "2026-12-29T18:17:41+05:30",
+ "updated_at": "2026-12-29T18:47:54+05:30",
  "jobs": [
   {
-   "id": "2907a23d7e8e",
-   "title": "NTPC Assistant Officer Recruitment 2027",
-   "url": "https://careers.ntpc.co.in/recruitment/pdf_viewer.php?token=L3dpRlJYUUR5aWJKM2t4OThQM1NqY0pKOW8reG1JWnNDclB5YWxPekphN0VWQkVPTGRRRFVURkMzbkd2NzhwNlJ5Y08rNkp3NENmSFZFUHlPNWc1OE8rdUJLS1EwTUlja25sMzdSbFViUWc9OjpheWtxV0x5b2VxUThUNTlsdXFRT0JRPT0%3D",
-   "page_url": "https://ntpc.co.in",
-   "apply_url": "https://careers.ntpc.co.in/recruitment/login.php",
-   "org": "NTPC",
-   "source_id": "ntpc",
-   "sector": "PSU",
-   "state": "All India",
-   "type": "recruitment",
-   "first_seen": "2026-12-29T18:17:41+05:30",
-   "last_seen": "2026-12-29T18:17:41+05:30",
+   "first_seen": "2026-12-29T18:47:54+05:30",
    "baseline": false,
+   "id": "b6f69185b33c",
+   "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
+   "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
+   "page_url": "https://bpsc.bihar.gov.in/",
+   "org": "BPSC",
+   "source_id": "bpsc",
+   "sector": "State PSC",
+   "state": "Bihar",
+   "type": "recruitment",
+   "last_seen": "2026-12-29T18:47:54+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-29",
-    "closes": "2027-01-12",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "OBC",
-     "PwBD",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "20/22)",
-    "total": 354
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "8th",
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
    "age": {},
-   "advt_no": "20/22)",
-   "opens": "2026-12-29",
-   "closes": "2027-01-12",
-   "total": 354,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": "16/2026 AEDO"
   }
  ]
 }
