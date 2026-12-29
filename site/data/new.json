@@ -1,53 +1,81 @@
 {
- "updated_at": "2026-12-29T19:18:10+05:30",
+ "updated_at": "2026-12-29T19:48:30+05:30",
  "jobs": [
   {
-   "id": "f9e896aca01c",
-   "title": "CGSSB Recruitment 2026",
-   "url": "https://cgssb.cgstate.gov.in/uploads/pdfs/1798548105154-99491880.pdf",
-   "page_url": "https://cgssb.cgstate.gov.in",
+   "id": "92afb4417535",
+   "title": "SOFED Recruitment 2027",
+   "url": "https://sofed.tripura.gov.in/sites/default/files/documents/Recruitment%20Notification%20NO.09-2026-27.pdf",
+   "page_url": "https://sofed.tripura.gov.in",
    "apply_url": null,
-   "org": "cgssb.cgstate.gov.in",
+   "org": "sofed.tripura.gov.in",
    "source_id": "portal",
    "sector": "Other",
-   "state": "Chhattisgarh",
+   "state": "Tripura",
    "type": "recruitment",
-   "first_seen": "2026-12-29T19:18:10+05:30",
-   "last_seen": "2026-12-29T19:18:10+05:30",
+   "first_seen": "2026-12-29T19:48:30+05:30",
+   "last_seen": "2026-12-29T19:48:30+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
+   "posted": "2027-01-01",
    "reported_by": [
-    "FreeJobAlert"
+    "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-29",
-    "closes": "2027-01-18",
+    "opens": "2027-01-01",
+    "closes": "2027-01-20",
     "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "Post Graduate",
-     "PhD"
+     "MBBS/Medical",
+     "LLB/Law",
+     "Post Graduate"
     ],
-    "advt_no": "S.S.B./Exam F-20/2026/5074",
-    "total": 5659
+    "categories_mentioned": [
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 50
+    },
+    "advt_no": "09/2026-27)",
+    "total": 354
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "Post Graduate",
-    "PhD"
+    "MBBS/Medical",
+    "LLB/Law",
+    "Post Graduate"
    ],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": "S.S.B./Exam F-20/2026/5074",
-   "opens": "2026-12-29",
-   "closes": "2027-01-18",
-   "total": 5659,
+   "categories_mentioned": [
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 50
+   },
+   "advt_no": "09/2026-27)",
+   "opens": "2027-01-01",
+   "closes": "2027-01-20",
+   "total": 354,
    "details_from": "portal",
    "verify_attempts": 1
   }
