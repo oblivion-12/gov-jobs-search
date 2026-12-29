@@ -1,23 +1,23 @@
 {
- "updated_at": "2026-12-29T17:17:10+05:30",
+ "updated_at": "2026-12-29T17:47:24+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-29T17:17:10+05:30",
+   "first_seen": "2026-12-29T17:47:24+05:30",
    "baseline": false,
-   "id": "96a4ffda8ae4",
-   "title": "30 Nov 2026 Assistant Professor (Broad Speciality) (Emergency Medicine) (Advt. No. 03 of 2025-26) – Recommendation Notice picture_as_pdf View PDF",
-   "url": "https://opsc.gov.in/wp-content/uploads/2026/11/032526_APBS_Recommend_EM_.pdf",
-   "page_url": "https://opsc.gov.in/",
-   "org": "OPSC",
-   "source_id": "opsc",
-   "sector": "State PSC",
-   "state": "Odisha",
+   "id": "334570be86f0",
+   "title": "पदनाम-पशुधन प्रसार अधिकारी(Advt-76) के अभिलेख सन्निरीक्षा की तिथि हेतु क्लिक करें",
+   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261229410051751.pdf",
+   "page_url": "https://sssc.uk.gov.in/",
+   "org": "UKSSSC",
+   "source_id": "uksssc",
+   "sector": "State SSB",
+   "state": "Uttarakhand",
    "type": "recruitment",
-   "last_seen": "2026-12-29T17:17:10+05:30",
+   "last_seen": "2026-12-29T17:47:24+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-11-30",
+   "posted": "2026-12-29",
    "opens": null,
    "closes": null,
    "education": [],
@@ -26,167 +26,103 @@
    "advt_no": null
   },
   {
-   "first_seen": "2026-12-29T17:17:10+05:30",
+   "first_seen": "2026-12-29T17:47:24+05:30",
    "baseline": false,
-   "id": "f8c84e48b308",
-   "title": "27 Nov 2026 Assistant Horticulture Officer (Advt. No. 06 of 2026-27) – Result of Written Examination picture_as_pdf View PDF",
-   "url": "https://opsc.gov.in/wp-content/uploads/2026/11/062627_AHO_Written_Result.pdf",
-   "page_url": "https://opsc.gov.in/",
-   "org": "OPSC",
-   "source_id": "opsc",
-   "sector": "State PSC",
-   "state": "Odisha",
-   "type": "result",
-   "last_seen": "2026-12-29T17:17:10+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-11-27",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "id": "fe3e84da6c2c",
-   "title": "ESIC Haridwar Recruitment 2026",
-   "url": "https://esic.gov.in/attachments/recruitmentfile/Walk_in_Interview_on_31_12_2026_for_recruitment_of_Faculty_and_Senior_Residents_on_a_contract_basis_at_ESIC_Medical_College_amp_Hospital_Haridwar_1798533280.pdf",
-   "page_url": "https://esic.gov.in",
-   "apply_url": null,
-   "org": "ESIC",
-   "source_id": "esic",
-   "sector": "Medical",
+   "id": "c0eb0a7e2597",
+   "title": "Click here to view/download Corrigendum to Notice dated 25-12-2026 - Uploaded on 29-12-2026",
+   "url": "https://www.rrc-wr.com/rrwc/Files/78aea1a0-effc-4c9d-bab6-a333f8440cd0.pdf",
+   "page_url": "https://www.rrc-wr.com/",
+   "org": "RRC Western Railway",
+   "source_id": "rrcwr",
+   "sector": "Railway",
    "state": "All India",
+   "type": "corrigendum",
+   "last_seen": "2026-12-29T17:47:24+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-12-29",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null,
+   "total": 1
+  },
+  {
+   "id": "d06f53e689b8",
+   "title": "CGPSC State Service Exam 2026 Online Form",
+   "url": "https://psc.cg.gov.in/PDFs/advertisement/STATE_SERVICE_EXAMINATION-2026_ADVERTISEMENT%20(29-12-2026).pdf",
+   "page_url": "https://www.psc.cg.gov.in",
+   "apply_url": null,
+   "org": "CGPSC",
+   "source_id": "cgpsc",
+   "sector": "State PSC",
+   "state": "Chhattisgarh",
    "type": "recruitment",
-   "first_seen": "2026-12-29T17:17:10+05:30",
-   "last_seen": "2026-12-29T17:17:10+05:30",
+   "first_seen": "2026-12-29T17:47:24+05:30",
+   "last_seen": "2026-12-29T17:47:24+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
+   "posted": "2026-12-29",
    "reported_by": [
-    "FreeJobAlert"
+    "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2026-12-31",
+    "opens": "2027-01-04",
+    "closes": "2027-02-02",
     "education": [
-     "10th",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Pharmacy",
-     "Post Graduate",
-     "PhD"
+     "B.Tech/BE"
     ],
     "categories_mentioned": [
-     "EWS",
+     "ExSM",
      "OBC",
      "PwBD",
      "SC",
      "ST"
     ],
-    "total": 140,
+    "age": {
+     "min": 21,
+     "max": 35
+    },
+    "advt_no": "06/2026/Exam/Dated 29/12/2026)",
+    "total": 2026,
     "categories": {
-     "UR": 22,
-     "SC": 7,
-     "ST": 2,
-     "OBC": 9,
-     "EWS": 2
+     "UR": 60,
+     "SC": 15,
+     "ST": 45,
+     "OBC": 20
     }
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "10th",
-    "B.Tech/BE",
-    "MBBS/Medical",
-    "Pharmacy",
-    "Post Graduate",
-    "PhD"
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
-    "EWS",
+    "ExSM",
     "OBC",
     "PwBD",
     "SC",
     "ST"
    ],
-   "age": {},
-   "advt_no": null,
-   "opens": null,
-   "closes": "2026-12-31",
-   "total": 140,
-   "categories": {
-    "UR": 22,
-    "SC": 7,
-    "ST": 2,
-    "OBC": 9,
-    "EWS": 2
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "50af88a94305",
-   "title": "UPSSSC Junior Analyst Food Marks 2026",
-   "url": "https://upsssc.gov.in//ViewPdf.aspx?9DDBDEi7BqWv3y7+Fr4RH1heoMbVCNO/d4hiSQbjExM=",
-   "page_url": "https://upsssc.gov.in/",
-   "apply_url": "https://upsssc.gov.in/AllNotifications.aspx",
-   "org": "UPSSSC",
-   "source_id": "upsssc",
-   "sector": "State SSB",
-   "state": "Uttar Pradesh",
-   "type": "recruitment",
-   "first_seen": "2026-12-29T17:17:10+05:30",
-   "last_seen": "2026-12-29T17:17:10+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "reported_by": [
-    "SarkariExam"
-   ],
-   "reported": {
-    "opens": "2024-04-15",
-    "closes": "2024-05-15",
-    "education": [
-     "B.Tech/BE",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "OBC",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "max": 40
-    },
-    "advt_no": "04-Exam/2024",
-    "total": 417
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "B.Tech/BE",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "SC",
-    "ST"
-   ],
    "age": {
-    "max": 40
+    "min": 21,
+    "max": 35
    },
-   "advt_no": "04-Exam/2024",
-   "opens": "2024-04-15",
-   "closes": "2024-05-15",
-   "total": 417,
+   "advt_no": "06/2026/Exam/Dated 29/12/2026)",
+   "opens": "2027-01-04",
+   "closes": "2027-02-02",
+   "total": 2026,
+   "categories": {
+    "UR": 60,
+    "SC": 15,
+    "ST": 45,
+    "OBC": 20
+   },
    "details_from": "portal",
    "verify_attempts": 1
   }
