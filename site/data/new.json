@@ -1,192 +1,96 @@
 {
- "updated_at": "2026-12-29T10:51:31+05:30",
+ "updated_at": "2026-12-29T11:21:49+05:30",
  "jobs": [
   {
-   "id": "51c5ff167099",
-   "title": "ASBB Internship Position Recruitment 2026-27",
-   "url": "https://www.asbb.gov.in/pdf/whats_new/281226/Advertisement%20Internship%20Position%20(Biodiversity).pdf",
-   "page_url": "https://www.asbb.gov.in",
-   "apply_url": null,
-   "org": "asbb.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "first_seen": "2026-12-29T11:21:49+05:30",
+   "baseline": false,
+   "id": "fb0ed8bbbcce",
+   "title": "Click here to view the detailed advertisement. - [pdf, 41.9 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Advertisement-Advisor-NWCS-11.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-29T10:51:31+05:30",
-   "last_seen": "2026-12-29T10:51:31+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
+   "last_seen": "2026-12-29T11:21:49+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-01-06",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE",
-     "MBBS/Medical",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "SC"
-    ],
-    "age": {
-     "min": 18,
-     "max": 23
-    },
-    "total": 2500
-   },
-   "verification": "official_link",
-   "hidden": false,
+   "opens": null,
+   "closes": "2027-01-12",
    "education": [
-    "8th",
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
     "Post Graduate"
    ],
    "categories_mentioned": [
-    "SC"
+    "ExSM"
    ],
    "age": {
-    "min": 18,
-    "max": 23
+    "max": 62
    },
-   "advt_no": null,
-   "opens": null,
-   "closes": "2027-01-06",
-   "total": 2500,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": null
   },
   {
-   "id": "fea96bc53b39",
-   "title": "DLSA Shivamogga Para Legal Volunteer Recruitment 2026-27",
-   "url": "https://cdnbbsr.s3waas.gov.in/s3ec0321c5bba1dd6aed9ab48c2b34c1a0/uploads/2026/12/2026122691.pdf",
-   "page_url": "https://shivamogga.dcourts.gov.in/",
-   "apply_url": null,
-   "org": "cdnbbsr.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
+   "first_seen": "2026-12-29T11:21:49+05:30",
+   "baseline": false,
+   "id": "e61db964c1ef",
+   "title": "Click here to download the Application Form. - [pdf, 121.52 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Application-form-Advisor1.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
    "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-29T10:51:31+05:30",
-   "last_seen": "2026-12-29T10:51:31+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
+   "last_seen": "2026-12-29T11:21:49+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2026-12-26",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-01-15",
-    "education": [
-     "8th",
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
-     "Graduate",
-     "B.Tech/BE"
-    ],
-    "categories_mentioned": [
-     "SC",
-     "ST"
-    ],
-    "advt_no": "DLSA/SMG/2926/2026)",
-    "total": 2500
-   },
-   "verification": "official_link",
-   "hidden": false,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
    "education": [
-    "8th",
     "10th",
     "12th",
-    "ITI",
     "Diploma",
-    "Graduate",
-    "B.Tech/BE"
+    "B.Tech/BE",
+    "Nursing",
+    "Post Graduate"
    ],
    "categories_mentioned": [
+    "OBC",
+    "PwBD",
     "SC",
     "ST"
    ],
    "age": {},
-   "advt_no": "DLSA/SMG/2926/2026)",
-   "opens": null,
-   "closes": "2027-01-15",
-   "total": 2500,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": null
   },
   {
-   "id": "108348f1289f",
-   "title": "KPSC Gazetted Probationer Group A & B Recruitment 2027",
-   "url": "https://kpsc.karnataka.gov.in/uploads/GP-2026_Mains_Notification_1798473727.pdf",
-   "page_url": "https://kpsconline.karnataka.gov.in",
-   "apply_url": null,
-   "org": "Karnataka Examinations Authority",
-   "source_id": "kea",
-   "sector": "State SSB",
-   "state": "Karnataka",
-   "type": "recruitment",
-   "first_seen": "2026-12-29T10:51:31+05:30",
-   "last_seen": "2026-12-29T10:51:31+05:30",
+   "first_seen": "2026-12-29T11:21:49+05:30",
    "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
+   "id": "53d5600f4212",
+   "title": "Click here to download Undertaking for Police Verification - [pdf, 70.27 KB]",
+   "url": "https://bel-india.in/wp-content/uploads/2026/12/Annx-II-for-obtaining-Police-Verification.pdf",
+   "page_url": "https://bel-india.in/job-notifications/",
+   "org": "Bharat Electronics (BEL)",
+   "source_id": "bel",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2026-12-29T11:21:49+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
-   "posted": "2027-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "opens": "2026-12-30",
-    "closes": "2027-01-13",
-    "education": [
-     "B.Tech/BE",
-     "PhD"
-    ],
-    "categories_mentioned": [
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "advt_no": "KPSCKA/EXA1/EXMF/9/2026-EXAM-1/1/333/2026",
-    "total": 319
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "B.Tech/BE",
-    "PhD"
-   ],
-   "categories_mentioned": [
-    "ExSM",
-    "SC",
-    "ST"
-   ],
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
    "age": {},
-   "advt_no": "KPSCKA/EXA1/EXMF/9/2026-EXAM-1/1/333/2026",
-   "opens": "2026-12-30",
-   "closes": "2027-01-13",
-   "total": 319,
-   "details_from": "portal",
-   "verify_attempts": 1
+   "advt_no": null
   }
  ]
 }
