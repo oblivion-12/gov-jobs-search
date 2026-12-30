@@ -1,4 +1,67 @@
 {
- "updated_at": "2026-12-30T23:55:12+05:30",
- "jobs": []
+ "updated_at": "2026-12-31T00:25:47+05:30",
+ "jobs": [
+  {
+   "id": "9681202546c8",
+   "title": "UPSSSC Pharmacist Recruitment 2026 Document Result | Advt. No 01-Exam/2026",
+   "url": "https://upsssc.gov.in/ViewPdf.aspx?7hUceyFKl2wu+ICuZWMVxElAKTEQyyRH+RRa5LQNUIY=",
+   "page_url": "https://upsssc.gov.in/Modify/Applicant_Login_DocUploadForDV.aspx?ID=DV",
+   "apply_url": "https://upsssc.gov.in//AllNotifications.aspx",
+   "org": "UPSSSC",
+   "source_id": "upsssc",
+   "sector": "State SSB",
+   "state": "Uttar Pradesh",
+   "type": "result",
+   "first_seen": "2026-12-31T00:25:47+05:30",
+   "last_seen": "2026-12-31T00:25:47+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariResult"
+   ],
+   "reported": {
+    "opens": "2026-03-09",
+    "closes": "2026-03-29",
+    "education": [
+     "Diploma",
+     "B.Tech/BE",
+     "Pharmacy"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "max": 40
+    },
+    "advt_no": "01-Exam/2026"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "B.Tech/BE",
+    "Pharmacy"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "max": 40
+   },
+   "advt_no": "01-Exam/2026",
+   "opens": "2026-03-09",
+   "closes": "2026-03-29",
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
