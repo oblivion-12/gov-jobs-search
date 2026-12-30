@@ -1,4 +1,75 @@
 {
- "updated_at": "2026-12-30T09:55:15+05:30",
- "jobs": []
+ "updated_at": "2026-12-30T10:25:30+05:30",
+ "jobs": [
+  {
+   "id": "1f53fbd70900",
+   "title": "Doctors Govt Jobs 2027 – 2075 Vacancies Apply Online (30-12-2026)",
+   "url": "https://esic.gov.in/attachments/recruitmentfile/Interview_Of_Contractual_Part_Time_Specialist_PTS_Specialist_Medical_Officer_SMO_amp_Medical_Officer_MO_1798535948.pdf",
+   "page_url": "https://blw.indianrailways.gov.in/admin/cms/downloadCmsDoc?path=/opt/mount/pu/blw/department/Features/1797250529122Para-Medical_Notification.pdf",
+   "apply_url": null,
+   "org": "ESIC",
+   "source_id": "esic",
+   "sector": "Medical",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-30T10:25:30+05:30",
+   "last_seen": "2026-12-30T10:25:30+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-30",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "education": [
+     "8th",
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 2075
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "8th",
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
+   "opens": null,
+   "closes": null,
+   "total": 2075,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
