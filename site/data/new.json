@@ -1,29 +1,29 @@
 {
- "updated_at": "2026-12-30T17:02:49+05:30",
+ "updated_at": "2026-12-30T17:33:30+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-30T17:02:49+05:30",
+   "first_seen": "2026-12-30T17:33:30+05:30",
    "baseline": false,
-   "id": "9a2e1b4202fc",
-   "title": "VACANCY NOTICE/ADVERTISEMENT NO. 07/2026 Date: 30-12-2026 View",
-   "url": "https://dsssb.delhi.gov.in/dsssb/vacancy-noticeadvertisement-no-072026-0",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
+   "id": "e137e970f0e7",
+   "title": "NOTICE TO THE CANDIDATES FOR PHYSICAL MEASUREMENT TEST (PMT) FOR MALE CONSTABLE (GD) AND MALE CONSTABLE (GOVERNMENT RAILWAY POLICE) AGAINST ADVERTISEMENT NO. 01/2026, CATEGORY NO. 01 AND 03 OF POLICE DEPARTMENT, HARYANA. | 2026-12-30",
+   "url": "https://www.hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-c6c316cd003e/publicNotice",
+   "page_url": "https://www.hssc.gov.in/",
+   "org": "HSSC",
+   "source_id": "hssc",
    "sector": "State SSB",
-   "state": "Delhi",
+   "state": "Haryana",
    "type": "recruitment",
-   "last_seen": "2026-12-30T17:02:49+05:30",
+   "last_seen": "2026-12-30T17:33:30+05:30",
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-30",
+   "posted": "2026-01-01",
    "opens": null,
    "closes": null,
    "education": [],
    "categories_mentioned": [],
    "age": {},
-   "advt_no": null
+   "advt_no": "01/2026"
   }
  ]
 }
