@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-31T21:16:20+05:30",
+ "updated_at": "2026-12-31T21:46:29+05:30",
  "jobs": [
   {
-   "id": "0156af999b41",
-   "title": "WBPSC Sub-Inspector of Schools Recruitment 2026",
-   "url": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf&param2=advertisement",
+   "id": "d6141f2096ea",
+   "title": "WBPSC SI of School Recruitment 2027",
+   "url": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf¶m2=advertisement",
    "page_url": "https://psc.wb.gov.in",
    "apply_url": null,
    "org": "WBPSC",
@@ -12,24 +12,27 @@
    "sector": "State PSC",
    "state": "West Bengal",
    "type": "recruitment",
-   "first_seen": "2026-12-31T21:16:20+05:30",
-   "last_seen": "2026-12-31T21:16:20+05:30",
+   "first_seen": "2026-12-31T21:46:29+05:30",
+   "last_seen": "2026-12-31T21:46:29+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-01-01",
+   "posted": "2027-01-01",
    "reported_by": [
-    "FreeJobAlert"
+    "GovtJobGuru"
    ],
    "reported": {
     "opens": "2027-01-08",
     "closes": "2027-01-28",
     "education": [
+     "8th",
+     "ITI",
+     "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical",
      "B.Ed/Teaching",
+     "CA/CMA/CS",
      "Post Graduate",
      "PhD"
     ],
@@ -40,16 +43,27 @@
      "SC",
      "ST"
     ],
-    "advt_no": "1707-F(P2)",
-    "total": 296
+    "advt_no": "09/2026)",
+    "total": 5051,
+    "categories": {
+     "UR": 153,
+     "SC": 63,
+     "ST": 18,
+     "OBC": 22,
+     "EWS": 29,
+     "PwBD": 11
+    }
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
+    "8th",
+    "ITI",
+    "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
     "B.Ed/Teaching",
+    "CA/CMA/CS",
     "Post Graduate",
     "PhD"
    ],
@@ -61,10 +75,225 @@
     "ST"
    ],
    "age": {},
-   "advt_no": "1707-F(P2)",
+   "advt_no": "09/2026)",
    "opens": "2027-01-08",
    "closes": "2027-01-28",
-   "total": 296,
+   "total": 5051,
+   "categories": {
+    "UR": 153,
+    "SC": 63,
+    "ST": 18,
+    "OBC": 22,
+    "EWS": 29,
+    "PwBD": 11
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "96acffdc98ec",
+   "title": "PPSC Assistant Professor Recruitment 2027",
+   "url": "https://ppsc.gov.in/APPSCISR/Registration/registration.aspx?advno=202637&postid=471",
+   "page_url": "https://ppsc.gov.in",
+   "apply_url": "https://ppsc.gov.in/APPSCISR/Registration/registration.aspx?advno=202637&postid=471",
+   "org": "PPSC",
+   "source_id": "ppsc",
+   "sector": "State PSC",
+   "state": "Punjab",
+   "type": "recruitment",
+   "first_seen": "2026-12-31T21:46:29+05:30",
+   "last_seen": "2026-12-31T21:46:29+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-31",
+    "education": [
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "age": {
+     "min": 21,
+     "max": 45
+    },
+    "advt_no": "20266 to 202637)",
+    "total": 1091
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {
+    "min": 21,
+    "max": 45
+   },
+   "advt_no": "20266 to 202637)",
+   "opens": null,
+   "closes": "2027-01-31",
+   "total": 1091,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "20fa9969e934",
+   "title": "Punjab Master Cadre Recruitment 2027",
+   "url": "https://erd.punjab.gov.in/adv_mastercadre_fresh.aspx",
+   "page_url": "https://www.erd.punjab.gov.in",
+   "apply_url": null,
+   "org": "erd.punjab.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Punjab",
+   "type": "recruitment",
+   "first_seen": "2026-12-31T21:46:29+05:30",
+   "last_seen": "2026-12-31T21:46:29+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-02-10",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 37
+    },
+    "advt_no": "tification",
+    "total": 5051
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 37
+   },
+   "advt_no": "tification",
+   "opens": null,
+   "closes": "2027-02-10",
+   "total": 5051,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "8df40363745b",
+   "title": "PPSC College Librarian Recruitment 2027",
+   "url": "https://ppsc.gov.in/Advertisement/detailadv.aspx?advno=202638&postid=128",
+   "page_url": "https://ppsc.gov.in",
+   "apply_url": "https://ppsc.gov.in/Advertisement/detailadv.aspx?advno=202638&postid=128",
+   "org": "PPSC",
+   "source_id": "ppsc",
+   "sector": "State PSC",
+   "state": "Punjab",
+   "type": "recruitment",
+   "first_seen": "2026-12-31T21:46:29+05:30",
+   "last_seen": "2026-12-31T21:46:29+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-31",
+    "education": [
+     "10th",
+     "Graduate",
+     "B.Tech/BE",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 45
+    },
+    "advt_no": "202638)",
+    "total": 67
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "Graduate",
+    "B.Tech/BE",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 45
+   },
+   "advt_no": "202638)",
+   "opens": null,
+   "closes": "2027-01-31",
+   "total": 67,
    "details_from": "portal",
    "verify_attempts": 1
   }
