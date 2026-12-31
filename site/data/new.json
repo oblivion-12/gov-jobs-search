@@ -1,4 +1,94 @@
 {
- "updated_at": "2026-12-31T17:44:20+05:30",
- "jobs": []
+ "updated_at": "2026-12-31T18:14:41+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-31T18:14:41+05:30",
+   "baseline": false,
+   "id": "899f7ed4e500",
+   "title": "Display of Provisional Answer Keys and Question Papers with recorded Responses for Answer Key Challenge of Joint CSIR-UGC NET December 2026. Read More",
+   "url": "https://nta.ac.in/Download/Notice/Notice_20261231174821.pdf",
+   "page_url": "https://nta.ac.in/",
+   "org": "National Testing Agency",
+   "source_id": "nta",
+   "sector": "Central",
+   "state": "All India",
+   "type": "answer_key",
+   "last_seen": "2026-12-31T18:14:41+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "9b8b1f435edd",
+   "title": "DME MP Recruitment 2026",
+   "url": "https://medicaleducation.mp.gov.in/uploads/%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%A7%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AA%E0%A4%95%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%AA%E0%A4%A8%2029.12.2026.pdf",
+   "page_url": "https://medicaleducation.mp.gov.in",
+   "apply_url": null,
+   "org": "medicaleducation.mp.gov.in",
+   "source_id": "portal",
+   "sector": "Medical",
+   "state": "Madhya Pradesh",
+   "type": "recruitment",
+   "first_seen": "2026-12-31T18:14:41+05:30",
+   "last_seen": "2026-12-31T18:14:41+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-29",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2026-12-29",
+    "closes": "2027-01-19",
+    "education": [
+     "10th",
+     "12th",
+     "Graduate",
+     "B.Tech/BE",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "advt_no": "333",
+    "total": 2027
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Graduate",
+    "B.Tech/BE",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "333",
+   "opens": "2026-12-29",
+   "closes": "2027-01-19",
+   "total": 2027,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
