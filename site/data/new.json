@@ -1,4 +1,155 @@
 {
- "updated_at": "2026-12-31T22:20:26+05:30",
- "jobs": []
+ "updated_at": "2026-12-31T22:50:36+05:30",
+ "jobs": [
+  {
+   "id": "87859a86465b",
+   "title": "RRB Group D Recruitment 2027",
+   "url": "https://rrb.indianrailways.gov.in/getdata?cennum=10/2026&loc=ahmedabad&status=1",
+   "page_url": "https://rrb.indianrailways.gov.in",
+   "apply_url": null,
+   "org": "Indian Railways (Railway Board)",
+   "source_id": "indianrailways",
+   "sector": "Railway",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-31T22:50:36+05:30",
+   "last_seen": "2026-12-31T22:50:36+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-01-05",
+    "closes": "2027-02-03",
+    "education": [
+     "10th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "CEN 10/2026)",
+    "total": 35600
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "CEN 10/2026)",
+   "opens": "2027-01-05",
+   "closes": "2027-02-03",
+   "total": 35600,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "7bb25b3072fb",
+   "title": "UKPSC JE Recruitment 2027",
+   "url": "https://psc.uk.gov.in/public/uploads/recruitment/377902513.pdf",
+   "page_url": "https://psc.uk.gov.in",
+   "apply_url": null,
+   "org": "UKPSC",
+   "source_id": "ukpsc",
+   "sector": "State PSC",
+   "state": "Uttarakhand",
+   "type": "recruitment",
+   "first_seen": "2026-12-31T22:50:36+05:30",
+   "last_seen": "2026-12-31T22:50:36+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-19",
+    "education": [
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 21,
+     "max": 42
+    },
+    "advt_no": "A-1/JE/E-4/2025-26)",
+    "categories": {
+     "UR": 146,
+     "SC": 63,
+     "ST": 3,
+     "OBC": 49,
+     "EWS": 28,
+     "PwBD": 4
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 21,
+    "max": 42
+   },
+   "advt_no": "A-1/JE/E-4/2025-26)",
+   "opens": null,
+   "closes": "2027-01-19",
+   "categories": {
+    "UR": 146,
+    "SC": 63,
+    "ST": 3,
+    "OBC": 49,
+    "EWS": 28,
+    "PwBD": 4
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
