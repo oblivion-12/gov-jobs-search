@@ -1,29 +1,4 @@
 {
- "updated_at": "2026-12-31T10:22:21+05:30",
- "jobs": [
-  {
-   "first_seen": "2026-12-31T10:22:21+05:30",
-   "baseline": false,
-   "id": "3ca4dd228289",
-   "title": "Edit Window for Candidates to Modify/ Rectify Application Form - Recruitment for the Post of Officers in Grade ‘A’ (Direct Recruit-DR) (On Probation-OP) (General) in Combined Seniority Group (CSG) Cadre - Panel Year (PY) - 2026 in Reserve Bank of India (RBI)",
-   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5272",
-   "page_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-   "org": "Reserve Bank of India",
-   "source_id": "rbi",
-   "sector": "Bank",
-   "state": "All India",
-   "type": "recruitment",
-   "last_seen": "2026-12-31T10:22:21+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  }
- ]
+ "updated_at": "2026-12-31T10:52:39+05:30",
+ "jobs": []
 }
