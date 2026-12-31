@@ -1,19 +1,19 @@
 {
- "updated_at": "2026-12-31T21:46:29+05:30",
+ "updated_at": "2026-12-31T22:16:39+05:30",
  "jobs": [
   {
-   "id": "d6141f2096ea",
-   "title": "WBPSC SI of School Recruitment 2027",
-   "url": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf¶m2=advertisement",
-   "page_url": "https://psc.wb.gov.in",
+   "id": "806aa7bbe8ca",
+   "title": "UKPSC AE Recruitment 2027",
+   "url": "https://psc.uk.gov.in/public/uploads/recruitment/904354661.pdf",
+   "page_url": "https://psc.uk.gov.in",
    "apply_url": null,
-   "org": "WBPSC",
-   "source_id": "wbpsc",
+   "org": "UKPSC",
+   "source_id": "ukpsc",
    "sector": "State PSC",
-   "state": "West Bengal",
+   "state": "Uttarakhand",
    "type": "recruitment",
-   "first_seen": "2026-12-31T21:46:29+05:30",
-   "last_seen": "2026-12-31T21:46:29+05:30",
+   "first_seen": "2026-12-31T22:16:39+05:30",
+   "last_seen": "2026-12-31T22:16:39+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -23,18 +23,10 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2027-01-08",
-    "closes": "2027-01-28",
+    "closes": "2027-01-19",
     "education": [
-     "8th",
-     "ITI",
-     "Diploma",
      "Graduate",
-     "B.Tech/BE",
-     "B.Ed/Teaching",
-     "CA/CMA/CS",
-     "Post Graduate",
-     "PhD"
+     "B.Tech/BE"
     ],
     "categories_mentioned": [
      "EWS",
@@ -43,29 +35,24 @@
      "SC",
      "ST"
     ],
-    "advt_no": "09/2026)",
-    "total": 5051,
+    "age": {
+     "min": 21,
+     "max": 42
+    },
+    "advt_no": "A-2/E-4/A.E./2025-26)",
     "categories": {
-     "UR": 153,
-     "SC": 63,
-     "ST": 18,
-     "OBC": 22,
-     "EWS": 29,
-     "PwBD": 11
+     "UR": 121,
+     "SC": 30,
+     "ST": 3,
+     "OBC": 25,
+     "EWS": 19
     }
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "8th",
-    "ITI",
-    "Diploma",
     "Graduate",
-    "B.Tech/BE",
-    "B.Ed/Teaching",
-    "CA/CMA/CS",
-    "Post Graduate",
-    "PhD"
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
     "EWS",
@@ -74,92 +61,36 @@
     "SC",
     "ST"
    ],
-   "age": {},
-   "advt_no": "09/2026)",
-   "opens": "2027-01-08",
-   "closes": "2027-01-28",
-   "total": 5051,
-   "categories": {
-    "UR": 153,
-    "SC": 63,
-    "ST": 18,
-    "OBC": 22,
-    "EWS": 29,
-    "PwBD": 11
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "96acffdc98ec",
-   "title": "PPSC Assistant Professor Recruitment 2027",
-   "url": "https://ppsc.gov.in/APPSCISR/Registration/registration.aspx?advno=202637&postid=471",
-   "page_url": "https://ppsc.gov.in",
-   "apply_url": "https://ppsc.gov.in/APPSCISR/Registration/registration.aspx?advno=202637&postid=471",
-   "org": "PPSC",
-   "source_id": "ppsc",
-   "sector": "State PSC",
-   "state": "Punjab",
-   "type": "recruitment",
-   "first_seen": "2026-12-31T21:46:29+05:30",
-   "last_seen": "2026-12-31T21:46:29+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2027-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-01-31",
-    "education": [
-     "Post Graduate",
-     "PhD"
-    ],
-    "categories_mentioned": [
-     "SC"
-    ],
-    "age": {
-     "min": 21,
-     "max": 45
-    },
-    "advt_no": "20266 to 202637)",
-    "total": 1091
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "Post Graduate",
-    "PhD"
-   ],
-   "categories_mentioned": [
-    "SC"
-   ],
    "age": {
     "min": 21,
-    "max": 45
+    "max": 42
    },
-   "advt_no": "20266 to 202637)",
+   "advt_no": "A-2/E-4/A.E./2025-26)",
    "opens": null,
-   "closes": "2027-01-31",
-   "total": 1091,
+   "closes": "2027-01-19",
+   "categories": {
+    "UR": 121,
+    "SC": 30,
+    "ST": 3,
+    "OBC": 25,
+    "EWS": 19
+   },
    "details_from": "portal",
    "verify_attempts": 1
   },
   {
-   "id": "20fa9969e934",
-   "title": "Punjab Master Cadre Recruitment 2027",
-   "url": "https://erd.punjab.gov.in/adv_mastercadre_fresh.aspx",
-   "page_url": "https://www.erd.punjab.gov.in",
+   "id": "274d57c8671a",
+   "title": "AP High Court Typist Recruitment 2027",
+   "url": "https://aphc.gov.in/docs/notification_1798637606_0.pdf",
+   "page_url": "https://aphc.gov.in",
    "apply_url": null,
-   "org": "erd.punjab.gov.in",
+   "org": "aphc.gov.in",
    "source_id": "portal",
-   "sector": "Other",
-   "state": "Punjab",
+   "sector": "Judiciary",
+   "state": "All India",
    "type": "recruitment",
-   "first_seen": "2026-12-31T21:46:29+05:30",
-   "last_seen": "2026-12-31T21:46:29+05:30",
+   "first_seen": "2026-12-31T22:16:39+05:30",
+   "last_seen": "2026-12-31T22:16:39+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -169,90 +100,12 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2027-02-10",
+    "opens": "2027-01-18",
+    "closes": "2027-02-08",
     "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "B.Ed/Teaching",
-     "CA/CMA/CS",
-     "Post Graduate"
-    ],
-    "categories_mentioned": [
-     "EWS",
-     "ExSM",
-     "SC",
-     "ST"
-    ],
-    "age": {
-     "min": 18,
-     "max": 37
-    },
-    "advt_no": "tification",
-    "total": 5051
-   },
-   "verification": "official_link",
-   "hidden": false,
-   "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
-    "B.Tech/BE",
-    "B.Ed/Teaching",
-    "CA/CMA/CS",
-    "Post Graduate"
-   ],
-   "categories_mentioned": [
-    "EWS",
-    "ExSM",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "min": 18,
-    "max": 37
-   },
-   "advt_no": "tification",
-   "opens": null,
-   "closes": "2027-02-10",
-   "total": 5051,
-   "details_from": "portal",
-   "verify_attempts": 1
-  },
-  {
-   "id": "8df40363745b",
-   "title": "PPSC College Librarian Recruitment 2027",
-   "url": "https://ppsc.gov.in/Advertisement/detailadv.aspx?advno=202638&postid=128",
-   "page_url": "https://ppsc.gov.in",
-   "apply_url": "https://ppsc.gov.in/Advertisement/detailadv.aspx?advno=202638&postid=128",
-   "org": "PPSC",
-   "source_id": "ppsc",
-   "sector": "State PSC",
-   "state": "Punjab",
-   "type": "recruitment",
-   "first_seen": "2026-12-31T21:46:29+05:30",
-   "last_seen": "2026-12-31T21:46:29+05:30",
-   "baseline": false,
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2027-01-01",
-   "reported_by": [
-    "GovtJobGuru"
-   ],
-   "reported": {
-    "closes": "2027-01-31",
-    "education": [
-     "10th",
-     "Graduate",
-     "B.Tech/BE",
-     "Post Graduate",
-     "PhD"
+     "LLB/Law"
     ],
     "categories_mentioned": [
      "EWS",
@@ -263,20 +116,18 @@
      "ST"
     ],
     "age": {
-     "min": 21,
-     "max": 45
+     "min": 18,
+     "max": 44
     },
-    "advt_no": "202638)",
-    "total": 67
+    "advt_no": "Endt.ROC.No.963/2026",
+    "total": 136
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
-    "10th",
     "Graduate",
     "B.Tech/BE",
-    "Post Graduate",
-    "PhD"
+    "LLB/Law"
    ],
    "categories_mentioned": [
     "EWS",
@@ -287,13 +138,83 @@
     "ST"
    ],
    "age": {
-    "min": 21,
-    "max": 45
+    "min": 18,
+    "max": 44
    },
-   "advt_no": "202638)",
-   "opens": null,
-   "closes": "2027-01-31",
-   "total": 67,
+   "advt_no": "Endt.ROC.No.963/2026",
+   "opens": "2027-01-18",
+   "closes": "2027-02-08",
+   "total": 136,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "b2a036906729",
+   "title": "AP High Court Stenographer Recruitment 2027",
+   "url": "https://aphc.gov.in/docs/notification_1798637524_0.pdf",
+   "page_url": "https://aphc.gov.in",
+   "apply_url": null,
+   "org": "aphc.gov.in",
+   "source_id": "portal",
+   "sector": "Judiciary",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2026-12-31T22:16:39+05:30",
+   "last_seen": "2026-12-31T22:16:39+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-01-18",
+    "closes": "2027-02-08",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "LLB/Law"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 44
+    },
+    "advt_no": "1/2026-RC)",
+    "total": 113
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "LLB/Law"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 44
+   },
+   "advt_no": "1/2026-RC)",
+   "opens": "2027-01-18",
+   "closes": "2027-02-08",
+   "total": 113,
    "details_from": "portal",
    "verify_attempts": 1
   }
