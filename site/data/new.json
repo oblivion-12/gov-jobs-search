@@ -1,29 +1,72 @@
 {
- "updated_at": "2026-12-31T20:45:52+05:30",
+ "updated_at": "2026-12-31T21:16:20+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-31T20:45:52+05:30",
-   "baseline": false,
-   "id": "a71c1e6ee870",
-   "title": "31 Dec 2026 Odisha Civil Services-2026 (Advt. No. 17 of 2026-27) – Syllabi NEW picture_as_pdf View PDF",
-   "url": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Syllabus.pdf",
-   "page_url": "https://opsc.gov.in/",
-   "org": "OPSC",
-   "source_id": "opsc",
+   "id": "0156af999b41",
+   "title": "WBPSC Sub-Inspector of Schools Recruitment 2026",
+   "url": "https://psc.wb.gov.in/Download?param1=Ad_20261231200815_Detailed_Advt_09-2026_SI_of_Schools.pdf&param2=advertisement",
+   "page_url": "https://psc.wb.gov.in",
+   "apply_url": null,
+   "org": "WBPSC",
+   "source_id": "wbpsc",
    "sector": "State PSC",
-   "state": "Odisha",
+   "state": "West Bengal",
    "type": "recruitment",
-   "last_seen": "2026-12-31T20:45:52+05:30",
+   "first_seen": "2026-12-31T21:16:20+05:30",
+   "last_seen": "2026-12-31T21:16:20+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-31",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
+   "posted": "2026-01-01",
+   "reported_by": [
+    "FreeJobAlert"
+   ],
+   "reported": {
+    "opens": "2027-01-08",
+    "closes": "2027-01-28",
+    "education": [
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "B.Ed/Teaching",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "PwBD",
+     "SC",
+     "ST"
+    ],
+    "advt_no": "1707-F(P2)",
+    "total": 296
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "B.Ed/Teaching",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
    "age": {},
-   "advt_no": null
+   "advt_no": "1707-F(P2)",
+   "opens": "2027-01-08",
+   "closes": "2027-01-28",
+   "total": 296,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
