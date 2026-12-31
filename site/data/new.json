@@ -1,88 +1,54 @@
 {
- "updated_at": "2026-12-31T15:43:03+05:30",
+ "updated_at": "2026-12-31T16:13:18+05:30",
  "jobs": [
   {
-   "first_seen": "2026-12-31T15:43:03+05:30",
-   "baseline": false,
-   "id": "fdc7b74f4408",
-   "title": "Display of OMR Answer Sheets, Recorded Responses and Provisional Answer Keys of the RMSCET December-2026 Read More",
-   "url": "https://nta.ac.in/Download/Notice/Notice_20261231151433.pdf",
-   "page_url": "https://nta.ac.in/",
-   "org": "National Testing Agency",
-   "source_id": "nta",
-   "sector": "Central",
-   "state": "All India",
-   "type": "answer_key",
-   "last_seen": "2026-12-31T15:43:03+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-01-01",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-31T15:43:03+05:30",
-   "baseline": false,
-   "id": "fe2d2612caad",
-   "title": "MAIN RESULT NOTICE NO: 1078 FOR THE POST OF PERSONAL ASSISTNAT UNDER POST CODE - 66/24 IN DELHI STATE INDUSTRIAL AND INFRASTRUCTURE DEVELOPMENT CORPORATION Ltd. (DSIIDC) Date: 31-12-2026 | 1.85 MB Download",
-   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/66-24.pdf",
-   "page_url": "https://dsssb.delhi.gov.in/",
-   "org": "DSSSB Delhi",
-   "source_id": "dsssb",
-   "sector": "State SSB",
-   "state": "Delhi",
-   "type": "result",
-   "last_seen": "2026-12-31T15:43:03+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2026-12-31",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2026-12-31T15:43:03+05:30",
-   "baseline": false,
-   "id": "7155423044a3",
-   "title": "Advertisement (pdf / 412.15 KiB)",
-   "url": "https://www.ecil.co.in/jobs/ITI_Advt_15_2026.pdf",
-   "page_url": "https://www.ecil.co.in/jobopenings",
-   "org": "ECIL",
-   "source_id": "ecil",
-   "sector": "PSU",
+   "id": "406a60fb6e67",
+   "title": "DFCCIL Advisor/Safety/WDFC Recruitment 2026",
+   "url": "https://dfccil.com/upload/Adobe-Scan-Dec-31,-2026_7EVX.pdf",
+   "page_url": "https://dfccil.com/",
+   "apply_url": null,
+   "org": "DFCCIL",
+   "source_id": "dfccil",
+   "sector": "Railway",
    "state": "All India",
    "type": "recruitment",
-   "last_seen": "2026-12-31T15:43:03+05:30",
+   "first_seen": "2026-12-31T16:13:18+05:30",
+   "last_seen": "2026-12-31T16:13:18+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2026-01-01",
-   "opens": "2027-02-01",
-   "closes": "2027-01-17",
-   "education": [
-    "ITI",
-    "B.Tech/BE"
+   "reported_by": [
+    "FreeJobAlert"
    ],
-   "categories_mentioned": [
-    "EWS",
-    "OBC",
-    "PwBD",
-    "SC",
-    "ST"
-   ],
-   "age": {
-    "max": 25
+   "reported": {
+    "closes": "2027-01-08",
+    "education": [
+     "12th",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "PhD"
+    ],
+    "age": {
+     "max": 65
+    },
+    "advt_no": "34/2026. The application",
+    "total": 154
    },
-   "advt_no": "15/2026"
+   "verification": "official_file",
+   "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": null,
+   "closes": "2027-01-19",
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": "34/2026",
+   "verified_via": "direct"
   }
  ]
 }
