@@ -1,4 +1,40 @@
 {
- "updated_at": "2027-01-01T00:51:43+05:30",
- "jobs": []
+ "updated_at": "2027-01-01T01:21:48+05:30",
+ "jobs": [
+  {
+   "first_seen": "2027-01-01T01:21:48+05:30",
+   "baseline": false,
+   "id": "a94d0d0edd5c",
+   "title": "Notification for Common Recruitment Process for CRP- SPL-XVI",
+   "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
+   "page_url": "https://www.ibps.in/",
+   "org": "IBPS",
+   "source_id": "ibps",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2027-01-01T01:21:48+05:30",
+   "tls_ok": false,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2026-07-01",
+   "opens": null,
+   "closes": "2026-07-21",
+   "education": [
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "PwBD",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
