@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-31T23:51:04+05:30",
- "jobs": []
+ "updated_at": "2027-01-01T00:21:16+05:30",
+ "jobs": [
+  {
+   "first_seen": "2027-01-01T00:21:16+05:30",
+   "baseline": false,
+   "id": "ff083b8f502a",
+   "title": "एनएचपीसी द्वारा राज्य/केंद्रशासित प्रदेश स्तर पर आयोजित चित्रकला प्रतियोगिताओं के दो प्रतिभागियों ने ऊर्जा संरक्षण पर राष्ट्रीय स्तरीय चित्रकला प्रतियोगिता 2026 में जीते प्रशंसा पुरस्कार",
+   "url": "https://www.nhpcindia.com/welcome/news_list",
+   "page_url": "https://www.nhpcindia.com/",
+   "org": "NHPC",
+   "source_id": "nhpc",
+   "sector": "PSU",
+   "state": "All India",
+   "type": "result",
+   "last_seen": "2027-01-01T00:21:16+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-01-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
