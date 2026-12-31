@@ -1,4 +1,31 @@
 {
- "updated_at": "2026-12-31T11:22:52+05:30",
- "jobs": []
+ "updated_at": "2026-12-31T11:53:06+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-31T11:53:06+05:30",
+   "baseline": false,
+   "id": "98866a824434",
+   "title": "1 Dec 2026 Insurance Medical Officer (Advt. No. 16 of 2026-27) – Advertisement Notice picture_as_pdf View PDF",
+   "url": "https://opsc.gov.in/wp-content/uploads/2026/12/162627_IMO_Advt.pdf",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "recruitment",
+   "last_seen": "2026-12-31T11:53:06+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-01",
+   "opens": null,
+   "closes": null,
+   "education": [
+    "MBBS/Medical"
+   ],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
