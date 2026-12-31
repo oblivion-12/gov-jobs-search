@@ -1,4 +1,29 @@
 {
- "updated_at": "2026-12-31T20:15:37+05:30",
- "jobs": []
+ "updated_at": "2026-12-31T20:45:52+05:30",
+ "jobs": [
+  {
+   "first_seen": "2026-12-31T20:45:52+05:30",
+   "baseline": false,
+   "id": "a71c1e6ee870",
+   "title": "31 Dec 2026 Odisha Civil Services-2026 (Advt. No. 17 of 2026-27) – Syllabi NEW picture_as_pdf View PDF",
+   "url": "https://opsc.gov.in/wp-content/uploads/2026/12/172627_OCS26_Syllabus.pdf",
+   "page_url": "https://opsc.gov.in/",
+   "org": "OPSC",
+   "source_id": "opsc",
+   "sector": "State PSC",
+   "state": "Odisha",
+   "type": "recruitment",
+   "last_seen": "2026-12-31T20:45:52+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2026-12-31",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
