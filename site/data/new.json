@@ -1,29 +1,82 @@
 {
- "updated_at": "2027-01-01T19:03:57+05:30",
+ "updated_at": "2027-01-01T19:34:07+05:30",
  "jobs": [
   {
-   "first_seen": "2027-01-01T19:03:57+05:30",
-   "baseline": false,
-   "id": "3b33acb63630",
-   "title": "पदनाम-सहायक बोरिंग तकनीशियन(Advt-74)की चयन संस्तुति(Recommadation 2nd List) की सूची हेतु क्लिक करें",
-   "url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2027/01/20270101583220667.pdf",
-   "page_url": "https://sssc.uk.gov.in/",
-   "org": "UKSSSC",
-   "source_id": "uksssc",
-   "sector": "State SSB",
-   "state": "Uttarakhand",
+   "id": "60bf90bd5231",
+   "title": "SSC Stenographer Grade C & D Skill Test Date 2026",
+   "url": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_steno2026_01012027.pdf",
+   "page_url": "https://ssc.gov.in/home/candidate-result",
+   "apply_url": "https://ssc.gov.in/login",
+   "org": "SSC (apply portal)",
+   "source_id": "ssccdn",
+   "sector": "Central",
+   "state": "All India",
    "type": "recruitment",
-   "last_seen": "2027-01-01T19:03:57+05:30",
+   "first_seen": "2027-01-01T19:34:07+05:30",
+   "last_seen": "2027-01-01T19:34:07+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-27",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "posted": "2026-01-01",
+   "reported_by": [
+    "SarkariExam"
+   ],
+   "reported": {
+    "opens": "2026-04-24",
+    "closes": "2026-05-15",
+    "education": [
+     "12th",
+     "B.Tech/BE"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 30
+    },
+    "total": 1170,
+    "categories": {
+     "UR": 559,
+     "SC": 153,
+     "ST": 81,
+     "OBC": 257,
+     "EWS": 120
+    }
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "12th",
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 30
+   },
+   "advt_no": null,
+   "opens": "2026-04-24",
+   "closes": "2026-05-15",
+   "total": 1170,
+   "categories": {
+    "UR": 559,
+    "SC": 153,
+    "ST": 81,
+    "OBC": 257,
+    "EWS": 120
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
