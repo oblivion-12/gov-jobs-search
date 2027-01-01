@@ -1,19 +1,201 @@
 {
- "updated_at": "2027-01-01T20:34:28+05:30",
+ "updated_at": "2027-01-01T21:04:43+05:30",
  "jobs": [
   {
-   "id": "da7a65c89e46",
-   "title": "HSSC TGT Recruitment 2027",
-   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdd132dc0045/advertisements",
-   "page_url": "https://hssc.gov.in/",
+   "first_seen": "2027-01-01T21:04:43+05:30",
+   "baseline": false,
+   "id": "6152a3b8773a",
+   "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) ..",
+   "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagniDokPPNHWOFyIMVRiUUwS",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "result",
+   "last_seen": "2027-01-01T21:04:43+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-02-01",
+   "opens": null,
+   "closes": "2027-02-01",
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "first_seen": "2027-01-01T21:04:43+05:30",
+   "baseline": false,
+   "id": "7eaf3af2bb16",
+   "title": "01 Feb 2027 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / ASSISTANT PROFESSOR GENERAL SURGERY, S-08/56...",
+   "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagniDokPPNHWOKnAAF/ocbLu",
+   "page_url": "https://uppsc.up.nic.in/",
+   "org": "UPPSC",
+   "source_id": "uppsc",
+   "sector": "State PSC",
+   "state": "Uttar Pradesh",
+   "type": "result",
+   "last_seen": "2027-01-01T21:04:43+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-02-01",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  },
+  {
+   "id": "d7f6e9f95bc7",
+   "title": "HSSC Recruitment 2027",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+   "page_url": "https://hssc.gov.in",
    "apply_url": null,
    "org": "HSSC",
    "source_id": "hssc",
    "sector": "State SSB",
    "state": "Haryana",
    "type": "recruitment",
-   "first_seen": "2027-01-01T20:34:28+05:30",
-   "last_seen": "2027-01-01T20:34:28+05:30",
+   "first_seen": "2027-01-01T21:04:43+05:30",
+   "last_seen": "2027-01-01T21:04:43+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-23",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "MBBS/Medical",
+     "CA/CMA/CS",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 42
+    },
+    "advt_no": "05/2027)"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "MBBS/Medical",
+    "CA/CMA/CS",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 42
+   },
+   "advt_no": "05/2027)",
+   "opens": null,
+   "closes": "2027-01-23",
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "bd728c1a9ea8",
+   "title": "HSSC Recruitment 2027",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cddf31f90048/advertisements",
+   "page_url": "https://hssc.gov.in",
+   "apply_url": null,
+   "org": "HSSC",
+   "source_id": "hssc",
+   "sector": "State SSB",
+   "state": "Haryana",
+   "type": "recruitment",
+   "first_seen": "2027-01-01T21:04:43+05:30",
+   "last_seen": "2027-01-01T21:04:43+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-23",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "MBBS/Medical",
+     "LLB/Law",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "age": {
+     "min": 18,
+     "max": 42
+    },
+    "advt_no": "04/2027)"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "MBBS/Medical",
+    "LLB/Law",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {
+    "min": 18,
+    "max": 42
+   },
+   "advt_no": "04/2027)",
+   "opens": null,
+   "closes": "2027-01-23",
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "beb6a2b8aa86",
+   "title": "HSSC Recruitment 2027",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcdc1cd0043/advertisements",
+   "page_url": "https://www.hssc.gov.in",
+   "apply_url": null,
+   "org": "HSSC",
+   "source_id": "hssc",
+   "sector": "State SSB",
+   "state": "Haryana",
+   "type": "recruitment",
+   "first_seen": "2027-01-01T21:04:43+05:30",
+   "last_seen": "2027-01-01T21:04:43+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -27,63 +209,65 @@
     "closes": "2027-01-23",
     "education": [
      "10th",
+     "12th",
+     "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "B.Ed/Teaching"
+     "Post Graduate"
     ],
     "categories_mentioned": [
      "EWS",
      "ExSM",
-     "PwBD",
-     "SC"
+     "PwBD"
     ],
     "age": {
      "min": 18,
      "max": 42
     },
-    "advt_no": "03/2027)",
-    "total": 1470
+    "advt_no": "02/2027)",
+    "total": 2013
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
     "10th",
+    "12th",
+    "ITI",
     "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "B.Ed/Teaching"
+    "Post Graduate"
    ],
    "categories_mentioned": [
     "EWS",
     "ExSM",
-    "PwBD",
-    "SC"
+    "PwBD"
    ],
    "age": {
     "min": 18,
     "max": 42
    },
-   "advt_no": "03/2027)",
+   "advt_no": "02/2027)",
    "opens": "2027-01-11",
    "closes": "2027-01-23",
-   "total": 1470,
+   "total": 2013,
    "details_from": "portal",
    "verify_attempts": 1
   },
   {
-   "id": "fe75e7520b23",
-   "title": "MP Anganwadi Bharti 2027– Apply Online for 3125 Anganwadi Worker and Helper Posts",
-   "url": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
-   "page_url": "https://mpwcdmis.gov.in",
-   "apply_url": "https://chayan.mponline.gov.in/Portal/Services/WCDR/links.aspx?langid=en-US&Post=226",
-   "org": "chayan.mponline.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
+   "id": "e87ec298ce4e",
+   "title": "Haryana Police SI Recruitment 2027",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdfb09910054/advertisements",
+   "page_url": "https://hssc.gov.in/",
+   "apply_url": null,
+   "org": "HSSC",
+   "source_id": "hssc",
+   "sector": "State SSB",
+   "state": "Haryana",
    "type": "recruitment",
-   "first_seen": "2027-01-01T20:34:28+05:30",
-   "last_seen": "2027-01-01T20:34:28+05:30",
+   "first_seen": "2027-01-01T21:04:43+05:30",
+   "last_seen": "2027-01-01T21:04:43+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
@@ -93,11 +277,12 @@
     "GovtJobGuru"
    ],
    "reported": {
-    "opens": "2026-12-31",
-    "closes": "2027-01-11",
+    "opens": "2027-01-11",
+    "closes": "2027-01-25",
     "education": [
      "10th",
      "12th",
+     "ITI",
      "Diploma",
      "Graduate",
      "B.Tech/BE",
@@ -105,21 +290,29 @@
      "Post Graduate"
     ],
     "categories_mentioned": [
+     "EWS",
+     "ExSM",
      "OBC",
-     "SC",
-     "ST"
+     "SC"
     ],
     "age": {
-     "min": 18,
-     "max": 35
+     "min": 21,
+     "max": 27
     },
-    "total": 5051
+    "advt_no": "09/2027)",
+    "total": 1470,
+    "categories": {
+     "UR": 164,
+     "EWS": 36,
+     "ExSM": 1
+    }
    },
    "verification": "official_link",
    "hidden": false,
    "education": [
     "10th",
     "12th",
+    "ITI",
     "Diploma",
     "Graduate",
     "B.Tech/BE",
@@ -127,18 +320,85 @@
     "Post Graduate"
    ],
    "categories_mentioned": [
+    "EWS",
+    "ExSM",
     "OBC",
-    "SC",
-    "ST"
+    "SC"
+   ],
+   "age": {
+    "min": 21,
+    "max": 27
+   },
+   "advt_no": "09/2027)",
+   "opens": "2027-01-11",
+   "closes": "2027-01-25",
+   "total": 1470,
+   "categories": {
+    "UR": 164,
+    "EWS": 36,
+    "ExSM": 1
+   },
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "4832c3f63d4a",
+   "title": "HSSC CET Group C Recruitment 2027",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdcb92880041/advertisements",
+   "page_url": "https://www.hssc.gov.in",
+   "apply_url": null,
+   "org": "HSSC",
+   "source_id": "hssc",
+   "sector": "State SSB",
+   "state": "Haryana",
+   "type": "recruitment",
+   "first_seen": "2027-01-01T21:04:43+05:30",
+   "last_seen": "2027-01-01T21:04:43+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "closes": "2027-01-23",
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "age": {
+     "min": 18,
+     "max": 42
+    },
+    "advt_no": "01"
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate"
+   ],
+   "categories_mentioned": [
+    "SC"
    ],
    "age": {
     "min": 18,
-    "max": 35
+    "max": 42
    },
-   "advt_no": null,
-   "opens": "2026-12-31",
-   "closes": "2027-01-11",
-   "total": 5051,
+   "advt_no": "01",
+   "opens": null,
+   "closes": "2027-01-23",
    "details_from": "portal",
    "verify_attempts": 1
   }
