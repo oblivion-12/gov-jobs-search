@@ -1,4 +1,29 @@
 {
- "updated_at": "2027-01-01T09:57:29+05:30",
- "jobs": []
+ "updated_at": "2027-01-01T10:27:39+05:30",
+ "jobs": [
+  {
+   "first_seen": "2027-01-01T10:27:39+05:30",
+   "baseline": false,
+   "id": "e552edb9e3b3",
+   "title": "Lateral Recruitment of Liaison Officers on Full-Time Contract Basis in Reserve Bank of India",
+   "url": "https://opportunities.rbi.org.in/Scripts/bs_viewcontent.aspx?Id=5273",
+   "page_url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+   "org": "Reserve Bank of India",
+   "source_id": "rbi",
+   "sector": "Bank",
+   "state": "All India",
+   "type": "recruitment",
+   "last_seen": "2027-01-01T10:27:39+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": null,
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
