@@ -1,4 +1,146 @@
 {
- "updated_at": "2027-01-01T20:04:17+05:30",
- "jobs": []
+ "updated_at": "2027-01-01T20:34:28+05:30",
+ "jobs": [
+  {
+   "id": "da7a65c89e46",
+   "title": "HSSC TGT Recruitment 2027",
+   "url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cdd132dc0045/advertisements",
+   "page_url": "https://hssc.gov.in/",
+   "apply_url": null,
+   "org": "HSSC",
+   "source_id": "hssc",
+   "sector": "State SSB",
+   "state": "Haryana",
+   "type": "recruitment",
+   "first_seen": "2027-01-01T20:34:28+05:30",
+   "last_seen": "2027-01-01T20:34:28+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2027-01-11",
+    "closes": "2027-01-23",
+    "education": [
+     "10th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching"
+    ],
+    "categories_mentioned": [
+     "EWS",
+     "ExSM",
+     "PwBD",
+     "SC"
+    ],
+    "age": {
+     "min": 18,
+     "max": 42
+    },
+    "advt_no": "03/2027)",
+    "total": 1470
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "PwBD",
+    "SC"
+   ],
+   "age": {
+    "min": 18,
+    "max": 42
+   },
+   "advt_no": "03/2027)",
+   "opens": "2027-01-11",
+   "closes": "2027-01-23",
+   "total": 1470,
+   "details_from": "portal",
+   "verify_attempts": 1
+  },
+  {
+   "id": "fe75e7520b23",
+   "title": "MP Anganwadi Bharti 2027– Apply Online for 3125 Anganwadi Worker and Helper Posts",
+   "url": "https://chayan.mponline.gov.in/Portal/services/ImageShow.aspx?src=tcTxBFkjvCVFhzMm0U4xCb7Ohs+ELORKItvvzroCej1hXJlFX+4tGvmnQQLtNtzthekmMbM+HOuOzITLhbdSTIjaIKGBcI/HeTMB7IkU3OQ=",
+   "page_url": "https://mpwcdmis.gov.in",
+   "apply_url": "https://chayan.mponline.gov.in/Portal/Services/WCDR/links.aspx?langid=en-US&Post=226",
+   "org": "chayan.mponline.gov.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "All India",
+   "type": "recruitment",
+   "first_seen": "2027-01-01T20:34:28+05:30",
+   "last_seen": "2027-01-01T20:34:28+05:30",
+   "baseline": false,
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "opens": "2026-12-31",
+    "closes": "2027-01-11",
+    "education": [
+     "10th",
+     "12th",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "B.Ed/Teaching",
+     "Post Graduate"
+    ],
+    "categories_mentioned": [
+     "OBC",
+     "SC",
+     "ST"
+    ],
+    "age": {
+     "min": 18,
+     "max": 35
+    },
+    "total": 5051
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "B.Ed/Teaching",
+    "Post Graduate"
+   ],
+   "categories_mentioned": [
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {
+    "min": 18,
+    "max": 35
+   },
+   "advt_no": null,
+   "opens": "2026-12-31",
+   "closes": "2027-01-11",
+   "total": 5051,
+   "details_from": "portal",
+   "verify_attempts": 1
+  }
+ ]
 }
