@@ -1,4 +1,46 @@
 {
- "updated_at": "2027-01-01T14:59:07+05:30",
- "jobs": []
+ "updated_at": "2027-01-01T15:29:18+05:30",
+ "jobs": [
+  {
+   "first_seen": "2027-01-01T15:29:18+05:30",
+   "baseline": false,
+   "id": "6a50913b1972",
+   "title": "Notice for release of marks and calling of e-dossiers for the post of Meter & Relay Tester Grade-II in New Delhi Municipal Council (NDMC) under Post code 11/26. Date: 01-01-2027 | 628.83 KB Download",
+   "url": "https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/11-26.pdf",
+   "page_url": "https://dsssb.delhi.gov.in/",
+   "org": "DSSSB Delhi",
+   "source_id": "dsssb",
+   "sector": "State SSB",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2027-01-01T15:29:18+05:30",
+   "tls_ok": true,
+   "pdf_parsed": true,
+   "pdf_tried": true,
+   "posted": "2027-01-01",
+   "opens": null,
+   "closes": "2026-03-28",
+   "education": [
+    "B.Tech/BE"
+   ],
+   "categories_mentioned": [
+    "EWS",
+    "ExSM",
+    "OBC",
+    "SC",
+    "ST"
+   ],
+   "age": {},
+   "advt_no": "02/26",
+   "total": 34,
+   "categories": {
+    "UR": 16,
+    "SC": 4,
+    "ST": 2,
+    "OBC": 9,
+    "EWS": 3,
+    "ExSM": 3
+   }
+  }
+ ]
 }
