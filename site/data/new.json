@@ -1,4 +1,29 @@
 {
- "updated_at": "2027-01-02T10:21:47+05:30",
- "jobs": []
+ "updated_at": "2027-01-02T10:51:59+05:30",
+ "jobs": [
+  {
+   "first_seen": "2027-01-02T10:51:59+05:30",
+   "baseline": false,
+   "id": "8effe648a69b",
+   "title": "आईसीएमआर वित्त पोषित परियोनजा में पद( प्रोजेक्ट टेक्निकल सपोर्ट-III) हेतु आवेदन आमंत्रित किए जाते है, रेडिएशन आंन्कोलॉजी विभाग, एन.सी.आई, झज्जर, एम्स/Applications are invited for post (Project Technical Support-III) in ICMR funded project at Dept. of Radiation Oncology, NCI, Jhajjar, AIIMS, New Delh",
+   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25570",
+   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
+   "org": "AIIMS New Delhi",
+   "source_id": "aiimsdelhi",
+   "sector": "Medical",
+   "state": "Delhi",
+   "type": "recruitment",
+   "last_seen": "2027-01-02T10:51:59+05:30",
+   "tls_ok": true,
+   "pdf_parsed": false,
+   "pdf_tried": true,
+   "posted": "2027-01-10",
+   "opens": null,
+   "closes": null,
+   "education": [],
+   "categories_mentioned": [],
+   "age": {},
+   "advt_no": null
+  }
+ ]
 }
