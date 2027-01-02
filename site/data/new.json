@@ -1,91 +1,70 @@
 {
- "updated_at": "2027-01-02T12:21:43+05:30",
+ "updated_at": "2027-01-02T12:51:58+05:30",
  "jobs": [
   {
-   "id": "9dd6446845a1",
-   "title": "ICDS Mau Anganwadi Bharti 2027",
-   "url": "https://cdn.s3waas.gov.in/s3ec8956637a99787bd197eacd77acce5e/uploads/2027/01/17988021016065.pdf",
-   "page_url": "https://cdn.s3waas.gov.in/",
+   "id": "a0b8ddd71e5b",
+   "title": "JKSSB Recruitment 2027",
+   "url": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
+   "page_url": "https://jkssb.nic.in/",
    "apply_url": null,
-   "org": "cdn.s3waas.gov.in",
-   "source_id": "portal",
-   "sector": "Other",
-   "state": "All India",
+   "org": "JKSSB",
+   "source_id": "jkssb",
+   "sector": "State SSB",
+   "state": "Jammu & Kashmir",
    "type": "recruitment",
-   "first_seen": "2027-01-02T12:21:43+05:30",
-   "last_seen": "2027-01-02T12:21:43+05:30",
+   "first_seen": "2027-01-02T12:51:58+05:30",
+   "last_seen": "2027-01-02T12:51:58+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": false,
+   "pdf_parsed": true,
    "pdf_tried": true,
    "posted": "2027-01-01",
    "reported_by": [
     "GovtJobGuru"
    ],
    "reported": {
-    "closes": "2027-01-11",
+    "closes": "2027-03-23",
     "education": [
-     "10th",
-     "12th",
-     "ITI",
-     "Diploma",
+     "8th",
      "Graduate",
-     "B.Tech/BE",
-     "Nursing",
-     "B.Ed/Teaching",
-     "Post Graduate"
+     "B.Tech/BE"
     ],
     "categories_mentioned": [
+     "EWS",
+     "ExSM",
      "OBC",
+     "PwBD",
      "SC",
      "ST"
     ],
     "age": {
-     "min": 18,
-     "max": 35
+     "min": 25,
+     "max": 52
     },
-    "total": 35600,
-    "categories": {
-     "UR": 96,
-     "SC": 31,
-     "ST": 3,
-     "OBC": 31
-    }
+    "advt_no": "18 of 2026)"
    },
-   "verification": "official_link",
+   "verification": "official_file",
    "hidden": false,
+   "details_from": "official",
+   "verify_attempts": 1,
+   "opens": "2027-02-22",
+   "closes": "2027-03-23",
    "education": [
-    "10th",
-    "12th",
-    "ITI",
-    "Diploma",
-    "Graduate",
     "B.Tech/BE",
     "Nursing",
-    "B.Ed/Teaching",
-    "Post Graduate"
+    "LLB/Law"
    ],
    "categories_mentioned": [
+    "EWS",
+    "ExSM",
     "OBC",
+    "PwBD",
     "SC",
     "ST"
    ],
-   "age": {
-    "min": 18,
-    "max": 35
-   },
-   "advt_no": null,
-   "opens": null,
-   "closes": "2027-01-11",
-   "total": 35600,
-   "categories": {
-    "UR": 96,
-    "SC": 31,
-    "ST": 3,
-    "OBC": 31
-   },
-   "details_from": "portal",
-   "verify_attempts": 1
+   "age": {},
+   "advt_no": "tification No. 18 of 2026",
+   "verified_via": "direct"
   }
  ]
 }
