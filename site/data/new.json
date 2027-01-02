@@ -1,70 +1,65 @@
 {
- "updated_at": "2027-01-02T12:51:58+05:30",
+ "updated_at": "2027-01-02T13:22:05+05:30",
  "jobs": [
   {
-   "id": "a0b8ddd71e5b",
-   "title": "JKSSB Recruitment 2027",
-   "url": "https://jkssb.nic.in/Pdf/Advertisement_18OF2026_30122026.pdf",
-   "page_url": "https://jkssb.nic.in/",
-   "apply_url": null,
-   "org": "JKSSB",
-   "source_id": "jkssb",
-   "sector": "State SSB",
-   "state": "Jammu & Kashmir",
+   "id": "cd5da5e34a66",
+   "title": "UPSC CAPF AC 2025 Allocated Force Details",
+   "url": "https://www.upsc.gov.in/sites/default/files/Mks_RecoCandi_CAPF_AC_Exam_2025_Eng_12082026.pdf",
+   "page_url": "https://upsc.gov.in/",
+   "apply_url": "https://upsconline.gov.in/upsc/OTRP/",
+   "org": "UPSC",
+   "source_id": "upsc",
+   "sector": "Central",
+   "state": "All India",
    "type": "recruitment",
-   "first_seen": "2027-01-02T12:51:58+05:30",
-   "last_seen": "2027-01-02T12:51:58+05:30",
+   "first_seen": "2027-01-02T13:22:05+05:30",
+   "last_seen": "2027-01-02T13:22:05+05:30",
    "baseline": false,
    "tls_ok": true,
-   "pdf_parsed": true,
+   "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-01",
+   "posted": "2025-01-01",
    "reported_by": [
-    "GovtJobGuru"
+    "SarkariExam"
    ],
    "reported": {
-    "closes": "2027-03-23",
+    "opens": "2025-03-05",
+    "closes": "2025-03-25",
     "education": [
-     "8th",
      "Graduate",
      "B.Tech/BE"
     ],
     "categories_mentioned": [
-     "EWS",
-     "ExSM",
      "OBC",
-     "PwBD",
      "SC",
      "ST"
     ],
     "age": {
-     "min": 25,
-     "max": 52
+     "max": 25
     },
-    "advt_no": "18 of 2026)"
+    "advt_no": "09/2025-CAPF",
+    "total": 357
    },
-   "verification": "official_file",
+   "verification": "official_link",
    "hidden": false,
-   "details_from": "official",
-   "verify_attempts": 1,
-   "opens": "2027-02-22",
-   "closes": "2027-03-23",
    "education": [
-    "B.Tech/BE",
-    "Nursing",
-    "LLB/Law"
+    "Graduate",
+    "B.Tech/BE"
    ],
    "categories_mentioned": [
-    "EWS",
-    "ExSM",
     "OBC",
-    "PwBD",
     "SC",
     "ST"
    ],
-   "age": {},
-   "advt_no": "tification No. 18 of 2026",
-   "verified_via": "direct"
+   "age": {
+    "max": 25
+   },
+   "advt_no": "09/2025-CAPF",
+   "opens": "2025-03-05",
+   "closes": "2025-03-25",
+   "total": 357,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
