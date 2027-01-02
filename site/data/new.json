@@ -1,28 +1,29 @@
 {
- "updated_at": "2027-01-02T11:52:20+05:30",
+ "updated_at": "2027-01-02T12:21:43+05:30",
  "jobs": [
   {
-   "id": "a9fa8e68aa18",
-   "title": "Haryana Govt Jobs 2027: 22036 Vacancies – Apply Online",
-   "url": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-31.12.2026-Senior-Consultant-Estate-Management.pdf",
-   "page_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+   "id": "9dd6446845a1",
+   "title": "ICDS Mau Anganwadi Bharti 2027",
+   "url": "https://cdn.s3waas.gov.in/s3ec8956637a99787bd197eacd77acce5e/uploads/2027/01/17988021016065.pdf",
+   "page_url": "https://cdn.s3waas.gov.in/",
    "apply_url": null,
-   "org": "iica.nic.in",
+   "org": "cdn.s3waas.gov.in",
    "source_id": "portal",
    "sector": "Other",
-   "state": "Haryana",
+   "state": "All India",
    "type": "recruitment",
-   "first_seen": "2027-01-02T11:52:20+05:30",
-   "last_seen": "2027-01-02T11:52:20+05:30",
+   "first_seen": "2027-01-02T12:21:43+05:30",
+   "last_seen": "2027-01-02T12:21:43+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2026-12-31",
+   "posted": "2027-01-01",
    "reported_by": [
     "GovtJobGuru"
    ],
    "reported": {
+    "closes": "2027-01-11",
     "education": [
      "10th",
      "12th",
@@ -30,19 +31,26 @@
      "Diploma",
      "Graduate",
      "B.Tech/BE",
-     "MBBS/Medical",
      "Nursing",
-     "Pharmacy",
      "B.Ed/Teaching",
-     "LLB/Law",
-     "CA/CMA/CS",
-     "Post Graduate",
-     "PhD"
+     "Post Graduate"
     ],
     "categories_mentioned": [
-     "SC"
+     "OBC",
+     "SC",
+     "ST"
     ],
-    "total": 22036
+    "age": {
+     "min": 18,
+     "max": 35
+    },
+    "total": 35600,
+    "categories": {
+     "UR": 96,
+     "SC": 31,
+     "ST": 3,
+     "OBC": 31
+    }
    },
    "verification": "official_link",
    "hidden": false,
@@ -53,23 +61,29 @@
     "Diploma",
     "Graduate",
     "B.Tech/BE",
-    "MBBS/Medical",
     "Nursing",
-    "Pharmacy",
     "B.Ed/Teaching",
-    "LLB/Law",
-    "CA/CMA/CS",
-    "Post Graduate",
-    "PhD"
+    "Post Graduate"
    ],
    "categories_mentioned": [
-    "SC"
+    "OBC",
+    "SC",
+    "ST"
    ],
-   "age": {},
+   "age": {
+    "min": 18,
+    "max": 35
+   },
    "advt_no": null,
    "opens": null,
-   "closes": null,
-   "total": 22036,
+   "closes": "2027-01-11",
+   "total": 35600,
+   "categories": {
+    "UR": 96,
+    "SC": 31,
+    "ST": 3,
+    "OBC": 31
+   },
    "details_from": "portal",
    "verify_attempts": 1
   }
