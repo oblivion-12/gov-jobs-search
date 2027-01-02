@@ -1,44 +1,52 @@
 {
- "updated_at": "2027-01-02T13:22:05+05:30",
+ "updated_at": "2027-01-02T13:52:15+05:30",
  "jobs": [
   {
-   "id": "cd5da5e34a66",
-   "title": "UPSC CAPF AC 2025 Allocated Force Details",
-   "url": "https://www.upsc.gov.in/sites/default/files/Mks_RecoCandi_CAPF_AC_Exam_2025_Eng_12082026.pdf",
-   "page_url": "https://upsc.gov.in/",
-   "apply_url": "https://upsconline.gov.in/upsc/OTRP/",
-   "org": "UPSC",
-   "source_id": "upsc",
-   "sector": "Central",
-   "state": "All India",
+   "id": "a4a5566add87",
+   "title": "UPSSSC Assistant Deputy Controller Recruitment 2027",
+   "url": "https://upsssc.gov.in/ViewPdf.aspx?ropTJRYN83gVoPTV+148LjPqsrs45NedcnQ+dPA1aTA=",
+   "page_url": "https://upsssc.gov.in/",
+   "apply_url": null,
+   "org": "UPSSSC",
+   "source_id": "upsssc",
+   "sector": "State SSB",
+   "state": "Uttar Pradesh",
    "type": "recruitment",
-   "first_seen": "2027-01-02T13:22:05+05:30",
-   "last_seen": "2027-01-02T13:22:05+05:30",
+   "first_seen": "2027-01-02T13:52:15+05:30",
+   "last_seen": "2027-01-02T13:52:15+05:30",
    "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2025-01-01",
+   "posted": "2027-01-01",
    "reported_by": [
     "SarkariExam"
    ],
    "reported": {
-    "opens": "2025-03-05",
-    "closes": "2025-03-25",
+    "opens": "2027-01-15",
+    "closes": "2027-02-05",
     "education": [
      "Graduate",
      "B.Tech/BE"
     ],
     "categories_mentioned": [
+     "EWS",
      "OBC",
      "SC",
      "ST"
     ],
     "age": {
-     "max": 25
+     "min": 21,
+     "max": 40
     },
-    "advt_no": "09/2025-CAPF",
-    "total": 357
+    "total": 105,
+    "categories": {
+     "UR": 42,
+     "SC": 23,
+     "ST": 2,
+     "OBC": 28,
+     "EWS": 10
+    }
    },
    "verification": "official_link",
    "hidden": false,
@@ -47,17 +55,26 @@
     "B.Tech/BE"
    ],
    "categories_mentioned": [
+    "EWS",
     "OBC",
     "SC",
     "ST"
    ],
    "age": {
-    "max": 25
+    "min": 21,
+    "max": 40
    },
-   "advt_no": "09/2025-CAPF",
-   "opens": "2025-03-05",
-   "closes": "2025-03-25",
-   "total": 357,
+   "advt_no": null,
+   "opens": "2027-01-15",
+   "closes": "2027-02-05",
+   "total": 105,
+   "categories": {
+    "UR": 42,
+    "SC": 23,
+    "ST": 2,
+    "OBC": 28,
+    "EWS": 10
+   },
    "details_from": "portal",
    "verify_attempts": 1
   }
