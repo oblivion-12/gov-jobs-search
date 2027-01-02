@@ -1,53 +1,77 @@
 {
- "updated_at": "2027-01-02T11:22:08+05:30",
+ "updated_at": "2027-01-02T11:52:20+05:30",
  "jobs": [
   {
-   "first_seen": "2027-01-02T11:22:08+05:30",
-   "baseline": false,
-   "id": "e9959b8e9090",
-   "title": "आईसीएमआर वित्त पोषित परियोजना में निम्मलिखित अस्थायी पदों हेतु आवेदन आमंत्रित किए जाते है,प्रयोगशाला चिकित्सा विभाग,एम्स/Applications are invited in ICMR funded project at Dept. of Lab Medicine, AIIMS, New Delhi",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25572",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
-   "state": "Delhi",
+   "id": "a9fa8e68aa18",
+   "title": "Haryana Govt Jobs 2027: 22036 Vacancies – Apply Online",
+   "url": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-31.12.2026-Senior-Consultant-Estate-Management.pdf",
+   "page_url": "https://hssc.gov.in/file/ac1f23cd-a1e2-1e66-81a2-cde0490a004a/advertisements",
+   "apply_url": null,
+   "org": "iica.nic.in",
+   "source_id": "portal",
+   "sector": "Other",
+   "state": "Haryana",
    "type": "recruitment",
-   "last_seen": "2027-01-02T11:22:08+05:30",
+   "first_seen": "2027-01-02T11:52:20+05:30",
+   "last_seen": "2027-01-02T11:52:20+05:30",
+   "baseline": false,
    "tls_ok": true,
    "pdf_parsed": false,
    "pdf_tried": true,
-   "posted": "2027-01-15",
+   "posted": "2026-12-31",
+   "reported_by": [
+    "GovtJobGuru"
+   ],
+   "reported": {
+    "education": [
+     "10th",
+     "12th",
+     "ITI",
+     "Diploma",
+     "Graduate",
+     "B.Tech/BE",
+     "MBBS/Medical",
+     "Nursing",
+     "Pharmacy",
+     "B.Ed/Teaching",
+     "LLB/Law",
+     "CA/CMA/CS",
+     "Post Graduate",
+     "PhD"
+    ],
+    "categories_mentioned": [
+     "SC"
+    ],
+    "total": 22036
+   },
+   "verification": "official_link",
+   "hidden": false,
+   "education": [
+    "10th",
+    "12th",
+    "ITI",
+    "Diploma",
+    "Graduate",
+    "B.Tech/BE",
+    "MBBS/Medical",
+    "Nursing",
+    "Pharmacy",
+    "B.Ed/Teaching",
+    "LLB/Law",
+    "CA/CMA/CS",
+    "Post Graduate",
+    "PhD"
+   ],
+   "categories_mentioned": [
+    "SC"
+   ],
+   "age": {},
+   "advt_no": null,
    "opens": null,
    "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
-  },
-  {
-   "first_seen": "2027-01-02T11:22:08+05:30",
-   "baseline": false,
-   "id": "003b5cdbfdf8",
-   "title": "आईसीएमआर वित्त पोषित परियोजना में निम्मलिखित अस्थायी पदों हेतु आवेदन आमंत्रित किए जाते है,प्रयोगशाला चिकित्सा विभाग,एम्स/Applications are invited in ICMR funded project at Dept. of Lab Medicine, AIIMS, New Delhi (Project Code - I-2092)",
-   "url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment?id=25573",
-   "page_url": "https://www.aiims.edu/index.php/en/notices/recruitment/aiims-recruitment",
-   "org": "AIIMS New Delhi",
-   "source_id": "aiimsdelhi",
-   "sector": "Medical",
-   "state": "Delhi",
-   "type": "recruitment",
-   "last_seen": "2027-01-02T11:22:08+05:30",
-   "tls_ok": true,
-   "pdf_parsed": false,
-   "pdf_tried": true,
-   "posted": "2027-01-15",
-   "opens": null,
-   "closes": null,
-   "education": [],
-   "categories_mentioned": [],
-   "age": {},
-   "advt_no": null
+   "total": 22036,
+   "details_from": "portal",
+   "verify_attempts": 1
   }
  ]
 }
